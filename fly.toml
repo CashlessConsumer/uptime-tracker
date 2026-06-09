@@ -11,11 +11,7 @@ kill_signal = "SIGTERM"
 
 [[mounts]]
   source = "uptime_data"
-  destination = "/app/data"
-
-[env]
-  UPTIME_KUMA_DISABLE_FRAME_SAMEORIGIN = "true"
-  UPTIME_KUMA_GHOST = "false"
+  destination = "/data"
 
 [deploy]
   strategy = "immediate"

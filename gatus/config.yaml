@@ -1,230 +1,441 @@
+# Cashlessconsumer Bank Uptime Watch
+# https://uptime.cashlessconsumer.in
+ui:
+  header: "© Cashlessconsumer Uptime Watch"
+  logo: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgNjAiPgogIDxkZWZzPgogICAgPHN0eWxlPi5jYyB7IGZpbGw6ICMxMGI5ODE7IGZvbnQtZmFtaWx5OiBJbnRlciwgc3lzdGVtLXVpLCBzYW5zLXNlcmlmOyBmb250LXdlaWdodDogODAwOyBmb250LXNpemU6IDI4cHg7IH0KICAgIC5zdWIgeyBmaWxsOiAjNjQ3NDhiOyBmb250LWZhbWlseTogSW50ZXIsIHN5c3RlbS11aSwgc2Fucy1zZXJpZjsgZm9udC1zaXplOiAxMHB4OyB9PC9zdHlsZT4KICA8L2RlZnM+CiAgPHRleHQgeD0iMTAiIHk9IjM4IiBjbGFzcz0iY2MiPkNDIFVwdGltZTwvdGV4dD4KICA8dGV4dCB4PSIxMTIiIHk9IjUwIiBjbGFzcz0ic3ViIj5DYXNobGVzc2NvbnN1bWVyPC90ZXh0Pgo8L3N2Zz4K"
+  link: "https://cashlessconsumer.in"
+  description: "Real-time health monitoring of Indian bank digital infrastructure"
+  buttons:
+    - name: "GitHub"
+      link: "https://github.com/CCAgentOrg/uptime-tracker"
+    - name: "Cashlessconsumer"
+      link: "https://cashlessconsumer.in"
+    - name: "Subscribe"
+      link: "https://newsletter.cashlessconsumer.in"
+
+storage:
+  type: sqlite
+  path: /data/gatus.db
+
+
 endpoints:
 
-  # ── Public Sector Banks ──
-  - name: "SBI Retail"
-    url: "https://retail.sbi.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "PNB Retail"
-    url: "https://iretail.pnb.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Canara Bank"
-    url: "https://online.canarabank.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Indian Bank"
-    url: "https://netbanking.indianbank.bank.in/jsp/startIBPreview.jsp"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Union Bank"
-    url: "https://unionbankonline.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Bank of Baroda"
-    url: "https://mllps.bankofbaroda.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "IOB"
-    url: "https://netbanking.iob.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "UCO Bank"
-    url: "https://ebanking.uco.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "IDBI Bank"
-    url: "https://ebanking.idbi.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Central Bank"
-    url: "https://www.inb.centralbank.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Bank of Maharashtra"
-    url: "https://www.bankofmaharashtra.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "J&K Bank"
-    url: "https://netbanking.jkb.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "City Union Bank"
-    url: "https://onlinebanking.cub.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  # ── Private Banks ──
-  - name: "ICICI Retail"
-    url: "https://retailnetbanking.icici.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Kotak NetBanking"
-    url: "https://netbanking.kotak.bank.in/knb2/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "IndusInd IndusNet"
-    url: "https://indusnet.indusind.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Federal FedNet"
-    url: "https://fednet.federal.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "IDFC FIRST"
-    url: "https://www.my.idfcfirst.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "RBL Digital"
+  - group: "NetBanking"
+    name: "RBL Digital"
     url: "https://digitalcug.rbl.bank.in/fe-dsa/savings"
     interval: 5m
     conditions:
       - "[STATUS] == 200"
     alerts: []
 
-  - name: "DCB Digital"
+  - group: "NetBanking"
+    name: "DCB Digital"
     url: "https://digitalservices.dcb.bank.in/"
     interval: 5m
     conditions:
       - "[STATUS] == 200"
     alerts: []
 
-  - name: "CSB NetBanking"
-    url: "https://netbanking.csb.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Dhanlaxmi Bank"
-    url: "https://www.dhan.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "KVB NetBanking"
-    url: "https://www.kvb.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "TMB NetBanking"
-    url: "https://www.ib.tmbonline.bank.in/obmb/?bank_id=TMB"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  # ── Small Finance Banks ──
-  - name: "Equitas SFB"
-    url: "https://inet.equitas.bank.in/EquitasConsumerApp/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Ujjivan SFB"
-    url: "https://netbanking.ujjivansfb.bank.in/Ujjivan/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Jana SFB"
-    url: "https://ebanking.jana.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  - name: "Bandhan Bank"
-    url: "https://retail.bandhan.bank.in/"
-    interval: 5m
-    conditions:
-      - "[STATUS] == 200"
-    alerts: []
-
-  # ── Foreign Banks ──
-  - name: "DBS Bank India"
+  - group: "NetBanking"
+    name: "DBS Digital"
     url: "https://mobile-banking.dbs.bank.in/"
     interval: 5m
     conditions:
       - "[STATUS] == 200"
     alerts: []
 
-  - name: "Deutsche Bank India"
-    url: "https://online.deutsche.bank.in/"
+  - group: "NetBanking"
+    name: "UCO E-Banking"
+    url: "https://ebanking.uco.bank.in/"
     interval: 5m
     conditions:
       - "[STATUS] == 200"
     alerts: []
 
-  # ── Regional Rural Banks ──
-  - name: "Karnataka Grameena"
+  - group: "NetBanking"
+    name: "IDBI E-Banking"
+    url: "https://ebanking.idbi.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Jana E-Banking"
+    url: "https://ebanking.jana.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Federal FedNet"
+    url: "https://fednet.federal.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Karnataka GB"
     url: "https://netbanking.karnatakagb.bank.in/"
     interval: 5m
     conditions:
       - "[STATUS] == 200"
     alerts: []
 
-  - name: "AP Grameena"
+  - group: "NetBanking"
+    name: "AP Grameena"
     url: "https://netbanking.apgb.bank.in/"
     interval: 5m
     conditions:
       - "[STATUS] == 200"
     alerts: []
+
+  - group: "NetBanking"
+    name: "IndusInd IndusNet"
+    url: "https://indusnet.indusind.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "BOM Internet"
+    url: "https://www.bankofmaharashtra.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "BOB MLLPS"
+    url: "https://mllps.bankofbaroda.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Kotak NetBanking"
+    url: "https://netbanking.kotak.bank.in/knb2/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "IDFC FIRST NetBanking"
+    url: "https://www.my.idfcfirst.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Indian Bank NetBanking"
+    url: "https://netbanking.indianbank.bank.in/jsp/startIBPreview.jsp"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "IOB NetBanking"
+    url: "https://netbanking.iob.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Central NetBanking"
+    url: "https://www.inb.centralbank.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "J&K NetBanking"
+    url: "https://netbanking.jkb.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "KVB NetBanking"
+    url: "https://www.kvb.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "TMB NetBanking"
+    url: "https://www.ib.tmbonline.bank.in/obmb/?bank_id=TMB"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Ujjivan NetBanking"
+    url: "https://netbanking.ujjivansfb.bank.in/Ujjivan/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "AU NetBanking"
+    url: "https://netbanking.au.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Deutsche Online"
+    url: "https://online.deutsche.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Canara Online"
+    url: "https://online.canarabank.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Union Online"
+    url: "https://unionbankonline.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "CUB Online"
+    url: "https://onlinebanking.cub.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "SBI Retail"
+    url: "https://retail.sbi.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "ICICI Retail"
+    url: "https://retailnetbanking.icici.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "PNB Retail"
+    url: "https://iretail.pnb.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Bandhan Retail"
+    url: "https://retail.bandhan.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "NetBanking"
+    name: "Equitas iNet"
+    url: "https://inet.equitas.bank.in/EquitasConsumerApp/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Bandhan Bank"
+    url: "https://www.bandhan.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Bank of Maharashtra"
+    url: "https://bankofmaharashtra.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Canara Bank"
+    url: "https://www.canarabank.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Central Bank"
+    url: "https://www.centralbank.bank.in/en"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "DBS Bank India"
+    url: "https://www.dbs.bank.in/in/index/default.page"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Federal Bank"
+    url: "https://www.federal.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "HDFC Bank"
+    url: "https://www.hdfc.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "ICICI Bank"
+    url: "https://www.icici.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "IDBI Bank"
+    url: "https://www.idbi.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "IDFC FIRST Bank"
+    url: "https://www.idfcfirst.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Indian Bank"
+    url: "https://indianbank.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Indian Overseas Bank"
+    url: "https://www.iob.bank.in/en/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "IndusInd Bank"
+    url: "https://www.indusind.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Kotak Mahindra"
+    url: "https://www.kotak.bank.in/en/home.html"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Kotak811"
+    url: "https://www.kotak811.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "PNB"
+    url: "https://pnb.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "RBL Bank"
+    url: "https://www.rbl.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Ujjivan SFB"
+    url: "https://www.ujjivansfb.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Union Bank of India"
+    url: "https://www.unionbankofindia.bank.in/en/home"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+  - group: "Bank Website"
+    name: "Yes Bank"
+    url: "https://www.yes.bank.in/"
+    interval: 5m
+    conditions:
+      - "[STATUS] == 200"
+    alerts: []
+
+custom-css: |
+  body { background: #0a0a0a !important; }
+  .main-header { background: #111 !important; border-bottom: 1px solid #222 !important; }
+  .main-header .title { color: #e2e8f0 !important; font-family: 'Inter', sans-serif !important; font-weight: 600 !important; }
+  .main-header .btn { color: #e2e8f0 !important; border-color: #333 !important; }
+  .main-header .btn:hover { background: #1a1a1a !important; border-color: #10b981 !important; }
+  .endpoint { background: #111 !important; border: 1px solid #222 !important; }
+  .endpoint .status-badge.status-0 { background: #10b981 !important; }
+  .endpoint .status-badge.status-1 { background: #ef4444 !important; }
+  .endpoint-group-title { color: #e2e8f0 !important; font-size: 1.1rem !important; border-bottom: 2px solid #10b981 !important; }
+  a { color: #10b981 !important; }
