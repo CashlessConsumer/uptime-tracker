@@ -1,0 +1,66 @@
+{
+  "$schema": "https://raw.githubusercontent.com/louislam/uptime-kuma/master/schema/monitor.json",
+  "description": "Indian Bank NetBanking uptime monitors sourced from CCAgentOrg/bank-in-domains. Interval: 900s (15 min). No notifications — passive monitoring only.",
+  "monitors": [
+    {
+      "name": "ICICI Bank - Retail NetBanking",
+      "url": "https://retailnetbanking.icici.bank.in/",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "SBI - Retail Internet Banking",
+      "url": "https://retail.sbi.bank.in/",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "Kotak Mahindra Bank - NetBanking",
+      "url": "https://netbanking.kotak.bank.in/knb2/",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "Canara Bank - Online Banking",
+      "url": "https://online.canarabank.bank.in/",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "Punjab National Bank - Internet Banking",
+      "url": "https://ibanking.pnb.bank.in/",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "IndusInd Bank - IndusNet",
+      "url": "https://indusnet.indusind.bank.in/",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "Indian Bank - NetBanking",
+      "url": "https://netbanking.indianbank.bank.in/jsp/startIBPreview.jsp",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "Federal Bank - FedNet",
+      "url": "https://fednet.federal.bank.in/",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "Union Bank of India - Online Banking",
+      "url": "https://unionbankonline.bank.in/",
+      "method": "GET",
+      "interval": 900
+    },
+    {
+      "name": "Jammu & Kashmir Bank - NetBanking",
+      "url": "https://netbanking.jkb.bank.in/",
+      "method": "GET",
+      "interval": 900
+    }
+  ]
+}

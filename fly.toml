@@ -1,0 +1,21 @@
+app = "bank-uptime-tracker"
+primary_region = "bom"
+kill_signal = "SIGTERM"
+
+[http_service]
+  internal_port = 3001
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+  min_machines_running = 1
+
+[[mounts]]
+  source = "uptime_data"
+  destination = "/app/data"
+
+[env]
+  UPTIME_KUMA_DISABLE_FRAME_SAMEORIGIN = "true"
+  UPTIME_KUMA_GHOST = "false"
+
+[deploy]
+  strategy = "immediate"
