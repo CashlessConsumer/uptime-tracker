@@ -2,455 +2,422 @@
 # Live at https://uptime.cashlessconsumer.in
 # Source: https://github.com/CCAgentOrg/uptime-tracker
 
-# ── Logo (inline SVG) ──
-logo: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iNjAiPjx0ZXh0IHg9IjAiIHk9IjQwIiBmb250LWZhbWlseT0iJ0ludGVyJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzZmNzI3YiI+Q2FzaGxlc3Njb25zdW1lciBVcHRpbWU8L3RleHQ+PC9zdmc+"
-
-# ── UI customisation ──
+logo: data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iNjAiPjx0ZXh0IHg9IjAiIHk9IjQwIiBmb250LWZhbWlseT0iJ0ludGVyJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzZmNzI3YiI+Q2FzaGxlc3Njb25zdW1lciBVcHRpbWU8L3RleHQ+PC9zdmc+
 ui:
-  header: "© Cashlessconsumer — Indian Bank Uptime Watch"
+  header: © Cashlessconsumer — Indian Bank Uptime Watch
   buttons:
-    - name: "GitHub Repo"
-      link: "https://github.com/CCAgentOrg/uptime-tracker"
-    - name: "Cashlessconsumer.in"
-      link: "https://cashlessconsumer.in"
-    - name: "Subscribe"
-      link: "https://newsletter.cashlessconsumer.in"
-
-# ── Endpoints ──
+  - name: GitHub Repo
+    link: https://github.com/CCAgentOrg/uptime-tracker
+  - name: Cashlessconsumer.in
+    link: https://cashlessconsumer.in
+  - name: Subscribe
+    link: https://newsletter.cashlessconsumer.in
 endpoints:
-
-  # ═══════════════════════════════════════════════════════════════
-  #  NETBANKING — 31 endpoints
-  # ═══════════════════════════════════════════════════════════════
-
-  - group: "NetBanking"
-
-    # ── Public Sector Banks (PSBs) ──
-
-    - name: "SBI Retail"
-      url: "https://retail.onlinesbi.sbi/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "PNB Retail"
-      url: "https://iretail.pnb.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Canara Online"
-      url: "https://online.canarabank.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Indian Bank NetBanking"
-      url: "https://netbanking.indianbank.bank.in/jsp/startIBPreview.jsp"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Union Online"
-      url: "https://unionbankonline.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "BOB MLLPS"
-      url: "https://mllps.bankofbaroda.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "IOB NetBanking"
-      url: "https://netbanking.iob.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "UCO E-Banking"
-      url: "https://ebanking.uco.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "IDBI E-Banking"
-      url: "https://ebanking.idbi.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Central NetBanking"
-      url: "https://www.inb.centralbank.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "BOM Internet"
-      url: "https://www.bankofmaharashtra.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[CONNECTED] == true"
-      alerts: []
-
-    - name: "J&K NetBanking"
-      url: "https://netbanking.jkb.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "CUB Online"
-      url: "https://www.cityunionbank.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    # ── Private Banks ──
-
-    - name: "ICICI Retail"
-      url: "https://retailnetbanking.icici.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Kotak NetBanking"
-      url: "https://netbanking.kotak.bank.in/knb2/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "IndusInd IndusNet"
-      url: "https://indusnet.indusind.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Federal FedNet"
-      url: "https://fednet.federal.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "IDFC FIRST NetBanking"
-      url: "https://www.my.idfcfirst.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "RBL Digital"
-      url: "https://digitalcug.rbl.bank.in/fe-dsa/savings"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "DCB Digital"
-      url: "https://digitalservices.dcb.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "DBS Digital"
-      url: "https://mobile-banking.dbs.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "CSB NetBanking"
-      url: "https://netbanking.csb.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "AU NetBanking"
-      url: "https://netbanking.au.bank.in/drb/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Deutsche Online"
-      url: "https://online.deutsche.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "KVB NetBanking"
-      url: "https://www.kvb.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "TMB NetBanking"
-      url: "https://www.ib.tmbonline.bank.in/obmb/?bank_id=TMB"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    # ── Small Finance Banks ──
-
-    - name: "Equitas iNet"
-      url: "https://inet.equitas.bank.in/EquitasConsumerApp/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Ujjivan NetBanking"
-      url: "https://netbanking.ujjivansfb.bank.in/Ujjivan/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Jana E-Banking"
-      url: "https://ebanking.jana.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Bandhan Retail"
-      url: "https://retail.bandhan.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    # ── Regional Rural Banks ──
-
-    - name: "Karnataka GB"
-      url: "https://netbanking.karnatakagb.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "AP Grameena"
-      url: "https://www.apgb.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[CONNECTED] == true"
-      alerts: []
-
-  # ═══════════════════════════════════════════════════════════════
-  #  BANK WEBSITES — 20 endpoints
-  # ═══════════════════════════════════════════════════════════════
-
-  - group: "Bank Website"
-
-    - name: "HDFC Bank"
-      url: "https://www.hdfc.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "ICICI Bank"
-      url: "https://www.icici.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "SBI Website"
-      url: "https://www.onlinesbi.sbi/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Kotak Mahindra"
-      url: "https://www.kotak.bank.in/en/home.html"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Kotak811"
-      url: "https://www.kotak811.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Axis Bank"
-      url: "https://www.axis.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Yes Bank"
-      url: "https://www.yesbank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[CONNECTED] == true"
-      alerts: []
-
-    - name: "IndusInd Bank"
-      url: "https://www.indusind.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "IDBI Bank"
-      url: "https://www.idbi.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "IDFC FIRST Bank"
-      url: "https://www.idfcfirst.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Federal Bank"
-      url: "https://www.federal.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "RBL Bank"
-      url: "https://www.rbl.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Bandhan Bank"
-      url: "https://www.bandhan.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "DBS Bank India"
-      url: "https://www.dbs.bank.in/in/index/default.page"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "PNB"
-      url: "https://www.pnbindia.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[CONNECTED] == true"
-      alerts: []
-
-    - name: "Canara Bank"
-      url: "https://www.canarabank.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Union Bank of India"
-      url: "https://unionbankonline.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Indian Bank"
-      url: "https://indianbank.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Indian Overseas Bank"
-      url: "https://www.iob.bank.in/en/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
-
-    - name: "Ujjivan SFB"
-      url: "https://www.ujjivansfb.bank.in/"
-      follow_redirects: true
-      interval: 5m
-      conditions:
-        - "[STATUS] == 200"
-      alerts: []
+- name: SBI Retail
+  group: NetBanking
+  url: https://retail.onlinesbi.sbi/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: PNB Retail
+  group: NetBanking
+  url: https://iretail.pnb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Canara Online
+  group: NetBanking
+  url: https://online.canarabank.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Indian Bank
+  group: NetBanking
+  url: https://netbanking.indianbank.bank.in/jsp/startIBPreview.jsp
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Union Bank
+  group: NetBanking
+  url: https://unionbankonline.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Baroda NetBanking
+  group: NetBanking
+  url: https://mllps.bankofbaroda.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: IOB NetBanking
+  group: NetBanking
+  url: https://netbanking.iob.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: UCO E-Banking
+  group: NetBanking
+  url: https://ebanking.uco.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: IDBI E-Banking
+  group: NetBanking
+  url: https://ebanking.idbi.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Central Bank
+  group: NetBanking
+  url: https://www.inb.centralbank.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Maharashtra Online
+  group: NetBanking
+  url: https://www.bankofmaharashtra.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: J&K NetBanking
+  group: NetBanking
+  url: https://netbanking.jkb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: CUB Online
+  group: NetBanking
+  url: https://onlinebanking.cub.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: AU NetBanking
+  group: NetBanking
+  url: https://netbanking.au.bank.in/drb/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: ICICI Retail
+  group: NetBanking
+  url: https://retailnetbanking.icici.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Kotak NetBanking
+  group: NetBanking
+  url: https://netbanking.kotak.bank.in/knb2/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: IndusInd IndusNet
+  group: NetBanking
+  url: https://indusnet.indusind.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Federal FedNet
+  group: NetBanking
+  url: https://fednet.federal.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: IDFC FIRST
+  group: NetBanking
+  url: https://www.my.idfcfirst.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: RBL Digital
+  group: NetBanking
+  url: https://digitalcug.rbl.bank.in/fe-dsa/savings
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: DCB Digital
+  group: NetBanking
+  url: https://digitalservices.dcb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: CSB NetBanking
+  group: NetBanking
+  url: https://netbanking.csb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Dhanlaxmi Bank
+  group: NetBanking
+  url: https://www.dhan.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: KVB NetBanking
+  group: NetBanking
+  url: https://www.kvb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: TMB NetBanking
+  group: NetBanking
+  url: https://www.ib.tmbonline.bank.in/obmb/?bank_id=TMB
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Equitas SFB
+  group: NetBanking
+  url: https://inet.equitas.bank.in/EquitasConsumerApp/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Ujjivan SFB
+  group: NetBanking
+  url: https://netbanking.ujjivansfb.bank.in/Ujjivan/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Jana SFB
+  group: NetBanking
+  url: https://ebanking.jana.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Bandhan Bank
+  group: NetBanking
+  url: https://retail.bandhan.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: DBS Bank India
+  group: NetBanking
+  url: https://mobile-banking.dbs.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Deutsche India
+  group: NetBanking
+  url: https://online.deutsche.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: HDFC Bank
+  group: Bank Website
+  url: https://www.hdfc.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: ICICI Bank
+  group: Bank Website
+  url: https://www.icici.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Kotak Mahindra
+  group: Bank Website
+  url: https://www.kotak.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Axis Bank
+  group: Bank Website
+  url: https://www.axis.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Yes Bank
+  group: Bank Website
+  url: https://www.yes.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: SBI
+  group: Bank Website
+  url: https://www.sbi.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: PNB
+  group: Bank Website
+  url: https://www.pnb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Canara Bank
+  group: Bank Website
+  url: https://www.canarabank.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Bank of Baroda
+  group: Bank Website
+  url: https://www.bankofbaroda.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Indian Bank
+  group: Bank Website
+  url: https://www.indianbank.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Bandhan Bank
+  group: Bank Website
+  url: https://www.bandhan.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: IDFC FIRST Bank
+  group: Bank Website
+  url: https://www.idfcfirst.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: J&K Bank
+  group: Bank Website
+  url: https://www.jkb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Federal Bank
+  group: Bank Website
+  url: https://www.federal.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: KVB
+  group: Bank Website
+  url: https://www.kvb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: CSB Bank
+  group: Bank Website
+  url: https://www.csb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Dhanlaxmi Bank Web
+  group: Bank Website
+  url: https://www.dhan.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Equitas SFB Web
+  group: Bank Website
+  url: https://www.equitas.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: Ujjivan SFB Web
+  group: Bank Website
+  url: https://www.ujjivansfb.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
+- name: City Union Bank
+  group: Bank Website
+  url: https://www.cub.bank.in/
+  interval: 5m
+  follow_redirects: true
+  conditions:
+  - '[STATUS] == 200'
+  alerts: []
