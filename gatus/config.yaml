@@ -190,7 +190,7 @@ endpoints:
 
   - group: "NetBanking"
     name: "AU NetBanking"
-    url: "https://netbanking.au.bank.in/"
+    url: "https://netbanking.au.bank.in/drb/"
     interval: 5m
     conditions:
       - "[STATUS] == 200"

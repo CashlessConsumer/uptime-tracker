@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60">
+  <defs>
+    <style>.cc { fill: #10b981; font-family: Inter, system-ui, sans-serif; font-weight: 800; font-size: 28px; }
+    .sub { fill: #64748b; font-family: Inter, system-ui, sans-serif; font-size: 10px; }</style>
+  </defs>
+  <text x="10" y="38" class="cc">CC Uptime</text>
+  <text x="112" y="50" class="sub">Cashlessconsumer</text>
+</svg>
