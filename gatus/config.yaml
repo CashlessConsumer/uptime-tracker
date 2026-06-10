@@ -5,6 +5,7 @@
 announcements:
 - message: This dashboard is in Alpha — endpoints and data are subject to change without
     notice.
+  timestamp: "2026-06-10T05:09:07Z"
   type: information
 endpoints:
 - alerts: []
