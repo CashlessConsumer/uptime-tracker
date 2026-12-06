@@ -72,8 +72,13 @@ Add or fix an endpoint by editing `ENDPOINTS` in `gatus/build_config.py`, then:
 ```bash
 python3 gatus/build_config.py
 GATUS_CONFIG_PATH=gatus/config.yaml /path/to/gatus   # local sanity check on :8080
-flyctl deploy
+flyctl deploy -a bank-uptime-tracker --remote-only
 ```
+
+The image copies the gatus binary from `twinproduction/gatus:latest`, so a
+deploy can pick up a newer gatus than the config was tested against. If the app
+starts crash-looping on a config error, `flyctl releases rollback` and re-check
+the config against the version you roll back to.
 
 Verify from an Indian vantage before trusting a keyword condition — several
 banks serve different content (or block entirely) depending on where the request
