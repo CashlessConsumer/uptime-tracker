@@ -1,449 +1,483 @@
-# Cashlessconsumer Uptime Watch — monitors Indian bank netbanking endpoints
+# Cashlessconsumer Uptime Watch
 # Live at https://uptime.cashlessconsumer.in
-# Source: https://github.com/CCAgentOrg/uptime-tracker
-
+#
+# GENERATED FILE — edit gatus/build_config.py, then: python3 gatus/build_config.py
+#
+# Results are persisted to sqlite on the Fly volume (/data/gatus.db).
+# The dashboard renders the last seven days; backup.sh prunes at 90 days.
+storage:
+  type: sqlite
+  path: /data/gatus.db
+  caching: false
+  maximum-number-of-results: 2016
+  maximum-number-of-events: 50
 announcements:
-- message: This dashboard is in Alpha — endpoints and data are subject to change without
-    notice.
-  timestamp: "2026-06-10T05:09:07Z"
-  type: information
+- type: information
+  timestamp: "2026-12-06T13:53:18Z"
+  message: "History is now kept across restarts. Percentages cover the last seven days, and outages are timestamped — quotable, not just visible."
 endpoints:
-- alerts: []
-  conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+- group: NetBanking
+  name: "SBI NetBanking"
+  url: "https://retail.onlinesbi.sbi/"
   interval: 5m
-  name: SBI Retail
-  url: https://retail.onlinesbi.sbi/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*SBI*)"
+- group: NetBanking
+  name: "PNB NetBanking"
+  url: "https://iretail.pnb.bank.in/"
   interval: 5m
-  name: PNB Retail
-  url: https://iretail.pnb.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*PNB*)"
+- group: NetBanking
+  name: "Indian Bank NetBanking"
+  url: "https://netbanking.indianbank.bank.in/jsp/startIBPreview.jsp"
   interval: 5m
-  name: Canara Online
-  url: https://online.canarabank.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "Union Bank NetBanking"
+  url: "https://unionbankonline.bank.in/"
   interval: 5m
-  name: Indian Bank
-  url: https://netbanking.indianbank.bank.in/jsp/startIBPreview.jsp
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Union Bank*)"
+- group: NetBanking
+  name: "IOB NetBanking"
+  url: "https://netbanking.iob.bank.in/"
   interval: 5m
-  name: Union Bank
-  url: https://unionbankonline.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "UCO NetBanking"
+  url: "https://ebanking.uco.bank.in/"
   interval: 5m
-  name: Baroda NetBanking
-  url: https://mllps.bankofbaroda.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*UCO*)"
+- group: NetBanking
+  name: "IDBI NetBanking"
+  url: "https://ebanking.idbi.bank.in/"
   interval: 5m
-  name: IOB NetBanking
-  url: https://netbanking.iob.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "J&K NetBanking"
+  url: "https://netbanking.jkb.bank.in/"
   interval: 5m
-  name: UCO E-Banking
-  url: https://ebanking.uco.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*J&K*)"
+- group: NetBanking
+  name: "City Union NetBanking"
+  url: "https://onlinebanking.cub.bank.in/"
   interval: 5m
-  name: IDBI E-Banking
-  url: https://ebanking.idbi.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*City Union*)"
+- group: NetBanking
+  name: "ICICI NetBanking"
+  url: "https://retailnetbanking.icici.bank.in/"
   interval: 5m
-  name: Central Bank
-  url: https://www.inb.centralbank.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*ICICI*)"
+- group: NetBanking
+  name: "Kotak NetBanking"
+  url: "https://netbanking.kotak.bank.in/knb2/"
   interval: 5m
-  name: Maharashtra Online
-  url: https://www.bankofmaharashtra.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kotak*)"
+- group: NetBanking
+  name: "IndusInd NetBanking"
+  url: "https://indusnet.indusind.bank.in/"
   interval: 5m
-  name: J&K NetBanking
-  url: https://netbanking.jkb.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*IndusInd*)"
+- group: NetBanking
+  name: "Federal NetBanking"
+  url: "https://fednet.federal.bank.in/"
   interval: 5m
-  name: CUB Online
-  url: https://onlinebanking.cub.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*FedNet*)"
+- group: NetBanking
+  name: "IDFC FIRST NetBanking"
+  url: "https://www.my.idfcfirst.bank.in/"
   interval: 5m
-  name: AU NetBanking
-  url: https://netbanking.au.bank.in/drb/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*IDFC*)"
+- group: NetBanking
+  name: "RBL NetBanking"
+  url: "https://digitalcug.rbl.bank.in/fe-dsa/savings"
   interval: 5m
-  name: ICICI Retail
-  url: https://retailnetbanking.icici.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*RBL*)"
+- group: NetBanking
+  name: "CSB NetBanking"
+  url: "https://netbanking.csb.bank.in/"
   interval: 5m
-  name: Kotak NetBanking
-  url: https://netbanking.kotak.bank.in/knb2/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "TMB NetBanking"
+  url: "https://www.ib.tmbonline.bank.in/obmb/?bank_id=TMB"
   interval: 5m
-  name: IndusInd IndusNet
-  url: https://indusnet.indusind.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*TMB*)"
+- group: NetBanking
+  name: "Equitas NetBanking"
+  url: "https://ib.equip.equitas.bank.in/login"
   interval: 5m
-  name: Federal FedNet
-  url: https://fednet.federal.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Equitas*)"
+- group: NetBanking
+  name: "Ujjivan NetBanking"
+  url: "https://netbankingezy.ujjivansfb.bank.in/RetailBanking/"
   interval: 5m
-  name: IDFC FIRST
-  url: https://www.my.idfcfirst.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "Jana NetBanking"
+  url: "https://ebanking.jana.bank.in/"
   interval: 5m
-  name: RBL Digital
-  url: https://digitalcug.rbl.bank.in/fe-dsa/savings
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "Bandhan NetBanking"
+  url: "https://retail.bandhan.bank.in/"
   interval: 5m
-  name: DCB Digital
-  url: https://digitalservices.dcb.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "DBS NetBanking"
+  url: "https://mobile-banking.dbs.bank.in/"
   interval: 5m
-  name: CSB NetBanking
-  url: https://netbanking.csb.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "Deutsche NetBanking"
+  url: "https://online.deutsche.bank.in/"
   interval: 5m
-  name: Dhanlaxmi Bank
-  url: https://www.dhan.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Deutsche*)"
+- group: NetBanking
+  name: "Doha Bank NetBanking"
+  url: "https://dbankonline.dohabank.bank.in/"
   interval: 5m
-  name: KVB NetBanking
-  url: https://www.kvb.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: Bank Website
+  name: "SBI"
+  url: "https://sbi.bank.in/"
   interval: 5m
-  name: TMB NetBanking
-  url: https://www.ib.tmbonline.bank.in/obmb/?bank_id=TMB
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*SBI*)"
+- group: Bank Website
+  name: "PNB"
+  url: "https://www.pnb.bank.in/"
   interval: 5m
-  name: Equitas SFB
-  url: https://inet.equitas.bank.in/EquitasConsumerApp/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*PNB*)"
+- group: Bank Website
+  name: "Canara Bank"
+  url: "https://www.canarabank.bank.in/"
   interval: 5m
-  name: Ujjivan SFB
-  url: https://netbanking.ujjivansfb.bank.in/Ujjivan/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Canara*)"
+- group: Bank Website
+  name: "Bank of Baroda"
+  url: "https://www.bankofbaroda.bank.in/"
   interval: 5m
-  name: Jana SFB
-  url: https://ebanking.jana.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bank of Baroda*)"
+- group: Bank Website
+  name: "Indian Bank"
+  url: "https://www.indianbank.bank.in/"
   interval: 5m
-  name: Bandhan Bank
-  url: https://retail.bandhan.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Indian Bank*)"
+- group: Bank Website
+  name: "Central Bank"
+  url: "https://www.centralbank.bank.in/"
   interval: 5m
-  name: DBS Bank India
-  url: https://mobile-banking.dbs.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: NetBanking
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central Bank*)"
+- group: Bank Website
+  name: "Bank of Maharashtra"
+  url: "https://www.bankofmaharashtra.bank.in/"
   interval: 5m
-  name: Deutsche India
-  url: https://online.deutsche.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Maharashtra*)"
+- group: Bank Website
+  name: "HDFC Bank"
+  url: "https://www.hdfc.bank.in/"
   interval: 5m
-  name: HDFC Bank
-  url: https://www.hdfc.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*HDFC*)"
+- group: Bank Website
+  name: "ICICI Bank"
+  url: "https://www.icici.bank.in/"
   interval: 5m
-  name: ICICI Bank
-  url: https://www.icici.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*ICICI*)"
+- group: Bank Website
+  name: "Kotak Mahindra"
+  url: "https://www.kotak.bank.in/"
   interval: 5m
-  name: Kotak Mahindra
-  url: https://www.kotak.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kotak*)"
+- group: Bank Website
+  name: "Axis Bank"
+  url: "https://www.axis.bank.in/"
   interval: 5m
-  name: Axis Bank
-  url: https://www.axis.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Axis*)"
+- group: Bank Website
+  name: "Bandhan Bank"
+  url: "https://www.bandhan.bank.in/"
   interval: 5m
-  name: Yes Bank
-  url: https://www.yes.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bandhan*)"
+- group: Bank Website
+  name: "IDFC FIRST Bank"
+  url: "https://www.idfcfirst.bank.in/"
   interval: 5m
-  name: SBI
-  url: https://www.sbi.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*IDFC*)"
+- group: Bank Website
+  name: "KVB"
+  url: "https://www.kvb.bank.in/"
   interval: 5m
-  name: PNB
-  url: https://www.pnb.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: Bank Website
+  name: "Dhanlaxmi Bank"
+  url: "https://www.dhan.bank.in/"
   interval: 5m
-  name: Canara Bank
-  url: https://www.canarabank.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dhanlaxmi*)"
+- group: Bank Website
+  name: "DCB Bank"
+  url: "https://www.dcb.bank.in/"
   interval: 5m
-  name: Bank of Baroda
-  url: https://www.bankofbaroda.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*DCB*)"
+- group: Bank Website
+  name: "Ujjivan SFB"
+  url: "https://www.ujjivansfb.bank.in/"
   interval: 5m
-  name: Indian Bank
-  url: https://www.indianbank.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ujjivan*)"
+- group: Bank Website
+  name: "Punjab & Sind Bank"
+  url: "https://punjabandsind.bank.in/"
   interval: 5m
-  name: Bandhan Bank
-  url: https://www.bandhan.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Punjab*)"
+- group: Bank Website
+  name: "Karnataka Bank"
+  url: "https://www.karnatakabank.bank.in/"
   interval: 5m
-  name: IDFC FIRST Bank
-  url: https://www.idfcfirst.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Karnataka*)"
+- group: Bank Website
+  name: "SBM Bank India"
+  url: "https://www.sbm.bank.in/"
   interval: 5m
-  name: J&K Bank
-  url: https://www.jkb.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*SBM*)"
+- group: Bank Website
+  name: "HSBC India"
+  url: "https://hsbc.bank.in/"
   interval: 5m
-  name: Federal Bank
-  url: https://www.federal.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*HSBC*)"
+- group: Bank Website
+  name: "Nainital Bank"
+  url: "https://www.nainitalbank.bank.in/"
   interval: 5m
-  name: KVB
-  url: https://www.kvb.bank.in/
-- alerts: []
+  client:
+    timeout: 15s
   conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
-  interval: 5m
-  name: CSB Bank
-  url: https://www.csb.bank.in/
-- alerts: []
-  conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
-  interval: 5m
-  name: Dhanlaxmi Bank Web
-  url: https://www.dhan.bank.in/
-- alerts: []
-  conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
-  interval: 5m
-  name: Equitas SFB Web
-  url: https://www.equitas.bank.in/
-- alerts: []
-  conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
-  interval: 5m
-  name: Ujjivan SFB Web
-  url: https://www.ujjivansfb.bank.in/
-- alerts: []
-  conditions:
-  - '[STATUS] == 200'
-  follow_redirects: true
-  group: Bank Website
-  interval: 5m
-  name: City Union Bank
-  url: https://www.cub.bank.in/
-logo: data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iNjAiPjx0ZXh0IHg9IjAiIHk9IjQwIiBmb250LWZhbWlseT0iJ0ludGVyJywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNSIgZmlsbD0iIzZmNzI3YiI+Q2FzaGxlc3Njb25zdW1lciBVcHRpbWU8L3RleHQ+PC9zdmc+
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nainital*)"
 ui:
-  buttons:
-  - link: https://github.com/CCAgentOrg/uptime-tracker
-    name: GitHub Repo
-  - link: https://cashlessconsumer.in
-    name: Cashlessconsumer.in
-  - link: https://newsletter.cashlessconsumer.in
-    name: Subscribe
-  custom-css: |-
-    .dashboard-subheading {
-      background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
-      color: #856404;
-      border: 1px solid #ffc107;
-      border-radius: 8px;
-      padding: 14px 20px;
-      margin: 16px 0;
-      font-size: 0.95rem;
-      font-weight: 500;
-      text-align: center;
-    }
-    .dashboard-subheading::before { content: '🚧️ '; }
-    .dashboard-subheading::after { content: ' 🚧️'; }
-  dark-mode: true
-  dashboard-heading: ⚠️ Alpha — Indian Bank Uptime Watch
-  dashboard-subheading: This dashboard is in active development. Endpoints, groups,
-    and intervals may change. Data may be reset between deployments. Not for production
-    use.
-  default-filter-by: none
+  dashboard-heading: "Indian Bank Uptime Watch"
+  dashboard-subheading: "46 public entry points across 38 banks, checked every five minutes. A row is green only when the page answers 200, still contains the content we expect, and its TLS certificate has more than 14 days left. It says nothing about UPI, IMPS, cards or ATMs, and banks that block overseas probes are not listed — see Method & caveats."
   default-sort-by: group
-  header: © Cashlessconsumer — Indian Bank Uptime Watch
+  default-filter-by: none
+  header: "© Cashlessconsumer — Indian Bank Uptime Watch"
+  buttons:
+  - name: Plain-language view
+    link: https://cashlessconsumer.zo.space/uptime
+  - name: Method & caveats
+    link: https://cashlessconsumer.zo.space/uptime-method
+  - name: cashlessconsumer.in
+    link: https://cashlessconsumer.in
+  - name: DPI Watch newsletter
+    link: https://dpiwatch.cashlessconsumer.in

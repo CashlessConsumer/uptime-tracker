@@ -13,5 +13,12 @@ kill_signal = "SIGTERM"
   source = "uptime_data"
   destination = "/data"
 
+# 7 days of results for 46 endpoints is held in memory; 256MB ran close to the
+# ceiling once sqlite storage was added.
+[[vm]]
+  memory = "512mb"
+  cpu_kind = "shared"
+  cpus = 1
+
 [deploy]
   strategy = "immediate"
