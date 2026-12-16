@@ -95,7 +95,7 @@
         "guid": "infra-24-months",
         "status": "active",
         "name": "24 months of E2E Networks India VPS to scale Bank Uptime Watch to all Indian banks",
-        "description": "Preferred: in-kind compute grant of one E2E Networks VPS (E1LC-2.6GB or nearest 2 vCPU / 6 GB plan, Delhi NCR or Chennai) for 24 months, list value INR 25,319 incl. 18% GST (INR 894.02/month + GST). Fallback: one-time INR 26,000 cash grant to pay E2E Networks directly for 24 months (INR 25,319 + INR 681 buffer). The grant is specifically to scale Indian Bank Uptime Watch from 710 banks to all 1,291 active-bank records in Bank Registry (portal + NetBanking endpoints, with explicit probe-blocked/no-endpoint states) and keep the service running on Indian-vantage compute. Gatus + SQLite history run on the Indian-vantage VPS; Turso/libSQL archive remains Free after write optimisation; Bank Registry stays on free GitHub Pages/Actions; Oracle Always Free used as secondary vantage. Maintenance time is volunteered.",
+        "description": "Preferred: 24 months of E2E Networks India VPS compute in kind (E1LC-2.6GB or nearest 2 vCPU/6 GB), list value INR 25,319 incl GST. Fallback: one-time INR 26,000 cash grant to pay E2E directly. Scales Indian Bank Uptime Watch from 710 to all 1,291 active banks in Bank Registry, adds portal + NetBanking endpoints, and keeps Gatus/SQLite on Indian-vantage compute. Turso archive and GitHub Pages stay free; Oracle Always Free is secondary vantage.",
         "amount": 26000,
         "currency": "INR",
         "frequency": "one-time",
