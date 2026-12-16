@@ -50,12 +50,30 @@ Indian vantage point is the fix; see "Next" below.
 
 ## Data
 
-- Gatus stores results in sqlite at `/data/gatus.db` on the Fly volume, so
+- Gatus stores hot results in sqlite at `/data/gatus.db` on the Fly volume, so
   history survives deploys and restarts.
 - The dashboard renders the last 7 days (`maximum-number-of-results: 2016` at a
   5-minute interval); hourly uptime buckets cover the same 90-day window.
 - `maintain.py` (cron, every 30 min) prunes raw results, hourly buckets and
-  events at 90 days. Nothing leaves the volume; there is no off-box copy.
+  events at 90 days.
+- `archive.py` (cron, hourly at :17) incrementally upserts new rows to the
+  **Turso** archive database using the libsql HTTP pipeline API. Cursors live in
+  `/data/archive_state.json`; all tables use natural keys so reruns are
+  idempotent. Config: `TURSO_DATABASE_URL` and `TURSO_AUTH_TOKEN` (Fly secrets),
+  optional `ARCHIVE_STATE`, `ARCHIVE_BATCH_ROWS` (default 300).
+
+Archive tables: `endpoints`, `endpoint_results`,
+`endpoint_result_conditions`, `endpoint_events`, `endpoint_uptimes` — same
+shapes as Gatus, keyed by `(endpoint_key, timestamp)` (or hour for uptimes).
+Timestamps in the archive are normalised to UTC ISO-8601.
+
+Quick check from a Turso session:
+
+```sql
+SELECT COUNT(*), MIN(timestamp), MAX(timestamp) FROM endpoint_results;
+SELECT endpoint_key, timestamp, status, errors
+FROM endpoint_results WHERE success = 0 ORDER BY timestamp DESC LIMIT 20;
+```
 
 ## Layout
 
@@ -65,6 +83,8 @@ gatus/config.yaml       generated; do not hand-edit
 Dockerfile              gatus binary + cron for retention
 fly.toml                app bank-uptime-tracker, sin region, 512 MB, volume uptime_data
 maintain.py             retention pruning (90 days)
+archive.py              incremental offload to Turso
+archive.sh              cron wrapper for archive.py
 ```
 
 Add or fix an endpoint by editing `ENDPOINTS` in `gatus/build_config.py`, then:

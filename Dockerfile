@@ -7,9 +7,11 @@ COPY --from=twinproduction/gatus:latest /gatus /gatus
 COPY gatus/config.yaml /config/config.yaml
 COPY maintain.sh /maintain.sh
 COPY maintain.py /maintain.py
-RUN chmod +x /maintain.sh /maintain.py
+COPY archive.sh /archive.sh
+COPY archive.py /archive.py
+RUN chmod +x /maintain.sh /maintain.py /archive.sh /archive.py
 
-RUN echo '*/30 * * * * /maintain.sh' > /var/spool/cron/crontabs/root
+RUN printf '*/30 * * * * /maintain.sh\n17 * * * * /archive.sh\n' > /var/spool/cron/crontabs/root
 
 EXPOSE 8080
 
