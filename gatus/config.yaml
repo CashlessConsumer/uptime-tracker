@@ -13,7 +13,7 @@ storage:
   maximum-number-of-events: 50
 announcements:
 - type: information
-  timestamp: "2026-12-16T14:52:59Z"
+  timestamp: "2026-12-16T15:06:06Z"
   message: "History is now kept across restarts. Percentages cover the last seven days, and outages are timestamped — quotable, not just visible."
 endpoints:
 - group: NetBanking
@@ -879,7 +879,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Shinhan*)"
+  - "[BODY] == pat(*shinhan*)"
 - group: Bank Website
   name: "AB Bank PLC"
   url: "http://abbl.com/mumbai-branch/"
@@ -974,7 +974,7 @@ endpoints:
     timeout: 15s
   conditions:
   - "[STATUS] == 200"
-  - "[BODY] == pat(*National*)"
+  - "[BODY] == pat(*national*)"
 - group: Bank Website
   name: "Bank of Ceylon"
   url: "https://www.boc.lk/"
@@ -1172,7 +1172,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Nanded*)"
+  - "[BODY] == pat(*nanded*)"
 - group: Bank Website
   name: "Kangra Central Co-operative Bank"
   url: "http://kccbhp.bank.in/"
@@ -1231,7 +1231,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Basaveshwar*)"
+  - "[BODY] == pat(*basaveshwar*)"
 - group: Bank Website
   name: "Shillong Co-operative Urban Bank"
   url: "https://scub.bank.in/"
@@ -1956,7 +1956,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Patil*)"
+  - "[BODY] == pat(*patil*)"
 - group: Bank Website
   name: "Shri Mahalaxmi Co-operative Bank Kolhapur"
   url: "https://smcbl.bank.in/"
@@ -2146,7 +2146,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Sahakari*)"
+  - "[BODY] == pat(*SAHAKARI*)"
 - group: Bank Website
   name: "Surat Mercantile Co-operative Bank"
   url: "https://sumco.bank.in/"
@@ -2624,7 +2624,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Sadalga*)"
+  - "[BODY] == pat(*sadalga*)"
 - group: Bank Website
   name: "Jhajjar Central Co-operative Bank"
   url: "http://jhajjardccb.bank.in/"
@@ -2661,7 +2661,7 @@ endpoints:
     timeout: 15s
   conditions:
   - "[STATUS] == 200"
-  - "[BODY] == pat(*Kendriya*)"
+  - "[BODY] == pat(*KENDRIYA*)"
 - group: Bank Website
   name: "Jila Sahakari Kendriya Bank Mydt Panna"
   url: "https://dccbpanna.bank.in/"
@@ -2929,7 +2929,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Mahantesh*)"
+  - "[BODY] == pat(*mahantesh*)"
 - group: Bank Website
   name: "Sir M Visvesvaraya Co-operative Bank"
   url: "https://smvcb.bank.in/"
@@ -3308,7 +3308,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*SAHAKARI*)"
+  - "[BODY] == pat(*Sahakari*)"
 - group: Bank Website
   name: "Malda District Central Co-operative Bank"
   url: "https://maldadccb.bank.in/"
@@ -4163,7 +4163,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Firozabad*)"
+  - "[BODY] == pat(*firozabad*)"
 - group: Bank Website
   name: "Gandhidham Co-operative Bank"
   url: "https://gcbl.bank.in/"
@@ -4193,7 +4193,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Gokak*)"
+  - "[BODY] == pat(*gokak*)"
 - group: Bank Website
   name: "Gurgaon Central Co-operative Bank"
   url: "https://gurgaondccb.bank.in/"
@@ -4389,7 +4389,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Bhind*)"
+  - "[BODY] == pat(*BHIND*)"
 - group: Bank Website
   name: "Jila Sahakari Kendriya Bank Maryadit Chhindwara"
   url: "https://jskbchhindwara.bank.in/"
@@ -4449,7 +4449,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Ratlam*)"
+  - "[BODY] == pat(*RATLAM*)"
 - group: Bank Website
   name: "Jila Sahakari Kendriya Bank Mydt Rewa"
   url: "https://dccbrewa.bank.in/"
@@ -5181,7 +5181,7 @@ endpoints:
     timeout: 15s
   conditions:
   - "[STATUS] == 200"
-  - "[BODY] == pat(*Ace*)"
+  - "[BODY] == pat(*ACE*)"
 - group: Bank Website
   name: "Adv. Shamraoji Shinde Satyashodhak Bank"
   url: "https://satyashodhak.bank.in/"
@@ -5569,7 +5569,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Indore*)"
+  - "[BODY] == pat(*INDORE*)"
 - group: Bank Website
   name: "Jagruti Co-operative Urban Bank"
   url: "https://jagruticoop.bank.in/"
@@ -5828,7 +5828,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Nagrik*)"
+  - "[BODY] == pat(*nagrik*)"
 - group: Bank Website
   name: "Krishna Mercantile Co-operative Bank"
   url: "https://krishnabank.bank.in/"
@@ -5947,7 +5947,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*amravati*)"
+  - "[BODY] == pat(*Amravati*)"
 - group: Bank Website
   name: "Mahaveer Co-operative Bank"
   url: "https://mahaveerbank.bank.in/"
@@ -6036,7 +6036,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Muzaffarnagar*)"
+  - "[BODY] == pat(*muzaffarnagar*)"
 - group: Bank Website
   name: "Muzaffarpur Central Co-operative Bank"
   url: "https://dccbmuzaffarpur.bank.in/"
@@ -6106,7 +6106,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Paraspar*)"
+  - "[BODY] == pat(*PARASPAR*)"
 - group: Bank Website
   name: "Pragati Mahila Nagrik Sahakari Bank Bhilai"
   url: "https://pragatimahilabhilai.bank.in/"
@@ -6146,7 +6146,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Employees*)"
+  - "[BODY] == pat(*EMPLOYEES*)"
 - group: Bank Website
   name: "Rajlaxmi Urban Co-operative Bank"
   url: "https://rajlaxmi.bank.in/"
@@ -6345,7 +6345,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Urban*)"
+  - "[BODY] == pat(*URBAN*)"
 - group: Bank Website
   name: "Sircilla Co-operative Urban Bank"
   url: "https://sircilla.bank.in/"
@@ -6375,7 +6375,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Souhardha*)"
+  - "[BODY] == pat(*SOUHARDHA*)"
 - group: Bank Website
   name: "Sree Narayana Guru Co-operative Bank"
   url: "https://sngc.bank.in/"
@@ -6593,7 +6593,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Audhyogik*)"
+  - "[BODY] == pat(*AUDHYOGIK*)"
 - group: Bank Website
   name: "Wai Urban Co-operative Bank"
   url: "https://wai.bank.in/"
@@ -6728,7 +6728,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Hadagali*)"
+  - "[BODY] == pat(*hadagali*)"
 - group: Bank Website
   name: "Hubli Urban Co-operative Bank"
   url: "https://hubliurban.bank.in/"
@@ -6991,7 +6991,7 @@ endpoints:
     timeout: 15s
   conditions:
   - "[STATUS] == 200"
-  - "[BODY] == pat(*Basaveshwar*)"
+  - "[BODY] == pat(*BASAVESHWAR*)"
 - group: Bank Website
   name: "Siddheshwar Urban Co-operative Bank Maryadit Sillod"
   url: "https://sucbsillod.bank.in/"
@@ -7206,7 +7206,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Shinhan*)"
+  - "[BODY] == pat(*shinhan*)"
 - group: NetBanking
   name: "Dombivli Nagari Sahakari Bank NetBanking"
   url: "https://online.dns.bank.in/"
@@ -7225,7 +7225,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*Latur*)"
+  - "[BODY] == pat(*latur*)"
 - group: NetBanking
   name: "MAHESH SAHAKARI BANK LTD PUNE NetBanking"
   url: "https://ib.maheshbankpune.bank.in/"
@@ -7235,7 +7235,7 @@ endpoints:
   conditions:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
-  - "[BODY] == pat(*MAHESH*)"
+  - "[BODY] == pat(*Mahesh*)"
 - group: NetBanking
   name: "Sarvodaya Sahakari Bank NetBanking"
   url: "https://netbanking.ssbl.bank.in/"

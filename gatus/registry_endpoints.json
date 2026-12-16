@@ -344,7 +344,7 @@
    "group": "Bank Website",
    "name": "Shinhan Bank",
    "url": "https://in.shinhanglobal.com/",
-   "needle": "Shinhan",
+   "needle": "shinhan",
    "bank_id": "shinhan-bank",
    "kind": "registry-website"
   },
@@ -424,7 +424,7 @@
    "group": "Bank Website",
    "name": "Bank of America National Association",
    "url": "http://bofa-india.com/",
-   "needle": "National",
+   "needle": "national",
    "bank_id": "bank-of-america-national-association",
    "kind": "registry-website"
   },
@@ -584,7 +584,7 @@
    "group": "Bank Website",
    "name": "Nanded District Central Co-operative Bank",
    "url": "https://nandeddcc.bank.in/",
-   "needle": "Nanded",
+   "needle": "nanded",
    "bank_id": "nanded-district-central-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -632,7 +632,7 @@
    "group": "Bank Website",
    "name": "Shree Basaveshwar Urban Co-operative Bank",
    "url": "https://shreebasaveshwar.bank.in/",
-   "needle": "Basaveshwar",
+   "needle": "basaveshwar",
    "bank_id": "shree-basaveshwar-urban-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -1216,7 +1216,7 @@
    "group": "Bank Website",
    "name": "Shri D T Patil Co-operative Bank",
    "url": "https://dtpatil.bank.in/",
-   "needle": "Patil",
+   "needle": "patil",
    "bank_id": "shri-d-t-patil-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -1368,7 +1368,7 @@
    "group": "Bank Website",
    "name": "Shri Ganesh Sahakari Bank",
    "url": "https://sgc.bank.in/",
-   "needle": "Sahakari",
+   "needle": "SAHAKARI",
    "bank_id": "shri-ganesh-sahakari-bank",
    "kind": "registry-apex"
   },
@@ -1752,7 +1752,7 @@
    "group": "Bank Website",
    "name": "Janata Co-operative Bank Sadalga",
    "url": "https://janatabanksadalga.bank.in/",
-   "needle": "Sadalga",
+   "needle": "sadalga",
    "bank_id": "janata-co-operative-bank-sadalga",
    "kind": "registry-apex"
   },
@@ -1784,7 +1784,7 @@
    "group": "Bank Website",
    "name": "Jila Sahakari Kendriya Bank Mydt Dhar",
    "url": "http://jskbdhar.bank.in/",
-   "needle": "Kendriya",
+   "needle": "KENDRIYA",
    "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
    "kind": "registry-apex"
   },
@@ -2000,7 +2000,7 @@
    "group": "Bank Website",
    "name": "Shri Vijay Mahantesh Co-operative Bank",
    "url": "https://shrivijaymahantesh.bank.in/",
-   "needle": "Mahantesh",
+   "needle": "mahantesh",
    "bank_id": "shri-vijay-mahantesh-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -2304,7 +2304,7 @@
    "group": "Bank Website",
    "name": "MAHESH SAHAKARI BANK LTD PUNE",
    "url": "https://maheshbankpune.bank.in/",
-   "needle": "SAHAKARI",
+   "needle": "Sahakari",
    "bank_id": "mahesh-sahakari-bank-ltd-pune",
    "kind": "registry-apex"
   },
@@ -2992,7 +2992,7 @@
    "group": "Bank Website",
    "name": "Firozabad Zila d Bank",
    "url": "https://dccbfirozabad.bank.in/",
-   "needle": "Firozabad",
+   "needle": "firozabad",
    "bank_id": "firozabad-zila-d-bank",
    "kind": "registry-apex"
   },
@@ -3016,7 +3016,7 @@
    "group": "Bank Website",
    "name": "Gokak Urban Co-operative Credit Bank",
    "url": "https://gokakurban.bank.in/",
-   "needle": "Gokak",
+   "needle": "gokak",
    "bank_id": "gokak-urban-co-operative-credit-bank",
    "kind": "registry-apex"
   },
@@ -3176,7 +3176,7 @@
    "group": "Bank Website",
    "name": "Jila Sahakari Kendriya Bank Maryadit Bhind",
    "url": "https://jskbbhind.bank.in/",
-   "needle": "Bhind",
+   "needle": "BHIND",
    "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
    "kind": "registry-apex"
   },
@@ -3224,7 +3224,7 @@
    "group": "Bank Website",
    "name": "Jila Sahakari Kendriya Bank Mydt Ratlam",
    "url": "https://jskbratlam.bank.in/",
-   "needle": "Ratlam",
+   "needle": "RATLAM",
    "bank_id": "jila-sahakari-kendriya-bank-mydt-ratlam",
    "kind": "registry-apex"
   },
@@ -3816,7 +3816,7 @@
    "group": "Bank Website",
    "name": "Ace Co-operative Bank",
    "url": "http://acebank.bank.in/",
-   "needle": "Ace",
+   "needle": "ACE",
    "bank_id": "ace-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -4128,7 +4128,7 @@
    "group": "Bank Website",
    "name": "Indore Cloth Market Co-operative Bank",
    "url": "https://icmbankltd.bank.in/",
-   "needle": "Indore",
+   "needle": "INDORE",
    "bank_id": "indore-cloth-market-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -4336,7 +4336,7 @@
    "group": "Bank Website",
    "name": "Kota Mahila Nagrik Sahakari Bank",
    "url": "https://kotanagrik.bank.in/",
-   "needle": "Nagrik",
+   "needle": "nagrik",
    "bank_id": "kota-mahila-nagrik-sahakari-bank",
    "kind": "registry-apex"
   },
@@ -4432,7 +4432,7 @@
    "group": "Bank Website",
    "name": "Mahatma Fule Urban Co-operative Bank,amravati",
    "url": "https://mahatmafule.bank.in/",
-   "needle": "amravati",
+   "needle": "Amravati",
    "bank_id": "mahatma-fule-urban-co-operative-bank-amravati",
    "kind": "registry-apex"
   },
@@ -4504,7 +4504,7 @@
    "group": "Bank Website",
    "name": "Muzaffarnagar District Co-operative Bank",
    "url": "https://dcbmzn.bank.in/",
-   "needle": "Muzaffarnagar",
+   "needle": "muzaffarnagar",
    "bank_id": "muzaffarnagar-district-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -4560,7 +4560,7 @@
    "group": "Bank Website",
    "name": "Paraspar Sahayak Co-operative Bank",
    "url": "https://pscbl.bank.in/",
-   "needle": "Paraspar",
+   "needle": "PARASPAR",
    "bank_id": "paraspar-sahayak-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -4592,7 +4592,7 @@
    "group": "Bank Website",
    "name": "Railway Employees Co-operative Banking Society",
    "url": "https://recbs.bank.in/",
-   "needle": "Employees",
+   "needle": "EMPLOYEES",
    "bank_id": "railway-employees-co-operative-banking-society",
    "kind": "registry-apex"
   },
@@ -4752,7 +4752,7 @@
    "group": "Bank Website",
    "name": "Sind Co-operative Urban Bank",
    "url": "https://sind.bank.in/",
-   "needle": "Urban",
+   "needle": "URBAN",
    "bank_id": "sind-co-operative-urban-bank",
    "kind": "registry-apex"
   },
@@ -4776,7 +4776,7 @@
    "group": "Bank Website",
    "name": "Sree Charan Souhardha Co-operative Bank",
    "url": "https://sreecharan.bank.in/",
-   "needle": "Souhardha",
+   "needle": "SOUHARDHA",
    "bank_id": "sree-charan-souhardha-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -4952,7 +4952,7 @@
    "group": "Bank Website",
    "name": "Vyaparik Audhyogik Sahakari Bank",
    "url": "https://vyaparik.bank.in/",
-   "needle": "Audhyogik",
+   "needle": "AUDHYOGIK",
    "bank_id": "vyaparik-audhyogik-sahakari-bank",
    "kind": "registry-apex"
   },
@@ -5064,7 +5064,7 @@
    "group": "Bank Website",
    "name": "Hadagali Urban Co-operative Bank",
    "url": "https://hadagaliurban.bank.in/",
-   "needle": "Hadagali",
+   "needle": "hadagali",
    "bank_id": "hadagali-urban-co-operative-bank",
    "kind": "registry-apex"
   },
@@ -5280,7 +5280,7 @@
    "group": "Bank Website",
    "name": "Shri Basaveshwar Sahakari Bank Nyt.bagalkot",
    "url": "http://basaveshwar.bank.in/",
-   "needle": "Basaveshwar",
+   "needle": "BASAVESHWAR",
    "bank_id": "shri-basaveshwar-sahakari-bank-nyt-bagalkot",
    "kind": "registry-apex"
   },
@@ -5456,7 +5456,7 @@
    "group": "NetBanking",
    "name": "Shinhan Bank NetBanking",
    "url": "https://ib.shinhanbankindia.bank.in/",
-   "needle": "Shinhan",
+   "needle": "shinhan",
    "bank_id": "shinhan-bank",
    "kind": "registry-netbanking"
   },
@@ -5472,7 +5472,7 @@
    "group": "NetBanking",
    "name": "Latur Urban Co-operative Bank Latur NetBanking",
    "url": "https://netbanking.latururban.bank.in/",
-   "needle": "Latur",
+   "needle": "latur",
    "bank_id": "latur-urban-co-operative-bank-latur",
    "kind": "registry-netbanking"
   },
@@ -5480,7 +5480,7 @@
    "group": "NetBanking",
    "name": "MAHESH SAHAKARI BANK LTD PUNE NetBanking",
    "url": "https://ib.maheshbankpune.bank.in/",
-   "needle": "MAHESH",
+   "needle": "Mahesh",
    "bank_id": "mahesh-sahakari-bank-ltd-pune",
    "kind": "registry-netbanking"
   },
