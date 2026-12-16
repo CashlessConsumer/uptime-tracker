@@ -110,3 +110,5 @@ FOSS United project grants are submitted by giving the raw URL of a public `fund
 - plan: `infra-24-months`, 26,000 INR, one-time — requirements and future goals are in the plan `description` field, including scaling uptime to cover all 1,291 active Indian banks
 
 Validate the manifest against https://fundingjson.org/schema/v1.1.0.json before submitting.
+
+Provenance note: the manifest is hosted on `raw.githubusercontent.com` while the entity website is `cashlessconsumer.in`, so FLOSS/fund's validator will mark the entity URL unverified unless `https://cashlessconsumer.in/.well-known/funding-manifest-urls` exists and lists the manifest URL. Add that one-line file to the website repo before submission if a verified badge is needed.
