@@ -83,7 +83,7 @@ FROM endpoint_results WHERE success = 0 ORDER BY timestamp DESC LIMIT 20;
 ## Layout
 
 ```
-gatus/build_config.py   generator — endpoint table + UI text, writes config.yaml
+gatus/build_config.py   generator — base table + registry JSON, writes config.yaml
 gatus/registry_endpoints.json  generated registry-derived endpoints (686 entries)
 gatus/config.yaml       generated; do not hand-edit
 Dockerfile              gatus binary + cron for retention
