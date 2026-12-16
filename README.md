@@ -11,8 +11,9 @@ Coverage: **732 endpoints across 710 banks** — 38 net-banking login front door
 from `Projects/bank-registry/master/active-banks.json` and validated from the Fly
 Singapore vantage with Gatus/1.0 before adding; candidate data is in
 `gatus/registry_endpoints.json`. Checks run every 5 minutes from a Fly.io machine
-in Singapore. The remaining active banks in the registry have no public portal
-answering this probe.
+in Singapore. This is the current baseline; the grant proposal and manifest in
+this repo target scaling coverage to every active bank in Bank Registry's
+1,291-bank register (portal + NetBanking endpoints where they exist).
 
 ## What "green" means
 
@@ -129,3 +130,10 @@ image with its config.
   remote/client mode, or a small agent writing to the same sqlite db off-volume).
 - Add an announcement/incident feed so simultaneous failures across banks are
   recorded as a single event.
+
+## Licence and funding
+
+Code is released under **AGPL-3.0-only** (`LICENSE`); data is **CC0-1.0**.
+The machine-readable funding manifest is `funding.json` (funding.json schema
+v1.1.0), targeting FOSS United project grants:
+https://fossunited.org/grants/projects/apply
