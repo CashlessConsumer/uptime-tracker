@@ -1,0 +1,5496 @@
+{
+ "generated_at": "2026-12-16T14:50:54Z",
+ "source": "Projects/bank-registry/master/active-banks.json (snapshot 2026-12-16) validated from Fly sin with Gatus/1.0 UA",
+ "registry_banks": 1291,
+ "banks_covered": 710,
+ "endpoints": [
+  {
+   "group": "Bank Website",
+   "name": "Au Small Finance Bank Limited",
+   "url": "https://www.au.bank.in/",
+   "needle": "Finance",
+   "bank_id": "au-small-finance-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "YES Bank Limited",
+   "url": "https://www.yes.bank.in/",
+   "needle": "YES",
+   "bank_id": "yes-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Suryoday Small Finance Bank Limited",
+   "url": "https://suryoday.bank.in/",
+   "needle": "Suryoday",
+   "bank_id": "suryoday-small-finance-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Airtel Payments Bank Limited",
+   "url": "https://www.airtelpayments.bank.in/",
+   "needle": "Payments",
+   "bank_id": "airtel-payments-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Unity Small Finance Bank Limited",
+   "url": "https://unity.bank.in/",
+   "needle": "Finance",
+   "bank_id": "unity-small-finance-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Standard Chartered Bank",
+   "url": "https://www.sc.bank.in/",
+   "needle": "Chartered",
+   "bank_id": "standard-chartered-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kerala Grameena Bank",
+   "url": "http://www.kgb.bank.in/",
+   "needle": "Grameena",
+   "bank_id": "kerala-grameena-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Fino Payments Bank Limited",
+   "url": "https://fino.bank.in/",
+   "needle": "Payments",
+   "bank_id": "fino-payments-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tripura Gramin Bank",
+   "url": "http://www.tripuragramin.bank.in/",
+   "needle": "Tripura",
+   "bank_id": "tripura-gramin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Meghalaya Rural Bank",
+   "url": "http://www.meghalayaruralbank.bank.in/",
+   "needle": "Meghalaya",
+   "bank_id": "meghalaya-rural-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Puducherry Grama Bank",
+   "url": "http://www.pygb.bank.in/",
+   "needle": "Puducherry",
+   "bank_id": "puducherry-grama-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Andhra Pradesh Grameena Bank",
+   "url": "https://www.apgb.bank.in/",
+   "needle": "Grameena",
+   "bank_id": "andhra-pradesh-grameena-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mizoram Rural Bank",
+   "url": "http://www.mrb.bank.in/",
+   "needle": "Mizoram",
+   "bank_id": "mizoram-rural-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Assam Gramin Bank",
+   "url": "https://agvb.bank.in/",
+   "needle": "Gramin",
+   "bank_id": "assam-gramin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "ESAF Small Finance Bank Limited",
+   "url": "https://www.esaf.bank.in/",
+   "needle": "Finance",
+   "bank_id": "esaf-small-finance-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "slice Small Finance Bank Limited",
+   "url": "https://slice.bank.in/",
+   "needle": "Finance",
+   "bank_id": "slice-small-finance-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tamil Nadu Grama Bank",
+   "url": "http://www.tngb.bank.in/",
+   "needle": "Tamil",
+   "bank_id": "tamil-nadu-grama-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "India Post Payments Bank Limited",
+   "url": "https://ippbonline.bank.in/",
+   "needle": "Payments",
+   "bank_id": "india-post-payments-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Manipur Rural Bank",
+   "url": "http://www.manipurrural.bank.in/",
+   "needle": "Manipur",
+   "bank_id": "manipur-rural-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Telangana Grameena Bank",
+   "url": "http://www.tgb.bank.in/",
+   "needle": "Telangana",
+   "bank_id": "telangana-grameena-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sumitomo Mitsui Banking Corporation",
+   "url": "http://www.smbc.co.jp/global/india/",
+   "needle": "Redirect",
+   "bank_id": "sumitomo-mitsui-banking-corporation",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Uttarakhand Gramin Bank",
+   "url": "https://ukgb.bank.in/",
+   "needle": "Uttarakhand",
+   "bank_id": "uttarakhand-gramin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "MUFG Bank, Ltd",
+   "url": "http://www.bk.mufg.jp/global/globalnetwork/asiaoceania/mumbai.html",
+   "needle": "MUFG",
+   "bank_id": "mufg-bank-ltd",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "BNP Paribas",
+   "url": "https://www.bnpparibas.bank.in/en/",
+   "needle": "Paribas",
+   "bank_id": "bnp-paribas",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Utkarsh Small Finance Bank Limited",
+   "url": "https://www.utkarsh.bank.in/",
+   "needle": "Utkarsh",
+   "bank_id": "utkarsh-small-finance-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Credit Agricole Corporate and Investment Bank",
+   "url": "https://www.ca-cib.com/en",
+   "needle": "Investment",
+   "bank_id": "credit-agricole-corporate-and-investment-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Himachal Pradesh Gramin Bank",
+   "url": "http://www.hpgb.bank.in/",
+   "needle": "Himachal",
+   "bank_id": "himachal-pradesh-gramin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Emirates NBD Bank P.J.S.C",
+   "url": "https://www.emiratesnbd.bank.in/en",
+   "needle": "Emirates",
+   "bank_id": "emirates-nbd-bank-p-j-s-c",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Maharashtra Gramin Bank",
+   "url": "https://www.mahagramin.bank.in/",
+   "needle": "Maharashtra",
+   "bank_id": "maharashtra-gramin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shivalik Small Finance Bank Limited",
+   "url": "https://shivalik.bank.in/",
+   "needle": "Shivalik",
+   "bank_id": "shivalik-small-finance-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gujarat Gramin Bank",
+   "url": "http://www.ggb.bank.in/",
+   "needle": "Gujarat",
+   "bank_id": "gujarat-gramin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sonali Bank PLC",
+   "url": "http://www.sonalibank.in/",
+   "needle": "Sonali",
+   "bank_id": "sonali-bank-plc",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Australia and New Zealand Banking Group Ltd",
+   "url": "http://www.anz.com/india/en/Corporate/",
+   "needle": "Australia",
+   "bank_id": "australia-and-new-zealand-banking-group-ltd",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajasthan Gramin Bank",
+   "url": "http://www.rgb.bank.in/",
+   "needle": "Rajasthan",
+   "bank_id": "rajasthan-gramin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jammu and Kashmir Grameen Bank",
+   "url": "https://www.jkgrameen.bank.in/",
+   "needle": "Kashmir",
+   "bank_id": "jammu-and-kashmir-grameen-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "United Overseas Bank Limited",
+   "url": "https://uob.bank.in/",
+   "needle": "Overseas",
+   "bank_id": "united-overseas-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mizuho Bank Ltd",
+   "url": "https://www.mizuhogroup.com/bank",
+   "needle": "Mizuho",
+   "bank_id": "mizuho-bank-ltd",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bank of Bahrain and Kuwait B.S.C",
+   "url": "https://bbkindia.bank.in/",
+   "needle": "Bahrain",
+   "bank_id": "bank-of-bahrain-and-kuwait-b-s-c",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Barclays Bank Plc",
+   "url": "https://www.barclays.bank.in/",
+   "needle": "Barclays",
+   "bank_id": "barclays-bank-plc",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Chhattisgarh Gramin Bank",
+   "url": "http://www.cgb.bank.in/",
+   "needle": "Chhattisgarh",
+   "bank_id": "chhattisgarh-gramin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "First Abu Dhabi Bank PJSC",
+   "url": "https://www.bankfab.com/en-in",
+   "needle": "First",
+   "bank_id": "first-abu-dhabi-bank-pjsc",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Industrial Bank of Korea",
+   "url": "https://in.globalibk.com/iview/03/CMIBMAN0000",
+   "needle": "Browser",
+   "bank_id": "industrial-bank-of-korea",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shinhan Bank",
+   "url": "https://in.shinhanglobal.com/",
+   "needle": "Shinhan",
+   "bank_id": "shinhan-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "AB Bank PLC",
+   "url": "http://abbl.com/mumbai-branch/",
+   "needle": "PLC",
+   "bank_id": "ab-bank-plc",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Societe Generale",
+   "url": "https://www.societegenerale.asia/en/country-details/country/india-2/",
+   "needle": "Generale",
+   "bank_id": "societe-generale",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "KEB Hana Bank",
+   "url": "https://global.1qbank.com/lounge/chennai/et/main.html",
+   "needle": null,
+   "bank_id": "keb-hana-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "NatWest Markets Plc",
+   "url": "https://www.natwestmarkets.bank.in/index.html",
+   "needle": "NatWest",
+   "bank_id": "natwest-markets-plc",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "NongHyup Bank",
+   "url": "https://nonghyup.bank.in/index.jsp",
+   "needle": "Global",
+   "bank_id": "nonghyup-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "PT Bank Maybank Indonesia TBK",
+   "url": "https://www.maybank.co.in/",
+   "needle": "Indonesia",
+   "bank_id": "pt-bank-maybank-indonesia-tbk",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Industrial and Commercial Bank of China",
+   "url": "http://www.icbcindia.com/",
+   "needle": null,
+   "bank_id": "industrial-and-commercial-bank-of-china",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kookmin Bank",
+   "url": "https://kbstar.bank.in/ind/main",
+   "needle": "kbglobal",
+   "bank_id": "kookmin-bank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "American Express Banking Corporation",
+   "url": "https://www.americanexpress.com/in/",
+   "needle": "American",
+   "bank_id": "american-express-banking-corporation",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bank of America National Association",
+   "url": "http://bofa-india.com/",
+   "needle": "National",
+   "bank_id": "bank-of-america-national-association",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bank of Ceylon",
+   "url": "https://www.boc.lk/",
+   "needle": "Ceylon",
+   "bank_id": "bank-of-ceylon",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bank of China Limited",
+   "url": "https://www.bankofchina.com/in/en/aboutus/",
+   "needle": "China",
+   "bank_id": "bank-of-china-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bank of Nova Scotia",
+   "url": "http://www.scotiabank.com/global/en/0,,6176,00.html",
+   "needle": "Scotia",
+   "bank_id": "bank-of-nova-scotia",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Citibank N.A",
+   "url": "https://www.citigroup.com/global",
+   "needle": "Citibank",
+   "bank_id": "citibank-n-a",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "FirstRand Bank Limited",
+   "url": "https://www.firstrand.co.in/",
+   "needle": "FirstRand",
+   "bank_id": "firstrand-bank-limited",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "J.P. Morgan Chase Bank N.A",
+   "url": "https://www.jpmorgan.com/IN/en/about-us",
+   "needle": "Morgan",
+   "bank_id": "j-p-morgan-chase-bank-n-a",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sberbank",
+   "url": "http://www.sberbank.co.in/",
+   "needle": "Sberbank",
+   "bank_id": "sberbank",
+   "kind": "registry-website"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Arunachal Pradesh State co-operative Apex Bank Ltd",
+   "url": "https://arunachalapexbank.bank.in/",
+   "needle": "Arunachal",
+   "bank_id": "the-arunachal-pradesh-state-co-operative-apex-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "TJSB Sahakari Bank",
+   "url": "https://tjsb.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "tjsb-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hooghly District Central Co-operative Bank",
+   "url": "https://hooghlydccb.bank.in/",
+   "needle": "District",
+   "bank_id": "hooghly-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Karnataka State Co-operative Apex Bank Ltd",
+   "url": "https://karnatakaapex.bank.in/",
+   "needle": "Karnataka",
+   "bank_id": "the-karnataka-state-co-operative-apex-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Saraswat Co-operative Bank",
+   "url": "https://saraswat.bank.in/",
+   "needle": "Saraswat",
+   "bank_id": "saraswat-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bijnor Urban Co-operative Bank",
+   "url": "https://bucb.bank.in/",
+   "needle": "Bijnor",
+   "bank_id": "bijnor-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Krishna Bhima Samruddhi Local Area Bank Limited",
+   "url": "https://kbsbank.bank.in/",
+   "needle": "Samruddhi",
+   "bank_id": "krishna-bhima-samruddhi-local-area-bank-limited",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Burdwan Central Co-operative Bank",
+   "url": "https://burdwanccb.bank.in/",
+   "needle": "Burdwan",
+   "bank_id": "burdwan-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Financial Co-operative Bank",
+   "url": "https://finco.bank.in/",
+   "needle": "Financial",
+   "bank_id": "financial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Himatnagar Nagarik Sahakari Bank",
+   "url": "https://hnsb.bank.in/",
+   "needle": "Himatnagar",
+   "bank_id": "himatnagar-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gadchiroli District Central Co-operative Bank",
+   "url": "https://gdccbank.bank.in/",
+   "needle": "Gadchiroli",
+   "bank_id": "gadchiroli-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Siwan Central Co-operative Bank",
+   "url": "https://dccbsiwan.bank.in/",
+   "needle": "Central",
+   "bank_id": "siwan-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nanded District Central Co-operative Bank",
+   "url": "https://nandeddcc.bank.in/",
+   "needle": "Nanded",
+   "bank_id": "nanded-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kangra Central Co-operative Bank",
+   "url": "http://kccbhp.bank.in/",
+   "needle": "Central",
+   "bank_id": "kangra-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Poornawadi Nagrik Sahakari Bank",
+   "url": "https://poornawadi.bank.in/",
+   "needle": "Poornawadi",
+   "bank_id": "poornawadi-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bilagi Pattana Sahakari Bank Niyamit",
+   "url": "https://bilagiurban.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "bilagi-pattana-sahakari-bank-niyamit",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Darussalam Co-operative Urban Bank",
+   "url": "https://darussalam.bank.in/",
+   "needle": "Darussalam",
+   "bank_id": "darussalam-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ilkal Co-operative Bank",
+   "url": "https://ilkal.bank.in/",
+   "needle": "Ilkal",
+   "bank_id": "ilkal-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Basaveshwar Urban Co-operative Bank",
+   "url": "https://shreebasaveshwar.bank.in/",
+   "needle": "Basaveshwar",
+   "bank_id": "shree-basaveshwar-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shillong Co-operative Urban Bank",
+   "url": "https://scub.bank.in/",
+   "needle": "Shillong",
+   "bank_id": "shillong-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Mahila Sewa Sahakari Bank",
+   "url": "https://sewa.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shri-mahila-sewa-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Amreli Nagarik Sahakari Bank",
+   "url": "https://ansb.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "amreli-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Central Co-operative Bank, Supaul",
+   "url": "https://dccbsupaul.bank.in/",
+   "needle": "District",
+   "bank_id": "district-central-co-operative-bank-supaul",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jalna District Central Co-operative Bank",
+   "url": "https://jalnadcc.bank.in/",
+   "needle": "Jalna",
+   "bank_id": "jalna-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kalna Town Credit Co-operative Bank",
+   "url": "https://ktccb.bank.in/",
+   "needle": "Credit",
+   "bank_id": "kalna-town-credit-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Motihari Central Co-operative Bank",
+   "url": "https://dccbmotihari.bank.in/",
+   "needle": "Motihari",
+   "bank_id": "motihari-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nawada Central Co-operative Bank",
+   "url": "https://dccbnawada.bank.in/",
+   "needle": "Central",
+   "bank_id": "nawada-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sasaram Bhabhua Central Co-operative Bank",
+   "url": "https://dccbsasaram.bank.in/",
+   "needle": "Sasaram",
+   "bank_id": "sasaram-bhabhua-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tapindu Urban Co-operative Bank",
+   "url": "https://tapindu.bank.in/",
+   "needle": "Tapindu",
+   "bank_id": "tapindu-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Bihar State Co-operative Bank Ltd",
+   "url": "https://biharscb.bank.in/",
+   "needle": "Bihar",
+   "bank_id": "the-bihar-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Union Co-operative Bank",
+   "url": "https://unioncoop.bank.in/",
+   "needle": "Union",
+   "bank_id": "union-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Valsad District Central Co-operative Bank",
+   "url": "https://vdc.bank.in/",
+   "needle": "District",
+   "bank_id": "valsad-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gujarat State Co-operative Bank Ltd",
+   "url": "https://gsc.bank.in/",
+   "needle": "Gujarat",
+   "bank_id": "gujarat-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ottapalam Co-operative Urban Bank",
+   "url": "https://ocub.bank.in/",
+   "needle": "Ottapalam",
+   "bank_id": "ottapalam-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sri Basaveshwar Pattana Sahakari Bank",
+   "url": "https://basaveshwarsindgi.bank.in/",
+   "needle": "Index",
+   "bank_id": "sri-basaveshwar-pattana-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Janata Sahakari Bank (Pune)",
+   "url": "https://punesahakari.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "janata-sahakari-bank-pune",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Andhra Pradesh State Co-operative Bank Ltd",
+   "url": "https://apcob.bank.in/",
+   "needle": "Pradesh",
+   "bank_id": "the-andhra-pradesh-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Akola Urban Co-operative Bank",
+   "url": "https://akolaurban.bank.in/",
+   "needle": "Akola",
+   "bank_id": "akola-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gayatri Co-operative Urban Bank",
+   "url": "https://gayatri.bank.in/",
+   "needle": "Gayatri",
+   "bank_id": "gayatri-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Junagadh Jilla Sahakari Bank",
+   "url": "https://thejjs.bank.in/",
+   "needle": "Junagadh",
+   "bank_id": "junagadh-jilla-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "NKGSB Co-operative Bank",
+   "url": "https://nkgsb.bank.in/",
+   "needle": "NKGSB",
+   "bank_id": "nkgsb-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajkot Nagarik Sahakari Bank",
+   "url": "https://nsbmdurg.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "rajkot-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Vardhaman Sahakari Bank",
+   "url": "https://svsbl.bank.in/",
+   "needle": "Vardhaman",
+   "bank_id": "shree-vardhaman-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Balasore Bhadrak Central Co-operative Bank",
+   "url": "https://balasoreucb.bank.in/",
+   "needle": "Balasore",
+   "bank_id": "balasore-bhadrak-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bharati Sahakari Bank",
+   "url": "https://bharati.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "bharati-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dindigul Central Co-operative Bank",
+   "url": "https://dindigulccb.bank.in/",
+   "needle": "Dindigul",
+   "bank_id": "dindigul-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jind Central Co-operative Bank",
+   "url": "http://jinddccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "jind-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sindhudurg District Central Co-operative Bank",
+   "url": "https://sindhudurgdcc.bank.in/",
+   "needle": "Sindhudurg",
+   "bank_id": "sindhudurg-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Telangana State Cooperative Apex Bank Ltd",
+   "url": "https://tgcab.bank.in/",
+   "needle": "Telangana",
+   "bank_id": "the-telangana-state-cooperative-apex-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Varachha Co-operative Bank",
+   "url": "https://varachha.bank.in/",
+   "needle": "Varachha",
+   "bank_id": "varachha-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ahmedabad District Co-operative Bank",
+   "url": "https://theadc.bank.in/",
+   "needle": "Ahmedabad",
+   "bank_id": "ahmedabad-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Alavi Co-operative Bank",
+   "url": "https://alavi.bank.in/",
+   "needle": "Alavi",
+   "bank_id": "alavi-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Baroda City Co-operative Bank",
+   "url": "https://barodacity.bank.in/",
+   "needle": "Baroda",
+   "bank_id": "baroda-city-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Citizens Co-operative Bank",
+   "url": "https://ccbrajkot.bank.in/",
+   "needle": "Citizens",
+   "bank_id": "citizens-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ichalkaranji Merchants Co-operative Bank",
+   "url": "https://imcb.bank.in/",
+   "needle": "Ichalkaranji",
+   "bank_id": "ichalkaranji-merchants-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kodinar Taluka Co-operative Banking Union",
+   "url": "https://ktc.bank.in/",
+   "needle": "Kodinar",
+   "bank_id": "kodinar-taluka-co-operative-banking-union",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Lokmangal Co-operative Bank Solapur",
+   "url": "https://lokmangal.bank.in/",
+   "needle": "Lokmangal",
+   "bank_id": "lokmangal-co-operative-bank-solapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nasik Merchants Co-operative Bank",
+   "url": "https://namcobank.bank.in/",
+   "needle": "Namco",
+   "bank_id": "nasik-merchants-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Noida Commercial Co-operative Bak",
+   "url": "http://nccbank.bank.in/",
+   "needle": null,
+   "bank_id": "noida-commercial-co-operative-bak",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Puri Urban Co-operative Bank",
+   "url": "https://puriurban.bank.in/",
+   "needle": null,
+   "bank_id": "puri-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rohika Central Co-operative Bank Madhubani",
+   "url": "https://dccbrohika.bank.in/",
+   "needle": "Madhubani",
+   "bank_id": "rohika-central-co-operative-bank-madhubani",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sulaimani Co-operative Bank",
+   "url": "https://sul.bank.in/",
+   "needle": "Sulaimani",
+   "bank_id": "sulaimani-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Surendranagar District Co-operative Bank",
+   "url": "https://sdc.bank.in/",
+   "needle": "Surendranagar",
+   "bank_id": "surendranagar-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Chhattisgarh Rajya Sahakari Bank Maryadit",
+   "url": "https://cgapex.bank.in/",
+   "needle": "Chhattisgarh",
+   "bank_id": "the-chhattisgarh-rajya-sahakari-bank-maryadit",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Himachal Pradesh State Co-operative Bank Ltd",
+   "url": "https://hpscb.bank.in/",
+   "needle": "Himachal",
+   "bank_id": "the-himachal-pradesh-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Banaskantha Mercantile Co-operative Bank",
+   "url": "https://bmcb.bank.in/",
+   "needle": "Banaskantha",
+   "bank_id": "banaskantha-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Cuddalore District Central Co-operative Bank",
+   "url": "https://cuddaloredccb.bank.in/",
+   "needle": "Cuddalore",
+   "bank_id": "cuddalore-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hyderabad District Co-operative Bank",
+   "url": "https://hyderabaddccb.bank.in/",
+   "needle": "Hyderabad",
+   "bank_id": "hyderabad-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kalupur Commercial Co-operative Bank",
+   "url": "https://kalupur.bank.in/",
+   "needle": "Commercial",
+   "bank_id": "kalupur-commercial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kancheepuram Central Co-operative Bank",
+   "url": "https://kpmccb.bank.in/",
+   "needle": "Kancheepuram",
+   "bank_id": "kancheepuram-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kolhapur Urban Co-operative Bank",
+   "url": "https://kucb.bank.in/",
+   "needle": "Kolhapur",
+   "bank_id": "kolhapur-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kukarwada Nagarik Sahakari Bank",
+   "url": "https://kukarwada.bank.in/",
+   "needle": "Kukarwada",
+   "bank_id": "kukarwada-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kurukshetra Central Co-operative Bank",
+   "url": "https://kkrucb.bank.in/",
+   "needle": "Kurukshetra",
+   "bank_id": "kurukshetra-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Navi Mumbai Co-operative Bank",
+   "url": "https://nmcbnk.bank.in/",
+   "needle": "Mumbai",
+   "bank_id": "navi-mumbai-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Panipat Urban Co-operative Bank",
+   "url": "http://panipatdccb.bank.in/",
+   "needle": "Panipat",
+   "bank_id": "panipat-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajarshi Shahu Sahakari Bank",
+   "url": "https://shahubankpune.bank.in/",
+   "needle": "Rajarshi",
+   "bank_id": "rajarshi-shahu-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ramanathapuram District Central Co-operative Bank",
+   "url": "https://ramanathapuramdccb.bank.in/",
+   "needle": "Ramanathapuram",
+   "bank_id": "ramanathapuram-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Samata Co-operative Development Bank",
+   "url": "https://samata.bank.in/",
+   "needle": "Development",
+   "bank_id": "samata-co-operative-development-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tehri Garhwal Zila Sahakari Bank",
+   "url": "https://dcbtehri.bank.in/",
+   "needle": "Garhwal",
+   "bank_id": "tehri-garhwal-zila-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Thanjavur Central Co-operative Bank",
+   "url": "https://thanjavurccb.bank.in/",
+   "needle": "Thanjavur",
+   "bank_id": "thanjavur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Villupuram District Central Co-operative Bank",
+   "url": "https://vpmccb.bank.in/",
+   "needle": "Villupuram",
+   "bank_id": "villupuram-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Eenadu Co-operative Urban Bank",
+   "url": "https://eenadu.bank.in/",
+   "needle": "Eenadu",
+   "bank_id": "eenadu-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Godavari Urban Co-operative Bank Nashik",
+   "url": "https://godavari.bank.in/",
+   "needle": "Godavari",
+   "bank_id": "godavari-urban-co-operative-bank-nashik",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Godhra Urban Co-operative Bank",
+   "url": "https://tgucbl.bank.in/",
+   "needle": "Godhra",
+   "bank_id": "godhra-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Jagdalpur",
+   "url": "https://dccbjagdalpur.bank.in/",
+   "needle": "Jagdalpur",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-jagdalpur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nawanagar Co-operative Bank",
+   "url": "https://tncbl.bank.in/",
+   "needle": "Nawanagar",
+   "bank_id": "nawanagar-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nayagarh District Central Co-operative Bank",
+   "url": "https://nayagarhdccb.bank.in/",
+   "needle": "Nayagarh",
+   "bank_id": "nayagarh-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pali Urban Co-operative Bank",
+   "url": "https://paliurban.bank.in/",
+   "needle": "Urban",
+   "bank_id": "pali-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Panchkula Central Co-operative Bank",
+   "url": "https://panchkuladccb.bank.in/",
+   "needle": "Panchkula",
+   "bank_id": "panchkula-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pandharpur Urban Co-operative Bank",
+   "url": "https://pandharpur.bank.in/",
+   "needle": "Pandharpur",
+   "bank_id": "pandharpur-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Patliputra Central Co-operative Bank",
+   "url": "https://patliputradccb.bank.in/",
+   "needle": "Patliputra",
+   "bank_id": "patliputra-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri D T Patil Co-operative Bank",
+   "url": "https://dtpatil.bank.in/",
+   "needle": "Patil",
+   "bank_id": "shri-d-t-patil-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Mahalaxmi Co-operative Bank Kolhapur",
+   "url": "https://smcbl.bank.in/",
+   "needle": "Mahalaxmi",
+   "bank_id": "shri-mahalaxmi-co-operative-bank-kolhapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Veershaiv Co-operative Bank",
+   "url": "https://shriveershaiv.bank.in/",
+   "needle": "Veershaiv",
+   "bank_id": "shri-veershaiv-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sonepat Central Co-operative Bank",
+   "url": "https://sonepatdccb.bank.in/",
+   "needle": "Sonepat",
+   "bank_id": "sonepat-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Kerala State Co-operative Bank Ltd",
+   "url": "https://kerala.bank.in/",
+   "needle": "Kerala",
+   "bank_id": "the-kerala-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vasai Janata Sahakari Bank",
+   "url": "https://vjsbl.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "vasai-janata-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Baramati Sahakari Bank",
+   "url": "https://bsbl.bank.in/",
+   "needle": "Baramati",
+   "bank_id": "baramati-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhavnagar District Co-operative Bank",
+   "url": "https://bhavnagar.bank.in/",
+   "needle": "Bhavnagar",
+   "bank_id": "bhavnagar-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Central Co-operative Bank Tonk",
+   "url": "https://ccbtonk.bank.in/",
+   "needle": "Tonk",
+   "bank_id": "central-co-operative-bank-tonk",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Citizen Co-operative Bank",
+   "url": "https://citizen.bank.in/",
+   "needle": "Citizen",
+   "bank_id": "citizen-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Janatha Seva Co-operative Bank",
+   "url": "https://jscbl.bank.in/",
+   "needle": "Janatha",
+   "bank_id": "janatha-seva-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Raipur",
+   "url": "https://jskbraipur.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-raipur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Sagar",
+   "url": "https://dccbsagar.bank.in/",
+   "needle": "Sagar",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sagar",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Khambhat Nagarik Sahakari Bank",
+   "url": "https://knsb.bank.in/",
+   "needle": "Khambhat",
+   "bank_id": "khambhat-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nagrik Sahakari Bank Maryadit Gwalior",
+   "url": "https://nsbjdp.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "nagrik-sahakari-bank-maryadit-gwalior",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rewari Central Co-operative Bank",
+   "url": "https://rewaridccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "rewari-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sambalpur District Co-operative Central Bank",
+   "url": "https://sambalpurdccb.bank.in/",
+   "needle": "Sambalpur",
+   "bank_id": "sambalpur-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shimoga District Co-operative Central Bank",
+   "url": "https://shimogadcc.bank.in/",
+   "needle": "District",
+   "bank_id": "shimoga-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Samarth Sahakari Bank Nashik",
+   "url": "https://samarthbank.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shree-samarth-sahakari-bank-nashik",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Ganesh Sahakari Bank",
+   "url": "https://sgc.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shri-ganesh-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Surat Mercantile Co-operative Bank",
+   "url": "https://sumco.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "surat-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Thane Bharat Sahakari Bank",
+   "url": "https://tbsbl.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "thane-bharat-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Chandigarh State Co-operative Bank Ltd",
+   "url": "https://cscbapex.bank.in/",
+   "needle": "Chandigarh",
+   "bank_id": "the-chandigarh-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vidyasagar Central Co-operative Bank",
+   "url": "https://vidyasagarccb.bank.in/",
+   "needle": "Vidyasagar",
+   "bank_id": "vidyasagar-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vijay Co-operative Bank",
+   "url": "https://vijaycooperative.bank.in/",
+   "needle": "Vijay",
+   "bank_id": "vijay-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Banda Urban Co-operative Bank",
+   "url": "https://bandaurban.bank.in/",
+   "needle": "Banda",
+   "bank_id": "banda-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dahod Urban Co-operative Bank",
+   "url": "https://dahodurban.bank.in/",
+   "needle": "Dahod",
+   "bank_id": "dahod-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dapoli Urban Co-operative Bank",
+   "url": "https://dapoliurban.bank.in/",
+   "needle": "Dapoli",
+   "bank_id": "dapoli-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dattatraya Maharaj Kalambe Jaoli Sahakari Bank",
+   "url": "http://dmkjaoli.bank.in/",
+   "needle": "Dattatraya",
+   "bank_id": "dattatraya-maharaj-kalambe-jaoli-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Delhi Nagrik Sehkari Bank",
+   "url": "https://dnsbltd.bank.in/",
+   "needle": "Sehkari",
+   "bank_id": "delhi-nagrik-sehkari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gujarat Ambuja Co-operative Bank",
+   "url": "https://ambuja.bank.in/",
+   "needle": "Gujarat",
+   "bank_id": "gujarat-ambuja-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Janakalyan Sahakari Bank",
+   "url": "https://janakalyan.bank.in/",
+   "needle": "Janakalyan",
+   "bank_id": "janakalyan-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Maharana Pratap Co-operative Urban Bank",
+   "url": "https://pratapbank.bank.in/",
+   "needle": "Pratap",
+   "bank_id": "maharana-pratap-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mahila Urban Co-operative Bank",
+   "url": "https://mahilacb.bank.in/",
+   "needle": "Mahila",
+   "bank_id": "mahila-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Manipur Womens Co-operative Bank",
+   "url": "https://mwcb.bank.in/",
+   "needle": "Manipur",
+   "bank_id": "manipur-womens-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mizoram Co-operative Apex Bank Ltd",
+   "url": "https://mizoapex.bank.in/",
+   "needle": "Mizoram",
+   "bank_id": "mizoram-co-operative-apex-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nadia District Central Co-operative Bank",
+   "url": "https://nadiadccb.bank.in/",
+   "needle": "District",
+   "bank_id": "nadia-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nav Jeevan Co-operative Bank",
+   "url": "https://navjeevan.bank.in/",
+   "needle": "Jeevan",
+   "bank_id": "nav-jeevan-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pavana Sahakari Bank",
+   "url": "https://pavanabank.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "pavana-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajkot Commercial Co-operative Bank",
+   "url": "https://rcc.bank.in/",
+   "needle": "Commercial",
+   "bank_id": "rajkot-commercial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ramrajya Sahakari Bank",
+   "url": "https://ramrajya.bank.in/",
+   "needle": "Ramrajya",
+   "bank_id": "ramrajya-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ratnagiri District Central Co-operative Bank",
+   "url": "https://ratnagiridccb.bank.in/",
+   "needle": "Ratnagiri",
+   "bank_id": "ratnagiri-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sharad Sahakari Bank",
+   "url": "https://sharadbank.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "sharad-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Andaman and Nicobar State Co-operative Bank Ltd",
+   "url": "https://anscb.bank.in/",
+   "needle": "Andaman",
+   "bank_id": "the-andaman-and-nicobar-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Uttrakhand Co-operative Bank",
+   "url": "https://ucbrishikesh.bank.in/",
+   "needle": "Uttrakhand",
+   "bank_id": "uttrakhand-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Zila Sahakari Bank Lakhimpur Kheri",
+   "url": "https://dcblakhimpur.bank.in/",
+   "needle": "Lakhimpur",
+   "bank_id": "zila-sahakari-bank-lakhimpur-kheri",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Adarsh Co-operative Urban Bank",
+   "url": "https://adarsh.bank.in/",
+   "needle": "Adarsh",
+   "bank_id": "adarsh-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ajara Urban Co-operative Bank",
+   "url": "https://aucb.bank.in/",
+   "needle": "Ajara",
+   "bank_id": "ajara-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Associate Co-operative Bank",
+   "url": "https://associate.bank.in/",
+   "needle": "Associate",
+   "bank_id": "associate-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Balageria Central Co-operative Bank",
+   "url": "https://balageriaccb.bank.in/",
+   "needle": "Balageria",
+   "bank_id": "balageria-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bavla Nagrik Sahakari Bank",
+   "url": "http://bavla.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "bavla-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhagyodaya Co-operative Bank",
+   "url": "https://bhagyodaya.bank.in/",
+   "needle": "Bhagyodaya",
+   "bank_id": "bhagyodaya-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Co-operative Bank of Rajkot",
+   "url": "https://tcbrl.bank.in/",
+   "needle": "Rajkot",
+   "bank_id": "co-operative-bank-of-rajkot",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Co-operative City Bank",
+   "url": "https://citycooperative.bank.in/",
+   "needle": "City",
+   "bank_id": "co-operative-city-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Coimbatore District Central Co-operative Bank",
+   "url": "https://cdcc.bank.in/",
+   "needle": "Coimbatore",
+   "bank_id": "coimbatore-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Contai Co-operative Bank",
+   "url": "https://ccb.bank.in/",
+   "needle": "Contai",
+   "bank_id": "contai-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dombivli Nagari Sahakari Bank",
+   "url": "https://dns.bank.in/",
+   "needle": "Dombivli",
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Farrukhabad District Co-operative Bank Fatehgarh",
+   "url": "https://dcbfarrukhabad.bank.in/",
+   "needle": "Farrukhabad",
+   "bank_id": "farrukhabad-district-co-operative-bank-fatehgarh",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Fatehabad Central Co-operative Bank",
+   "url": "https://fatehabaddccb.bank.in/",
+   "needle": "Fatehabad",
+   "bank_id": "fatehabad-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gandhi Co-operative Urban Bank",
+   "url": "https://gandhicub.bank.in/",
+   "needle": "Design",
+   "bank_id": "gandhi-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gandhinagar Urban Co-operative Bank",
+   "url": "https://tgucb.bank.in/",
+   "needle": "Gandhinagar",
+   "bank_id": "gandhinagar-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gopalganj Central Co-operative Bank",
+   "url": "https://dccbgopalganj.bank.in/",
+   "needle": "Gopalganj",
+   "bank_id": "gopalganj-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Guntur Co-operative Urban Bank",
+   "url": "https://guntururban.bank.in/",
+   "needle": "Guntur",
+   "bank_id": "guntur-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hisar Central Co-operative Bank Hisar",
+   "url": "https://hisardccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "hisar-central-co-operative-bank-hisar",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Indraprastha Sehkari Bank",
+   "url": "https://ipsb.bank.in/",
+   "needle": "Indraprastha",
+   "bank_id": "indraprastha-sehkari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jalgaon Janata Bank",
+   "url": "https://jjsbl.bank.in/",
+   "needle": "Jalgaon",
+   "bank_id": "jalgaon-janata-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Janaseva Sahakari Bank, Pune",
+   "url": "https://janasevabankpune.bank.in/",
+   "needle": "Janaseva",
+   "bank_id": "janaseva-sahakari-bank-pune",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Janata Co-operative Bank Sadalga",
+   "url": "https://janatabanksadalga.bank.in/",
+   "needle": "Sadalga",
+   "bank_id": "janata-co-operative-bank-sadalga",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jhajjar Central Co-operative Bank",
+   "url": "http://jhajjardccb.bank.in/",
+   "needle": "Jhajjar",
+   "bank_id": "jhajjar-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Kendriya Bank Maryadit Khargone",
+   "url": "http://dccbkhargone.bank.in/",
+   "needle": "Khargone",
+   "bank_id": "jila-kendriya-bank-maryadit-khargone",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Balaghat",
+   "url": "https://jskbbalaghat.bank.in/",
+   "needle": "Balaghat",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-balaghat",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Dhar",
+   "url": "http://jskbdhar.bank.in/",
+   "needle": "Kendriya",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-dhar",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Panna",
+   "url": "https://dccbpanna.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-panna",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Shahdol",
+   "url": "https://dccbshahdol.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-shahdol",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jivan Commercial Co-operative Bank",
+   "url": "https://jivan.bank.in/",
+   "needle": "Commercial",
+   "bank_id": "jivan-commercial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kanakamahalakshmi Co-operative Bank",
+   "url": "https://kcbl.bank.in/",
+   "needle": "Kanakamahalakshmi",
+   "bank_id": "kanakamahalakshmi-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Karad Urban Co-operative Bank",
+   "url": "https://inetkaradurban.bank.in/",
+   "needle": "Karad",
+   "bank_id": "karad-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Khattri Co-operative Urban Bank",
+   "url": "https://khattri.bank.in/",
+   "needle": "Khattri",
+   "bank_id": "khattri-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kodagu District Co-operative Central Bank",
+   "url": "https://kodagudccbank.bank.in/",
+   "needle": "District",
+   "bank_id": "kodagu-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kokan Mercantile Co-operative Bank",
+   "url": "https://kokan.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "kokan-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Laxmi Mahila Nagrik Sahakari Bank Maryadit",
+   "url": "https://mnsbm.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "laxmi-mahila-nagrik-sahakari-bank-maryadit",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mahendragarh Central Co-operative Bank",
+   "url": "https://mahendragarhdccb.bank.in/",
+   "needle": "Mahendragarh",
+   "bank_id": "mahendragarh-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Makarpura Industrial Estate Co-operative Bank",
+   "url": "https://miecb.bank.in/",
+   "needle": "construction",
+   "bank_id": "makarpura-industrial-estate-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Manjeri Co-operative Urban Bank",
+   "url": "https://mcu.bank.in/",
+   "needle": "Manjeri",
+   "bank_id": "manjeri-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mansa Nagarik Sahakari Bank",
+   "url": "https://mnsb.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "mansa-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Marketyard Commercial Co-operative Bank",
+   "url": "https://mccb.bank.in/",
+   "needle": "Marketyard",
+   "bank_id": "marketyard-commercial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Merchants Urban Co-operative Bank",
+   "url": "https://mcbltdtiptur.bank.in/",
+   "needle": "Merchants",
+   "bank_id": "merchants-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Model Co-operative Bank",
+   "url": "https://modelbankhyd.bank.in/",
+   "needle": "Model",
+   "bank_id": "model-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Monghyr Jamui Central Co-operative Bank",
+   "url": "http://dccbmunger.bank.in/",
+   "needle": "Monghyr",
+   "bank_id": "monghyr-jamui-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Naroda Nagrik Co-operative Bank",
+   "url": "https://naroda.bank.in/",
+   "needle": "Naroda",
+   "bank_id": "naroda-nagrik-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Railway Employees Co-operative Bank",
+   "url": "https://erecb.bank.in/",
+   "needle": "Employees",
+   "bank_id": "railway-employees-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Salem District Central Co-operative Bank",
+   "url": "https://salemdccb.bank.in/",
+   "needle": "District",
+   "bank_id": "salem-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sant Sopankaka Sahakari Bank",
+   "url": "https://santsopankaka.bank.in/",
+   "needle": "Sopankaka",
+   "bank_id": "sant-sopankaka-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shimla Urban Co-operative Bank",
+   "url": "https://sucbl.bank.in/",
+   "needle": "Shimla",
+   "bank_id": "shimla-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Bhavnagar Nagrik Sahakari Bank",
+   "url": "https://bnsbank.bank.in/",
+   "needle": "Bhavnagar",
+   "bank_id": "shree-bhavnagar-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Kadi Nagarik Sahakari Bank",
+   "url": "http://kadi.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shree-kadi-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Warana Sahakari Bank",
+   "url": "https://waranabank.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shree-warana-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Adinath Co-operative Bank",
+   "url": "https://adinath.bank.in/",
+   "needle": "Adinath",
+   "bank_id": "shri-adinath-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Vijay Mahantesh Co-operative Bank",
+   "url": "https://shrivijaymahantesh.bank.in/",
+   "needle": "Mahantesh",
+   "bank_id": "shri-vijay-mahantesh-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sir M Visvesvaraya Co-operative Bank",
+   "url": "https://smvcb.bank.in/",
+   "needle": "Visvesvaraya",
+   "bank_id": "sir-m-visvesvaraya-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Solapur District Central Co-operative Bank",
+   "url": "https://solapurdccb.bank.in/",
+   "needle": "District",
+   "bank_id": "solapur-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Suco Souharda Sahakari Bank",
+   "url": "https://suco.bank.in/",
+   "needle": "Suco",
+   "bank_id": "suco-souharda-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Assam Co-operative Apex Bank Ltd",
+   "url": "https://acab.bank.in/",
+   "needle": "Assam",
+   "bank_id": "the-assam-co-operative-apex-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Goa State Co-operative Bank Ltd",
+   "url": "https://gscbgoa.bank.in/",
+   "needle": "State",
+   "bank_id": "the-goa-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vaish Co-operative New Bank",
+   "url": "https://vcnb.bank.in/",
+   "needle": "Vaish",
+   "bank_id": "vaish-co-operative-new-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vaishali District Central Co-operative Bank",
+   "url": "https://vaishalidccb.bank.in/",
+   "needle": "Vaishali",
+   "bank_id": "vaishali-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Visakhapatnam Co-operative Bank",
+   "url": "https://vcbl.bank.in/",
+   "needle": "Visakhapatnam",
+   "bank_id": "visakhapatnam-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Yamuna Nagar Central Co-operative Bank",
+   "url": "https://yamunanagardccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "yamuna-nagar-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Yavatmal Urban Co-operative Bank",
+   "url": "https://yavatmalurban.bank.in/",
+   "needle": "Yavatmal",
+   "bank_id": "yavatmal-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Adarsh Mahila Mercantile Co-operative Bank",
+   "url": "https://ammco.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "adarsh-mahila-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Adilabad District Co-operative Central Bank",
+   "url": "https://adilabaddccb.bank.in/",
+   "needle": "Adilabad",
+   "bank_id": "adilabad-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ahmednagar Merchants Co-operative Bank",
+   "url": "https://amc.bank.in/",
+   "needle": "Ahmednagar",
+   "bank_id": "ahmednagar-merchants-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ajmer Central Co-operative Bank",
+   "url": "https://ajmerccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "ajmer-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Akhand Anand Co.op Bank",
+   "url": "https://akhandanand.bank.in/",
+   "needle": "Akhand",
+   "bank_id": "akhand-anand-co-op-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Akola Janata Commercial Co-operative Bank",
+   "url": "https://akolajanata.bank.in/",
+   "needle": "Commercial",
+   "bank_id": "akola-janata-commercial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ambarnath Jai-hind Co-operative Bank",
+   "url": "https://ajhc.bank.in/",
+   "needle": "Ambarnath",
+   "bank_id": "ambarnath-jai-hind-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Anantapur District Co-operative Central Bank",
+   "url": "https://anantapurdccb.bank.in/",
+   "needle": "Anantapur",
+   "bank_id": "anantapur-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Apani Sahakari Bank",
+   "url": "https://apani.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "apani-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Aryapuram Co-operative Urban Bank",
+   "url": "https://aryapuram.bank.in/",
+   "needle": "Aryapuram",
+   "bank_id": "aryapuram-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Baroda Central Co-operative Bank",
+   "url": "https://barodaccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "baroda-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bassein Catholic Co-operative Bank",
+   "url": "https://bccb.bank.in/",
+   "needle": "Catholic",
+   "bank_id": "bassein-catholic-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Boudh Co-operative Central Bank",
+   "url": "https://boudhccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "boudh-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bundi Central Co-operative Bank",
+   "url": "https://bccbbundi.bank.in/",
+   "needle": "Central",
+   "bank_id": "bundi-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Citizens' Co-operative Bank Jammu",
+   "url": "https://ccbljammu.bank.in/",
+   "needle": "Citizens",
+   "bank_id": "citizens-co-operative-bank-jammu",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Deendayal Nagari Sahakari Bank",
+   "url": "https://deendayal.bank.in/",
+   "needle": "Deendayal",
+   "bank_id": "deendayal-nagari-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Erode District Central Co-operative Bank",
+   "url": "https://erodedccb.bank.in/",
+   "needle": "Erode",
+   "bank_id": "erode-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jamia Co-operative Bank",
+   "url": "http://jamiacoop.bank.in/",
+   "needle": "Jamia",
+   "bank_id": "jamia-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Sidhi",
+   "url": "https://jskbsidhi.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-sidhi",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jodhpur Central Co-operative Bank",
+   "url": "https://ccbjodhpur.bank.in/",
+   "needle": "Jodhpur",
+   "bank_id": "jodhpur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kachchh District Central Co-operative Bank",
+   "url": "https://thekachchhdccb.bank.in/",
+   "needle": "District",
+   "bank_id": "kachchh-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Karimnagar District Co-operative Central Bank",
+   "url": "https://karimnagardccb.bank.in/",
+   "needle": "Karimnagar",
+   "bank_id": "karimnagar-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Keonjhar Central Co-operative Bank",
+   "url": "https://keonjharccb.bank.in/",
+   "needle": "Keonjhar",
+   "bank_id": "keonjhar-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Koylanchal Urban Co-operative Bank",
+   "url": "https://tkucbl.bank.in/",
+   "needle": "Koylanchal",
+   "bank_id": "koylanchal-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Krishna District Co-operative Bank",
+   "url": "https://krishnadccb.bank.in/",
+   "needle": "District",
+   "bank_id": "krishna-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Madurai District Central Co-operative Bank",
+   "url": "https://maduraidccb.bank.in/",
+   "needle": "District",
+   "bank_id": "madurai-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Maharaja Co-operative Urban Bank",
+   "url": "https://maharaja.bank.in/",
+   "needle": "Maharaja",
+   "bank_id": "maharaja-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "MAHESH SAHAKARI BANK LTD PUNE",
+   "url": "https://maheshbankpune.bank.in/",
+   "needle": "SAHAKARI",
+   "bank_id": "mahesh-sahakari-bank-ltd-pune",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Malda District Central Co-operative Bank",
+   "url": "https://maldadccb.bank.in/",
+   "needle": "District",
+   "bank_id": "malda-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mandya District Co-operative Central Bank",
+   "url": "https://mandyadcc.bank.in/",
+   "needle": "District",
+   "bank_id": "mandya-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Meghraj Nagarik Sahakari Bank",
+   "url": "https://meghrajnagarik.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "meghraj-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mizoram Urban Co-operative Development Bank",
+   "url": "https://muco.bank.in/",
+   "needle": "Development",
+   "bank_id": "mizoram-urban-co-operative-development-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Muslim Co-operative Bank",
+   "url": "https://muslimcooperative.bank.in/",
+   "needle": "Muslim",
+   "bank_id": "muslim-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mysore Chamarajanagar District Co-operative Bank",
+   "url": "https://mcdcc.bank.in/",
+   "needle": "Chamarajanagar",
+   "bank_id": "mysore-chamarajanagar-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nagar Sahakari Bank",
+   "url": "https://nsbl.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "nagar-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nagaur Central Co-operative Bank",
+   "url": "https://nagaurccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "nagaur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nandani Sahakari Bank",
+   "url": "https://nandani.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "nandani-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "National Central Co-operative Bank Bettiah",
+   "url": "https://tncc.bank.in/",
+   "needle": "National",
+   "bank_id": "national-central-co-operative-bank-bettiah",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Palus Sahakari Bank",
+   "url": "https://palusbank.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "palus-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Parbhani District Central Co-operative Bank",
+   "url": "https://parbhanidccb.bank.in/",
+   "needle": "Parbhani",
+   "bank_id": "parbhani-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Parshwanath Co-operative Bank",
+   "url": "https://parshwanath.bank.in/",
+   "needle": "Parshwanath",
+   "bank_id": "parshwanath-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Priyadarshani Nagari Sahakari Bank Jalna.",
+   "url": "https://priyadarshani.bank.in/",
+   "needle": "Priyadarshani",
+   "bank_id": "priyadarshani-nagari-sahakari-bank-jalna",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Purnea District Central Co-operative Bank",
+   "url": "https://dccbpurnea.bank.in/",
+   "needle": "District",
+   "bank_id": "purnea-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajapur Urban Co-operative Bank",
+   "url": "https://rajapururban.bank.in/",
+   "needle": "Rajapur",
+   "bank_id": "rajapur-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajarambapu Sahakari Bank Peth",
+   "url": "https://rajarambapu.bank.in/",
+   "needle": "Rajarambapu",
+   "bank_id": "rajarambapu-sahakari-bank-peth",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajkot Peoples Co-operative Bank",
+   "url": "https://rpc.bank.in/",
+   "needle": "Peoples",
+   "bank_id": "rajkot-peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajpipla Nagarik Sahakari Bank",
+   "url": "https://rnsbl.bank.in/",
+   "needle": "Rajpipla",
+   "bank_id": "rajpipla-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rani Channamma Mahila Sahakari Bank",
+   "url": "https://rcms.bank.in/",
+   "needle": "Channamma",
+   "bank_id": "rani-channamma-mahila-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Samata Sahakari Bank",
+   "url": "http://samatabank.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "samata-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sampada Sahakari Bank",
+   "url": "https://sampada.bank.in/",
+   "needle": "Sampada",
+   "bank_id": "sampada-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sangamner Merchants Co-operative Bank",
+   "url": "https://smbank.bank.in/",
+   "needle": "Sangamner",
+   "bank_id": "sangamner-merchants-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sangli Urban Co-operative Bank",
+   "url": "https://sangliurban.bank.in/",
+   "needle": "Sangli",
+   "bank_id": "sangli-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sanmati Sahakari Bank",
+   "url": "https://sanmati.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "sanmati-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shankar Nagari Sahakari Bank",
+   "url": "https://snsbnanded.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shankar-nagari-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Dharati Co-operative Bank",
+   "url": "https://dharati.bank.in/",
+   "needle": "Dharati",
+   "bank_id": "shree-dharati-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Panchganga Nagari Sahakari Bank",
+   "url": "https://panchganga.bank.in/",
+   "needle": "Panchganga",
+   "bank_id": "shree-panchganga-nagari-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sihor Nagarik Sahakari Bank",
+   "url": "https://snsb.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "sihor-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Solapur Siddheshwar Sahakari Bank",
+   "url": "https://sssbl.bank.in/",
+   "needle": "Siddheshwar",
+   "bank_id": "solapur-siddheshwar-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Surat National Co-operative Bank",
+   "url": "https://suratnational.bank.in/",
+   "needle": "National",
+   "bank_id": "surat-national-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Haryana State Co-operative Apex Bank Ltd",
+   "url": "https://harco.bank.in/",
+   "needle": "Haryana",
+   "bank_id": "the-haryana-state-co-operative-apex-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Maharashtra State Co-operative Bank Ltd",
+   "url": "https://msc.bank.in/",
+   "needle": "Maharashtra",
+   "bank_id": "the-maharashtra-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Manipur State Co-operative Bank Ltd",
+   "url": "https://mscbmanipur.bank.in/",
+   "needle": "Manipur",
+   "bank_id": "the-manipur-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Odisha State Co-operative Bank Ltd",
+   "url": "https://odishascb.bank.in/",
+   "needle": "Odisha",
+   "bank_id": "the-odisha-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Uma Co-operative Bank",
+   "url": "https://uma.bank.in/",
+   "needle": "Uma",
+   "bank_id": "uma-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "United Co-operative Bank",
+   "url": "https://theucbl.bank.in/",
+   "needle": "United",
+   "bank_id": "united-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Unjha Nagarik Sahakari Bank",
+   "url": "https://unsb.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "unjha-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vallabh Vidyanagar Commercial Bank",
+   "url": "https://vvcc.bank.in/",
+   "needle": "Vidyanagar",
+   "bank_id": "vallabh-vidyanagar-commercial-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Veraval Mercantile Co-operative Bank",
+   "url": "https://vmcbl.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "veraval-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Veraval Peoples Co-operative Bank",
+   "url": "https://vpc.bank.in/",
+   "needle": "Veraval",
+   "bank_id": "veraval-peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Virudhunagar District Central Co-operative Bank",
+   "url": "https://vrdccb.bank.in/",
+   "needle": "Vrdcc",
+   "bank_id": "virudhunagar-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Warangal District Co-operative Central Bank",
+   "url": "https://warangaldccb.bank.in/",
+   "needle": "Warangal",
+   "bank_id": "warangal-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Wardhaman Urban Co-operative Bank Nagpur",
+   "url": "https://wardhamanbank.bank.in/",
+   "needle": "Wardhaman",
+   "bank_id": "wardhaman-urban-co-operative-bank-nagpur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Zoroastrian Co-operative Bank",
+   "url": "https://zoroastrianbank.bank.in/",
+   "needle": "Zoroastrian",
+   "bank_id": "zoroastrian-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "510 Army Base W/s Credit Co-operative Primary Bank",
+   "url": "https://bank510.bank.in/",
+   "needle": "Primary",
+   "bank_id": "510-army-base-w-s-credit-co-operative-primary-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Allahabad District Co-operative Bank",
+   "url": "https://dcballahabad.bank.in/",
+   "needle": "Allahabad",
+   "bank_id": "allahabad-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ambala Central Co-operative Bank",
+   "url": "http://ambaladccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "ambala-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Anand Mercantile Co-operative Bank",
+   "url": "https://amcblanand.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "anand-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Angul United Central Co-operative Bank",
+   "url": "https://auccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "angul-united-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Aska Co-operative Central Bank",
+   "url": "https://askaccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "aska-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Aurangabad District Central Co-operative Bank",
+   "url": "https://aurangabaddccb.bank.in/",
+   "needle": "Aurangabad",
+   "bank_id": "aurangabad-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Baghat Urban Co-operative Bank",
+   "url": "https://baghat.bank.in/",
+   "needle": "Baghat",
+   "bank_id": "baghat-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Balangir District Central Co-operative Bank",
+   "url": "https://balangirdccb.bank.in/",
+   "needle": "Balangir",
+   "bank_id": "balangir-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Balotra Urban Co-operative Bank",
+   "url": "https://balotraurban.bank.in/",
+   "needle": "Balotra",
+   "bank_id": "balotra-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bangalore City Co-operative Bank",
+   "url": "https://tbccbl.bank.in/",
+   "needle": "Bangalore",
+   "bank_id": "bangalore-city-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Banki Central Co-operative Bank",
+   "url": "https://bankiccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "banki-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Banswara Central Co-operative Bank",
+   "url": "https://banswaraccb.bank.in/",
+   "needle": "Banswara",
+   "bank_id": "banswara-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bapuji Co-operative Bank",
+   "url": "https://bcb.bank.in/",
+   "needle": "Bapuji",
+   "bank_id": "bapuji-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bharatpur Central Co-operative Bank",
+   "url": "https://bharatpurccb.bank.in/",
+   "needle": "Bharatpur",
+   "bank_id": "bharatpur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhawanipatna Central Co-operative Bank",
+   "url": "https://bhawanipatnadccb.bank.in/",
+   "needle": "Bhawanipatna",
+   "bank_id": "bhawanipatna-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhingar Urban Co-operative Bank",
+   "url": "https://bhingar.bank.in/",
+   "needle": "Bhingar",
+   "bank_id": "bhingar-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhopal Co-operative Central Bank",
+   "url": "https://bccbbhopal.bank.in/",
+   "needle": "Central",
+   "bank_id": "bhopal-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bicholim Urban Co-operative Bank",
+   "url": "https://bicholimurban.bank.in/",
+   "needle": "Bicholim",
+   "bank_id": "bicholim-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Business Co-operative Bank",
+   "url": "https://businessbanknashik.bank.in/",
+   "needle": "Business",
+   "bank_id": "business-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Calicut Co-operative Urban Bank",
+   "url": "https://calicuturban.bank.in/",
+   "needle": "Calicut",
+   "bank_id": "calicut-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Chitradurga District Co-operative Central Bank",
+   "url": "https://chitradurgadcc.bank.in/",
+   "needle": "Chitradurga",
+   "bank_id": "chitradurga-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Chittorgarh Kendriya Sahakari Bank",
+   "url": "https://ccbchittor.bank.in/",
+   "needle": "Chittorgarh",
+   "bank_id": "chittorgarh-kendriya-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Churu Central Co-operative Bank",
+   "url": "https://churuccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "churu-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Citizens Urban Co-operative Bank",
+   "url": "http://citizenbanksikkim.bank.in/",
+   "needle": "Citizen",
+   "bank_id": "citizens-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Col Rd Nikam Sainik Sahakari Bank",
+   "url": "https://sainik.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "col-rd-nikam-sainik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Cuttack Central Co-operative Bank",
+   "url": "http://cuttackccb.bank.in/",
+   "needle": "Cuttack",
+   "bank_id": "cuttack-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Davanagere District Central Co-operative Bank",
+   "url": "https://davanageredcc.bank.in/",
+   "needle": "Davanagere",
+   "bank_id": "davanagere-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Deccan Co-operative Urban Bank",
+   "url": "https://deccancoop.bank.in/",
+   "needle": "Deccan",
+   "bank_id": "deccan-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Deoria Kasia District Co-operative Bank",
+   "url": "https://dcbdeoria.bank.in/",
+   "needle": "District",
+   "bank_id": "deoria-kasia-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Devika Urban Co-operative Bank",
+   "url": "http://ducobank.bank.in/",
+   "needle": "Devika",
+   "bank_id": "devika-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dharmapuri District Central Co-operative Bank",
+   "url": "https://dharmapuridccb.bank.in/",
+   "needle": "Dharmapuri",
+   "bank_id": "dharmapuri-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dilip Urban Co-operative Bank",
+   "url": "https://dilipbank.bank.in/",
+   "needle": "Dilip",
+   "bank_id": "dilip-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Central Co-operative Bank Khammam",
+   "url": "https://khammamdccb.bank.in/",
+   "needle": "District",
+   "bank_id": "district-central-co-operative-bank-khammam",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Co-operative Bank Barabanki",
+   "url": "https://barabankidcb.bank.in/",
+   "needle": "Barabanki",
+   "bank_id": "district-co-operative-bank-barabanki",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Co-operative Bank Saharanpur",
+   "url": "https://dcbsaharanpur.bank.in/",
+   "needle": "Saharanpur",
+   "bank_id": "district-co-operative-bank-saharanpur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Co-operative Central Bank Vizianagaram",
+   "url": "https://vizianagaramdccb.bank.in/",
+   "needle": "Vizianagaram",
+   "bank_id": "district-co-operative-central-bank-vizianagaram",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Etawah District Co-operative Bank Etwah",
+   "url": "https://etawahdcb.bank.in/",
+   "needle": "District",
+   "bank_id": "etawah-district-co-operative-bank-etwah",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Etawah Urban Co-operative Bank Etawah",
+   "url": "https://etawahucb.bank.in/",
+   "needle": "Etawah",
+   "bank_id": "etawah-urban-co-operative-bank-etawah",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Fazilka Central Co-operative. Bank",
+   "url": "https://fazilkaccb.bank.in/",
+   "needle": "Fazilka",
+   "bank_id": "fazilka-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Firozabad Zila d Bank",
+   "url": "https://dccbfirozabad.bank.in/",
+   "needle": "Firozabad",
+   "bank_id": "firozabad-zila-d-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gandhidham Co-operative Bank",
+   "url": "https://gcbl.bank.in/",
+   "needle": "Gandhidham",
+   "bank_id": "gandhidham-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ghatal Peoples' Co-operative Bank",
+   "url": "https://gpcbl.bank.in/",
+   "needle": "Peoples",
+   "bank_id": "ghatal-peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gokak Urban Co-operative Credit Bank",
+   "url": "https://gokakurban.bank.in/",
+   "needle": "Gokak",
+   "bank_id": "gokak-urban-co-operative-credit-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gurgaon Central Co-operative Bank",
+   "url": "https://gurgaondccb.bank.in/",
+   "needle": "Gurgaon",
+   "bank_id": "gurgaon-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hanamasagar Urban Co-operative Bank",
+   "url": "http://huco.bank.in/",
+   "needle": "Coming",
+   "bank_id": "hanamasagar-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hanumangarh Kendriya Sahakari Bank",
+   "url": "https://dccbhanumangarh.bank.in/",
+   "needle": "Hanumangarh",
+   "bank_id": "hanumangarh-kendriya-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hardoi District Co-operative Bank",
+   "url": "https://hdcbhardoi.bank.in/",
+   "needle": "District",
+   "bank_id": "hardoi-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hassan District Co-operative Central Bank",
+   "url": "https://hassandccbank.bank.in/",
+   "needle": "District",
+   "bank_id": "hassan-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Howrah District Central Co-operative Bank",
+   "url": "https://howrahdccb.bank.in/",
+   "needle": "District",
+   "bank_id": "howrah-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Income Tax Dept Co-operative Bank",
+   "url": "https://incometax.bank.in/",
+   "needle": "Income",
+   "bank_id": "income-tax-dept-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Indapur Urban Co-operative Bank",
+   "url": "http://iucb.bank.in/",
+   "needle": "Indapur",
+   "bank_id": "indapur-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Indore Paraspar Sahakari Bank",
+   "url": "https://ips.bank.in/",
+   "needle": "Paraspar",
+   "bank_id": "indore-paraspar-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Indore Premier Co-operative Bank",
+   "url": "https://ipc.bank.in/",
+   "needle": "Indore",
+   "bank_id": "indore-premier-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Integral Urban Co-operative Bank",
+   "url": "http://integral.bank.in/",
+   "needle": "Integral",
+   "bank_id": "integral-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jain Co-operative Bank",
+   "url": "https://jainbank.bank.in/",
+   "needle": "Jain",
+   "bank_id": "jain-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jain Sahakari Bank",
+   "url": "https://jainsahakari.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jain-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jaipur Central Co-operative Bank",
+   "url": "https://ccbjaipur.bank.in/",
+   "needle": "Central",
+   "bank_id": "jaipur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jalgaon District Central Co-operative Bank Jalgaon",
+   "url": "https://jdcc.bank.in/",
+   "needle": null,
+   "bank_id": "jalgaon-district-central-co-operative-bank-jalgaon",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jalgaon Peoples Co-operative Bank",
+   "url": "https://jpc.bank.in/",
+   "needle": "Home",
+   "bank_id": "jalgaon-peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jalore Central Co-operative Bank Jalore",
+   "url": "https://jaloreccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "jalore-central-co-operative-bank-jalore",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Janata Co-operative Bank",
+   "url": "https://janatadelhi.bank.in/",
+   "needle": "Janata",
+   "bank_id": "janata-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila d Kendriya Bank Maryadit Bilaspur",
+   "url": "https://jskbmbilaspur.bank.in/",
+   "needle": "Kendriya",
+   "bank_id": "jila-d-kendriya-bank-maryadit-bilaspur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Bhind",
+   "url": "https://jskbbhind.bank.in/",
+   "needle": "Bhind",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-bhind",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Chhindwara",
+   "url": "https://jskbchhindwara.bank.in/",
+   "needle": "Chhindwara",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-chhindwara",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Rajgarh",
+   "url": "https://dccbrajgarh.bank.in/",
+   "needle": "Rajgarh",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajgarh",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Maryadit Rajnandgaon",
+   "url": "https://jskbrjn.bank.in/",
+   "needle": "Rajnandgaon",
+   "bank_id": "jila-sahakari-kendriya-bank-maryadit-rajnandgaon",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Mandla",
+   "url": "https://jskbmandla.bank.in/",
+   "needle": "Mandla",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandla",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Narsinghpur",
+   "url": "https://dccbnarsinghpur.bank.in/",
+   "needle": "Narsinghpur",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-narsinghpur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Ratlam",
+   "url": "https://jskbratlam.bank.in/",
+   "needle": "Ratlam",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-ratlam",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Rewa",
+   "url": "https://dccbrewa.bank.in/",
+   "needle": "Rewa",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-rewa",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydtt Dewas",
+   "url": "https://dccbdewas.bank.in/",
+   "needle": "Dewas",
+   "bank_id": "jila-sahakari-kendriya-bank-mydtt-dewas",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Myt Seoni",
+   "url": "https://jskbseoni.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jila-sahakari-kendriya-bank-myt-seoni",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kalyan Janata Sahakari Bank",
+   "url": "https://kalyanjanata.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "kalyan-janata-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kanyakumari District Central Co-operative Bank",
+   "url": "https://kumaridccb.bank.in/",
+   "needle": "Kanyakumari",
+   "bank_id": "kanyakumari-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Karamana Co-operative Urban Bank",
+   "url": "https://karamanaurban.bank.in/",
+   "needle": "Karamana",
+   "bank_id": "karamana-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Karnal Central Co-operative Bank",
+   "url": "https://karnaldccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "karnal-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Katihar District Central Co-operative Bank",
+   "url": "https://dccbkatihar.bank.in/",
+   "needle": "District",
+   "bank_id": "katihar-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Khagaria District Central Co-operative Bank",
+   "url": "https://dccbkhagaria.bank.in/",
+   "needle": "Khagaria",
+   "bank_id": "khagaria-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kisan Nagari Sahakari Bank Maryadit Parbhani",
+   "url": "https://kisannagri.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "kisan-nagari-sahakari-bank-maryadit-parbhani",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kodinar Nagrik Sahakari Bank",
+   "url": "https://kodinarns.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "kodinar-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Koraput Central Co-operative Bank",
+   "url": "https://koraputccb.bank.in/",
+   "needle": "Koraput",
+   "bank_id": "koraput-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kottayam District Co-operative Bank",
+   "url": "https://kottayamurban.bank.in/",
+   "needle": "Kottayam",
+   "bank_id": "kottayam-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Latur Urban Co-operative Bank Latur",
+   "url": "https://latururban.bank.in/",
+   "needle": "Latur",
+   "bank_id": "latur-urban-co-operative-bank-latur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Lunawada Peoples Co-operative Bank",
+   "url": "https://lpcb.bank.in/",
+   "needle": "Lunawada",
+   "bank_id": "lunawada-peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Magadh Central Co-operative Bank",
+   "url": "https://dccbmagadh.bank.in/",
+   "needle": "Central",
+   "bank_id": "magadh-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Malappuram District Co-operative Bank",
+   "url": "http://mdcbank.bank.in/",
+   "needle": "Malappuram",
+   "bank_id": "malappuram-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mangalore Catholic Co-operative Bank",
+   "url": "https://catholic.bank.in/",
+   "needle": "Catholic",
+   "bank_id": "mangalore-catholic-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mangalore Co-operative Town Bank",
+   "url": "https://mangaloretown.bank.in/",
+   "needle": "Mangalore",
+   "bank_id": "mangalore-co-operative-town-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mayurbhanj Central Co-operative Bank",
+   "url": "https://mayurbhanjccb.bank.in/",
+   "needle": "Mayurbhanj",
+   "bank_id": "mayurbhanj-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Meenachil East Urban Co-operative Bank",
+   "url": "https://meucb.bank.in/",
+   "needle": "Meenachil",
+   "bank_id": "meenachil-east-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mehmadabad Urban Peoples Co-operative Bank",
+   "url": "https://peoples.bank.in/",
+   "needle": "Peoples",
+   "bank_id": "mehmadabad-urban-peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nainital District Co-operative Bank",
+   "url": "https://ndcb.bank.in/",
+   "needle": "Nainital",
+   "bank_id": "nainital-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nalanda Central Co-operative Bank Nalanda",
+   "url": "https://dccbnalanda.bank.in/",
+   "needle": "Nalanda",
+   "bank_id": "nalanda-central-co-operative-bank-nalanda",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nalgonda Dist. Co-operative Central Bank",
+   "url": "https://nalgondadccb.bank.in/",
+   "needle": "Nalgonda",
+   "bank_id": "nalgonda-dist-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nasik District Central Co-operative Bank",
+   "url": "https://nasikdcc.bank.in/",
+   "needle": "District",
+   "bank_id": "nasik-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Naval Dockyard Co-operative Bank",
+   "url": "https://ndc.bank.in/",
+   "needle": "Dockyard",
+   "bank_id": "naval-dockyard-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nileshwar Co-operative Urban Bank",
+   "url": "https://nileshwarurban.bank.in/",
+   "needle": "Nileshwar",
+   "bank_id": "nileshwar-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Noble Co-operative Bank",
+   "url": "https://noble.bank.in/",
+   "needle": "Noble",
+   "bank_id": "noble-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Parwanoo Urban Co-operative Bank",
+   "url": "https://parwanoourban.bank.in/",
+   "needle": "Parwanoo",
+   "bank_id": "parwanoo-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Payangadi Urban Co-operative Bank",
+   "url": "https://payangadiurban.bank.in/",
+   "needle": "Payangadi",
+   "bank_id": "payangadi-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Peoples' Co-operative Bank",
+   "url": "https://peoplescub.bank.in/",
+   "needle": "Peoples",
+   "bank_id": "peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pimpri Chinchwad Sahakari Bank Maryadit,pimpri",
+   "url": "https://pcs.bank.in/",
+   "needle": "Chinchwad",
+   "bank_id": "pimpri-chinchwad-sahakari-bank-maryadit-pimpri",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pochampally Co-operative Urban Bank",
+   "url": "https://pochampally.bank.in/",
+   "needle": "Pochampally",
+   "bank_id": "pochampally-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Prathamik Shikshak Sahakari Bank",
+   "url": "http://pssbk.bank.in/",
+   "needle": null,
+   "bank_id": "prathamik-shikshak-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pune Cantonment Sahakari Bank",
+   "url": "https://pcsb.bank.in/",
+   "needle": "Cantonment",
+   "bank_id": "pune-cantonment-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pune Urban Co-operative Bank",
+   "url": "https://puneurban.bank.in/",
+   "needle": "Urban",
+   "bank_id": "pune-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Purulia Central Co-operative Bank",
+   "url": "https://puruliaccb.bank.in/",
+   "needle": "Purulia",
+   "bank_id": "purulia-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Raj Laxmi Mahila Urban Co-operative Bank Jaipur",
+   "url": "https://therajlaxmi.bank.in/",
+   "needle": "Mahila",
+   "bank_id": "raj-laxmi-mahila-urban-co-operative-bank-jaipur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajarshi Shahu Govt Servants Co-operative Bank Kolh",
+   "url": "https://rsgs.bank.in/",
+   "needle": "Rajarshi",
+   "bank_id": "rajarshi-shahu-govt-servants-co-operative-bank-kolh",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajputana Mahila Urban Co-operative Bak",
+   "url": "http://rajputana.bank.in/",
+   "needle": "Rajputana",
+   "bank_id": "rajputana-mahila-urban-co-operative-bak",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rohtak Central Co-operative Bank",
+   "url": "http://rohtakdccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "rohtak-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sarangpur Co-operative Bank",
+   "url": "https://sarangpurbank.bank.in/",
+   "needle": "Sarangpur",
+   "bank_id": "sarangpur-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sardarganj Mercantile Co-operative Bank",
+   "url": "https://smcbanand.bank.in/",
+   "needle": "Sardarganj",
+   "bank_id": "sardarganj-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Satara District Central Co-operative Bank",
+   "url": "https://satara.bank.in/",
+   "needle": "Satara",
+   "bank_id": "satara-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shihori Nagarik Sahakari Bank",
+   "url": "http://snsbl.bank.in/",
+   "needle": "Success",
+   "bank_id": "shihori-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Botad Mercantile Co-operative Bank",
+   "url": "https://sbmbl.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "shree-botad-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Arihant Co-operative Bank",
+   "url": "https://arihant.bank.in/",
+   "needle": "Arihant",
+   "bank_id": "shri-arihant-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shriram Urban Co-operative Bank",
+   "url": "https://shriram.bank.in/",
+   "needle": "Shriram",
+   "bank_id": "shriram-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sirohi Central Co-operative Bank",
+   "url": "https://ccbsirohi.bank.in/",
+   "needle": "Central",
+   "bank_id": "sirohi-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sitamarhi Central Co-operative Bank",
+   "url": "https://dccbsitamarhi.bank.in/",
+   "needle": "Sitamarhi",
+   "bank_id": "sitamarhi-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sivagangai District Central Co-operative Bank",
+   "url": "https://sivagangaidccb.bank.in/",
+   "needle": "Sivagangai",
+   "bank_id": "sivagangai-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sundargarh District Central Co-operative Bank",
+   "url": "https://sdccbsng.bank.in/",
+   "needle": "Sundargarh",
+   "bank_id": "sundargarh-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Suvarnayug Sahakari Bank",
+   "url": "https://suvarnayug.bank.in/",
+   "needle": "Suvarnayug",
+   "bank_id": "suvarnayug-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tamluk-ghatal Central Co-operative Bank",
+   "url": "https://tgccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "tamluk-ghatal-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Textile Co-operative Bank of Surat",
+   "url": "http://tcbl.bank.in/",
+   "needle": "Textile",
+   "bank_id": "textile-co-operative-bank-of-surat",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Malad Sahakari Bank",
+   "url": "https://maladbank.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "the-malad-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Sikkim State Co-operative Bank Ltd",
+   "url": "https://sisco.bank.in/",
+   "needle": "Sikkim",
+   "bank_id": "the-sikkim-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The West Bengal State Co-operative Bank Ltd",
+   "url": "https://wbstcb.bank.in/",
+   "needle": "Bengal",
+   "bank_id": "the-west-bengal-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Thoothukudi District Central Co-operative Bank",
+   "url": "https://thoothukudidccb.bank.in/",
+   "needle": "Thoothukudi",
+   "bank_id": "thoothukudi-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tiruchirapalli Dist. Cent Co-operative Bank",
+   "url": "https://trichydccb.bank.in/",
+   "needle": "Dist",
+   "bank_id": "tiruchirapalli-dist-cent-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tirupati Urban Co-operative Bank",
+   "url": "https://tirupaticoop.bank.in/",
+   "needle": "Tirupati",
+   "bank_id": "tirupati-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Udaipur Central Co-operative Bank",
+   "url": "https://uccb.bank.in/",
+   "needle": "Udaipur",
+   "bank_id": "udaipur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Udaipur Mahila Samridhi Urban Co-operative Bank",
+   "url": "https://samridhi.bank.in/",
+   "needle": "Samridhi",
+   "bank_id": "udaipur-mahila-samridhi-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Udham Singh Nagar District Co-operative Bank",
+   "url": "https://usndcb.bank.in/",
+   "needle": "District",
+   "bank_id": "udham-singh-nagar-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Urban Co-operative Bank Dehradun",
+   "url": "https://ucbd.bank.in/",
+   "needle": "Dehradun",
+   "bank_id": "urban-co-operative-bank-dehradun",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Urban Co-operative Bank Rourkela",
+   "url": "https://ucblrourkela.bank.in/",
+   "needle": "Rourkela",
+   "bank_id": "urban-co-operative-bank-rourkela",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Urban Co-operative Bank Saharanpur",
+   "url": "https://ucbsre.bank.in/",
+   "needle": "ProTrackerFrontend",
+   "bank_id": "urban-co-operative-bank-saharanpur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vaish Co-operative Adarsh Bank",
+   "url": "https://vcabdelhi.bank.in/",
+   "needle": "Suspended",
+   "bank_id": "vaish-co-operative-adarsh-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vardhaman (mahila) Co-operative Urban Bank",
+   "url": "https://vardhaman.bank.in/",
+   "needle": "Vardhaman",
+   "bank_id": "vardhaman-mahila-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vellore District Central Co-operative Bank",
+   "url": "https://velloredccb.bank.in/",
+   "needle": "District",
+   "bank_id": "vellore-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vijay Commercial Co-operative Bank",
+   "url": "https://vcc.bank.in/",
+   "needle": "Commercial",
+   "bank_id": "vijay-commercial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vikas Sahakari Bank Solapur",
+   "url": "https://vikasbanksolapur.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "vikas-sahakari-bank-solapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ace Co-operative Bank",
+   "url": "http://acebank.bank.in/",
+   "needle": "Ace",
+   "bank_id": "ace-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Adv. Shamraoji Shinde Satyashodhak Bank",
+   "url": "https://satyashodhak.bank.in/",
+   "needle": "Satyashodhak",
+   "bank_id": "adv-shamraoji-shinde-satyashodhak-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Agrasen Co-operative Urban Bank",
+   "url": "https://agrasenbank.bank.in/",
+   "needle": "Agrasen",
+   "bank_id": "agrasen-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Almora Urban Co-operative Bank",
+   "url": "https://almoraurban.bank.in/",
+   "needle": "Almora",
+   "bank_id": "almora-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Alwaye Urban Co-operative Bank",
+   "url": "https://auc.bank.in/",
+   "needle": "Alwaye",
+   "bank_id": "alwaye-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ambika Mahila Sahakari Bank",
+   "url": "https://ambikamahila.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "ambika-mahila-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Amritsar Central Co-operative Bank",
+   "url": "https://amritsarccb.bank.in/",
+   "needle": "Amritsar",
+   "bank_id": "amritsar-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Annasaheb Magar Sahakari Bank",
+   "url": "https://ams.bank.in/",
+   "needle": "Annasaheb",
+   "bank_id": "annasaheb-magar-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Badagara Co-operative Urban Bank",
+   "url": "http://vadakaraurban.bank.in/",
+   "needle": "Badagara",
+   "bank_id": "badagara-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Balitikuri Co-operative Bank",
+   "url": "https://btc.bank.in/",
+   "needle": "Balitikuri",
+   "bank_id": "balitikuri-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Barmer Central Co-operative Bank",
+   "url": "https://ccbbarmer.bank.in/",
+   "needle": "Central",
+   "bank_id": "barmer-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bathinda Central Co-operative Bank",
+   "url": "https://bathindaccb.bank.in/",
+   "needle": "Bathinda",
+   "bank_id": "bathinda-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bellary District Co-operative Central Bank",
+   "url": "https://bellarydcc.bank.in/",
+   "needle": "District",
+   "bank_id": "bellary-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhagalpur Central Co-operative Bank",
+   "url": "https://bccblbhagalpur.bank.in/",
+   "needle": "Bhagalpur",
+   "bank_id": "bhagalpur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhandara Urban Co-operative Bank",
+   "url": "https://bhucb.bank.in/",
+   "needle": "Bhandara",
+   "bank_id": "bhandara-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhilai Nagarik Sahakari Bank Maryadit",
+   "url": "https://bnsbm.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "bhilai-nagarik-sahakari-bank-maryadit",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhilwara Urban Co-operative Bank",
+   "url": "https://bucbbhilwara.bank.in/",
+   "needle": "Bhilwara",
+   "bank_id": "bhilwara-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Boral Union Co-operative Bank",
+   "url": "https://boral.bank.in/",
+   "needle": "Boral",
+   "bank_id": "boral-union-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bramhapuri Urban Co-operative Bank",
+   "url": "http://bucbb.bank.in/",
+   "needle": "Construction",
+   "bank_id": "bramhapuri-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Central Co-operative Bank  Bhilwara",
+   "url": "https://bhilwaraccb.bank.in/",
+   "needle": "Bhilwara",
+   "bank_id": "central-co-operative-bank-bhilwara",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Chanasma Commercial Co-operative Bank",
+   "url": "https://chanasmaccb.bank.in/",
+   "needle": "Commercial",
+   "bank_id": "chanasma-commercial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Chembur Nagarik Sahakari Bank",
+   "url": "https://cns.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "chembur-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Chikhli Urban Co-operative Bank",
+   "url": "https://cuc.bank.in/",
+   "needle": "Chikhli",
+   "bank_id": "chikhli-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Chitnavispura Sahakari Bank",
+   "url": "https://tcsbl.bank.in/",
+   "needle": "Chitnavispura",
+   "bank_id": "chitnavispura-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Chittoor District Co-operative Central Bank",
+   "url": "https://chittoordccb.bank.in/",
+   "needle": "Chittoor",
+   "bank_id": "chittoor-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Daivadnya Sahakara Bank Niyamit",
+   "url": "https://daivadnya.bank.in/",
+   "needle": "Daivadnya",
+   "bank_id": "daivadnya-sahakara-bank-niyamit",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dakshin Dinajpur District Central Co-operative Bank",
+   "url": "https://dddccbl.bank.in/",
+   "needle": "Dinajpur",
+   "bank_id": "dakshin-dinajpur-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dehradun District Co-operative Bank",
+   "url": "https://dcbdehradun.bank.in/",
+   "needle": "Dehradun",
+   "bank_id": "dehradun-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Co-operative Central Bank Kakinada",
+   "url": "https://kakinadadccb.bank.in/",
+   "needle": "District",
+   "bank_id": "district-co-operative-central-bank-kakinada",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Co-operative Central Bank Kurnool",
+   "url": "https://kurnooldccb.bank.in/",
+   "needle": "Kurnool",
+   "bank_id": "district-co-operative-central-bank-kurnool",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Co-operative Central Bank Visakhapatnam",
+   "url": "https://visakhapatnamdccb.bank.in/",
+   "needle": "Visakhapatnam",
+   "bank_id": "district-co-operative-central-bank-visakhapatnam",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Dungarpur Central Co-operative Bank",
+   "url": "https://dungarpurccb.bank.in/",
+   "needle": "Dungarpur",
+   "bank_id": "dungarpur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Feroke Co-operative Bank",
+   "url": "https://feroke.bank.in/",
+   "needle": "Feroke",
+   "bank_id": "feroke-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Fingrowth Co-operative Bank",
+   "url": "https://fingrowthbank.bank.in/",
+   "needle": "Fingrowth",
+   "bank_id": "fingrowth-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Goa Urban Co-operative Bank",
+   "url": "https://goaurban.bank.in/",
+   "needle": "Urban",
+   "bank_id": "goa-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Greater Bombay Co-operative Bank",
+   "url": "https://greaterbank.bank.in/",
+   "needle": "Greater",
+   "bank_id": "greater-bombay-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gulshan Mercantile Urban Co-operative Bank",
+   "url": "https://gulshanindia.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "gulshan-mercantile-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Guntur District Co-operative Central Bank",
+   "url": "https://gunturdccb.bank.in/",
+   "needle": "District",
+   "bank_id": "guntur-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Haveli Sahakari Bank",
+   "url": "https://haveli.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "haveli-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Indore Cloth Market Co-operative Bank",
+   "url": "https://icmbankltd.bank.in/",
+   "needle": "Indore",
+   "bank_id": "indore-cloth-market-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jagruti Co-operative Urban Bank",
+   "url": "https://jagruticoop.bank.in/",
+   "needle": "Jagruti",
+   "bank_id": "jagruti-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jalna Peoples Co-operative Bank Jalna",
+   "url": "https://jpcb.bank.in/",
+   "needle": "Peoples",
+   "bank_id": "jalna-peoples-co-operative-bank-jalna",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jalore Nagrik Sahakari Bank",
+   "url": "https://jalore.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jalore-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jamnagar District Co-operative Bank",
+   "url": "https://jamnagardccb.bank.in/",
+   "needle": "Jamnagar",
+   "bank_id": "jamnagar-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Janata Sahakari Bank Amravati",
+   "url": "https://janata.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "janata-sahakari-bank-amravati",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Ambikapur",
+   "url": "https://jskbambikapur.bank.in/",
+   "needle": "Ambikapur",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-ambikapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Durg",
+   "url": "https://jskbdurg.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-durg",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Mandsaur",
+   "url": "https://dccbmandsaur.bank.in/",
+   "needle": "Mandsaur",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-mandsaur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Morena",
+   "url": "https://jskbmorena.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-morena",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jila Sahakari Kendriya Bank Mydt Vidisha",
+   "url": "https://jskbvidisha.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jila-sahakari-kendriya-bank-mydt-vidisha",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jivaji Sahakari Bank  Ichalkaranji",
+   "url": "https://jivaji.bank.in/",
+   "needle": "Ichalkaranji",
+   "bank_id": "jivaji-sahakari-bank-ichalkaranji",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jodhpur Nagrik Sahakari Bank",
+   "url": "https://jnsbju.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "jodhpur-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Junagadh Commercial Co-operative Bank",
+   "url": "https://jcom.bank.in/",
+   "needle": "Commercial",
+   "bank_id": "junagadh-commercial-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kakatiya Co-operative Urban Bank",
+   "url": "https://kakatiya.bank.in/",
+   "needle": "Kakatiya",
+   "bank_id": "kakatiya-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kalaburagi and Yadgir District Co-operative Central Bank",
+   "url": "https://dccbkalburgi.bank.in/",
+   "needle": "Kalaburagi",
+   "bank_id": "kalaburagi-and-yadgir-district-co-operative-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kamala Co-operative Bank Solapur",
+   "url": "https://kamalabank.bank.in/",
+   "needle": "Solapur",
+   "bank_id": "kamala-co-operative-bank-solapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kannur Co-operative Urban Bank",
+   "url": "https://kannururban.bank.in/",
+   "needle": "Kannur",
+   "bank_id": "kannur-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Karan Urban Co-operative Bank",
+   "url": "http://karanucb.bank.in/",
+   "needle": "server",
+   "bank_id": "karan-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Karnavati Co-operative Bank",
+   "url": "https://karnavati.bank.in/",
+   "needle": "Karnavati",
+   "bank_id": "karnavati-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kashmir Mercantile Co-operative Bank",
+   "url": "https://kamco.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "kashmir-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Khamgaon Urban Co-operative Bank",
+   "url": "https://khamgaonurban.bank.in/",
+   "needle": "Khamgaon",
+   "bank_id": "khamgaon-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Khardah Co-operative Bank",
+   "url": "https://kcbank.bank.in/",
+   "needle": "Khardah",
+   "bank_id": "khardah-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kolhapur District Central Co-operative Bank",
+   "url": "https://kolhapurdccb.bank.in/",
+   "needle": "Kolhapur",
+   "bank_id": "kolhapur-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kolhapur Mahila Sahakari Bank",
+   "url": "https://kopmahila.bank.in/",
+   "needle": "Kolhapur",
+   "bank_id": "kolhapur-mahila-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kota Central Co-operative Bank Kota",
+   "url": "https://ccbkota.bank.in/",
+   "needle": "Central",
+   "bank_id": "kota-central-co-operative-bank-kota",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kota Mahila Nagrik Sahakari Bank",
+   "url": "https://kotanagrik.bank.in/",
+   "needle": "Nagrik",
+   "bank_id": "kota-mahila-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Krishna Mercantile Co-operative Bank",
+   "url": "https://krishnabank.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "krishna-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kumbakonam Central Co-operative Bank",
+   "url": "https://kumbakonamccb.bank.in/",
+   "needle": "Kumbakonam",
+   "bank_id": "kumbakonam-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kumbhi Kasari Bank Kuditre",
+   "url": "https://kumbhikasari.bank.in/",
+   "needle": "Kuditre",
+   "bank_id": "kumbhi-kasari-bank-kuditre",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kurla Nagarik Sahakari Bank",
+   "url": "https://kns.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "kurla-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Latur District Central Co-operative Bank",
+   "url": "https://laturdccb.bank.in/",
+   "needle": "District",
+   "bank_id": "latur-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "LIC Employees Co-operative Bank",
+   "url": "https://lico.bank.in/",
+   "needle": "Employees",
+   "bank_id": "lic-employees-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Loknete Dattaji Patil Sahakari Bank",
+   "url": "https://ldpbank.bank.in/",
+   "needle": "Loknete",
+   "bank_id": "loknete-dattaji-patil-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "M.s.Co-operative Bank",
+   "url": "https://msco.bank.in/",
+   "needle": null,
+   "bank_id": "m-s-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Madanapalle Co-operative Town Bank",
+   "url": "https://mctbank.bank.in/",
+   "needle": "Madanapalle",
+   "bank_id": "madanapalle-co-operative-town-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mahanagar Co-operative Urban Bank",
+   "url": "https://mahanagar.bank.in/",
+   "needle": "Mahanagar",
+   "bank_id": "mahanagar-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mahanagar Nagrik Sahakari Bank Maryadit",
+   "url": "https://mnsbankbhopal.bank.in/",
+   "needle": "Mahanagar",
+   "bank_id": "mahanagar-nagrik-sahakari-bank-maryadit",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mahatma Fule Urban Co-operative Bank,amravati",
+   "url": "https://mahatmafule.bank.in/",
+   "needle": "amravati",
+   "bank_id": "mahatma-fule-urban-co-operative-bank-amravati",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mahaveer Co-operative Bank",
+   "url": "https://mahaveerbank.bank.in/",
+   "needle": "Mahaveer",
+   "bank_id": "mahaveer-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mahesh Urban Co-operative Bank Solapur",
+   "url": "https://maheshbanksolapur.bank.in/",
+   "needle": "Solapur",
+   "bank_id": "mahesh-urban-co-operative-bank-solapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mahudha Nagarik Sahakari Bank",
+   "url": "https://mahudhanagrik.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "mahudha-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Malviya Urban Co-operative Bank",
+   "url": "https://malviya.bank.in/",
+   "needle": "Malviya",
+   "bank_id": "malviya-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Manvi Pattana Souharda Sahakari Bank Ni",
+   "url": "https://mpss.bank.in/",
+   "needle": "Souharda",
+   "bank_id": "manvi-pattana-souharda-sahakari-bank-ni",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Merchants Liberal Co-operative Bank",
+   "url": "https://merchantsliberalbank.bank.in/",
+   "needle": "Merchants",
+   "bank_id": "merchants-liberal-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mogaveera Co-operative Bank",
+   "url": "https://mogaveera.bank.in/",
+   "needle": "Mogaveera",
+   "bank_id": "mogaveera-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Murshidabad District Central Co-operative Bank",
+   "url": "http://murshidabaddccb.bank.in/",
+   "needle": "Murshidabad",
+   "bank_id": "murshidabad-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Muzaffarnagar District Co-operative Bank",
+   "url": "https://dcbmzn.bank.in/",
+   "needle": "Muzaffarnagar",
+   "bank_id": "muzaffarnagar-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Muzaffarpur Central Co-operative Bank",
+   "url": "https://dccbmuzaffarpur.bank.in/",
+   "needle": "Muzaffarpur",
+   "bank_id": "muzaffarpur-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nagrik Sahakari Bank, Vidisha",
+   "url": "https://nsbvidisha.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "nagrik-sahakari-bank-vidisha",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nashik Zilha Sarkari & Parishad Karmachari Sb Nmt",
+   "url": "https://nzspks.bank.in/",
+   "needle": "Karmachari",
+   "bank_id": "nashik-zilha-sarkari-parishad-karmachari-sb-nmt",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nasik Road Deolali Vyapari Sahakari Bank",
+   "url": "https://ndvs.bank.in/",
+   "needle": "NDVS",
+   "bank_id": "nasik-road-deolali-vyapari-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Navanagara Urban Co-operative Bank",
+   "url": "https://navanagara.bank.in/",
+   "needle": "Navanagara",
+   "bank_id": "navanagara-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nawanshahr Central Co-operative Bank",
+   "url": "https://coopbanknsr.bank.in/",
+   "needle": "Nawanshahr",
+   "bank_id": "nawanshahr-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Paraspar Sahayak Co-operative Bank",
+   "url": "https://pscbl.bank.in/",
+   "needle": "Paraspar",
+   "bank_id": "paraspar-sahayak-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pragati Mahila Nagrik Sahakari Bank Bhilai",
+   "url": "https://pragatimahilabhilai.bank.in/",
+   "needle": "Pragati",
+   "bank_id": "pragati-mahila-nagrik-sahakari-bank-bhilai",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Prerana Co-operative Bank",
+   "url": "https://prerana.bank.in/",
+   "needle": "Prerana",
+   "bank_id": "prerana-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Raiganj Central Co-operative Bank",
+   "url": "https://rccbltd.bank.in/",
+   "needle": "Raiganj",
+   "bank_id": "raiganj-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Railway Employees Co-operative Banking Society",
+   "url": "https://recbs.bank.in/",
+   "needle": "Employees",
+   "bank_id": "railway-employees-co-operative-banking-society",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajlaxmi Urban Co-operative Bank",
+   "url": "https://rajlaxmi.bank.in/",
+   "needle": "Rajlaxmi",
+   "bank_id": "rajlaxmi-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rander Peoples Co-operative Bank",
+   "url": "https://rpcobl.bank.in/",
+   "needle": "Peoples",
+   "bank_id": "rander-peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ravi Commercial Urban Co-operative Bank",
+   "url": "https://ravicommercial.bank.in/",
+   "needle": "Commercial",
+   "bank_id": "ravi-commercial-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Reserve Bank Employees Co-operative Bank",
+   "url": "https://becb.bank.in/",
+   "needle": "Employees",
+   "bank_id": "reserve-bank-employees-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sabarkantha District Central Co-operative Bank",
+   "url": "https://skdccb.bank.in/",
+   "needle": "Sabarkantha",
+   "bank_id": "sabarkantha-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sahyadri Sahakari Bank",
+   "url": "https://sahyadri.bank.in/",
+   "needle": "Sahyadri",
+   "bank_id": "sahyadri-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sarvodaya Sahakari Bank",
+   "url": "https://ssbl.bank.in/",
+   "needle": "Sarvodaya",
+   "bank_id": "sarvodaya-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sawai Madhopur Urban Co-operative Bank",
+   "url": "https://urbanbankswm.bank.in/",
+   "needle": "Madhopur",
+   "bank_id": "sawai-madhopur-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Secunderabad Mercantile Co-operative Urban Bank",
+   "url": "https://mercantileucb.bank.in/",
+   "needle": "Secunderabad",
+   "bank_id": "secunderabad-mercantile-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shivdaulat Sahakari Bank",
+   "url": "https://shivdaulat.bank.in/",
+   "needle": "Shivdaulat",
+   "bank_id": "shivdaulat-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shoranur Co-operative Urban Bank",
+   "url": "https://shoranururban.bank.in/",
+   "needle": "Shoranur",
+   "bank_id": "shoranur-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Bharat Co-operative Bank",
+   "url": "https://shreebharat.bank.in/",
+   "needle": "Bharat",
+   "bank_id": "shree-bharat-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Co-operative Bank",
+   "url": "https://shreebankltd.bank.in/",
+   "needle": "Shree",
+   "bank_id": "shree-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Mahesh Co-operative Bank Nashik",
+   "url": "http://mahesh.bank.in/",
+   "needle": "Mahesh",
+   "bank_id": "shree-mahesh-co-operative-bank-nashik",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Kanyaka Nagari Sahakari Bank",
+   "url": "https://kanyakabank.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shri-kanyaka-nagari-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Rajkot District Co-operative Bank",
+   "url": "https://rajkotdccb.bank.in/",
+   "needle": "District",
+   "bank_id": "shri-rajkot-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Vinayak Sahakari Bank",
+   "url": "https://svs.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shri-vinayak-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shripatraodada Sahakari Bank",
+   "url": "https://shripatraodada.bank.in/",
+   "needle": "Shripatraodada",
+   "bank_id": "shripatraodada-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sihor Mercantile Co-operative Bank",
+   "url": "https://smcb.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "sihor-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sind Co-operative Urban Bank",
+   "url": "https://sind.bank.in/",
+   "needle": "Urban",
+   "bank_id": "sind-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sircilla Co-operative Urban Bank",
+   "url": "https://sircilla.bank.in/",
+   "needle": "Sircilla",
+   "bank_id": "sircilla-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Social Co-operative Bank",
+   "url": "https://soco.bank.in/",
+   "needle": "Social",
+   "bank_id": "social-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sree Charan Souhardha Co-operative Bank",
+   "url": "https://sreecharan.bank.in/",
+   "needle": "Souhardha",
+   "bank_id": "sree-charan-souhardha-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sree Narayana Guru Co-operative Bank",
+   "url": "https://sngc.bank.in/",
+   "needle": "Narayana",
+   "bank_id": "sree-narayana-guru-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sri Sudha Co-operative Bank",
+   "url": "https://srisudha.bank.in/",
+   "needle": "Sudha",
+   "bank_id": "sri-sudha-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Surat District Co-operative Bank",
+   "url": "https://sudico.bank.in/",
+   "needle": "Verification",
+   "bank_id": "surat-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tarn Taran Central Co-operative Bank",
+   "url": "https://tarntaranccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "tarn-taran-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tasgaon Urban Co-operative Banktasgaon",
+   "url": "https://tasgaon.bank.in/",
+   "needle": "Tasgaon",
+   "bank_id": "tasgaon-urban-co-operative-banktasgaon",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Nagaland State Co-operative Bank Ltd",
+   "url": "http://nscb.bank.in/",
+   "needle": "Nagaland",
+   "bank_id": "the-nagaland-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tirunelveli District Central Co-operative Bank",
+   "url": "https://tirunelveliccb.bank.in/",
+   "needle": "Tirunelveli",
+   "bank_id": "tirunelveli-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Transport Co-operative Bank",
+   "url": "https://transport.bank.in/",
+   "needle": "Transport",
+   "bank_id": "transport-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Trichur Urban Co-operative Bank",
+   "url": "https://tucb.bank.in/",
+   "needle": "Trichur",
+   "bank_id": "trichur-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tripura State Co-operative Bank Ltd",
+   "url": "https://tscb.bank.in/",
+   "needle": "Tripura",
+   "bank_id": "tripura-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tumkur Grain Merchant's Co-operative Bank",
+   "url": "https://tgmc.bank.in/",
+   "needle": "Merchant",
+   "bank_id": "tumkur-grain-merchant-s-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Udaipur Mahila Urban Co-operative Bank",
+   "url": "https://umucb.bank.in/",
+   "needle": "Udaipur",
+   "bank_id": "udaipur-mahila-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Unava Nagrik Sahakari Bank",
+   "url": "https://unava.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "unava-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "United Puri Nimapara Central Bank",
+   "url": "https://upnccb.bank.in/",
+   "needle": "Nimapara",
+   "bank_id": "united-puri-nimapara-central-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Urban Co-operative Bank Siddharthnagar",
+   "url": "https://urbanbanksdn.bank.in/",
+   "needle": "Siddharthnagar",
+   "bank_id": "urban-co-operative-bank-siddharthnagar",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vaishya Nagari Sahakari Bank",
+   "url": "https://vaishya.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "vaishya-nagari-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vikramaditya Nagrik Sahakari Bank",
+   "url": "https://vdns.bank.in/",
+   "needle": "Vikramaditya",
+   "bank_id": "vikramaditya-nagrik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vishwas Co-operative Bank",
+   "url": "https://vishwas.bank.in/",
+   "needle": "Vishwas",
+   "bank_id": "vishwas-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vita Merchants Co-operative Bank",
+   "url": "https://vitamerchants.bank.in/",
+   "needle": "Merchants",
+   "bank_id": "vita-merchants-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vita Urban Co-operative Bank",
+   "url": "https://vucbank.bank.in/",
+   "needle": "Urban",
+   "bank_id": "vita-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vyapari Sahakari Bank Maryadit Solapur",
+   "url": "http://vsbmsolapur.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "vyapari-sahakari-bank-maryadit-solapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Vyaparik Audhyogik Sahakari Bank",
+   "url": "https://vyaparik.bank.in/",
+   "needle": "Audhyogik",
+   "bank_id": "vyaparik-audhyogik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Wai Urban Co-operative Bank",
+   "url": "https://wai.bank.in/",
+   "needle": "Urban",
+   "bank_id": "wai-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Zila Sahakari Bank Garhwal Kotdwar",
+   "url": "https://zsbkotdwar.bank.in/",
+   "needle": "Garhwal",
+   "bank_id": "zila-sahakari-bank-garhwal-kotdwar",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Agartala Co-operative Urban Bank",
+   "url": "http://acubagt.bank.in/",
+   "needle": "Coming",
+   "bank_id": "agartala-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ankola Urban Co-operative Bank",
+   "url": "https://ankolaurban.bank.in/",
+   "needle": "Ankola",
+   "bank_id": "ankola-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Ap Janata Co-operative Urban Bank",
+   "url": "https://jucbwai.bank.in/",
+   "needle": "Janata",
+   "bank_id": "ap-janata-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bahraich District Co-operative Bank",
+   "url": "http://dcbbahraich.bank.in/",
+   "needle": "Bahraich",
+   "bank_id": "bahraich-district-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhagyalakshmi Mahila Sahakari Bank",
+   "url": "http://bhagyalakshmi.bank.in/",
+   "needle": "Bhagyalakshmi",
+   "bank_id": "bhagyalakshmi-mahila-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Bhandara District Central Co-operative Bank",
+   "url": "https://bhandaradcc.bank.in/",
+   "needle": "Bhandara",
+   "bank_id": "bhandara-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Brahmadeodada Mane Sahakari Bank Solapur",
+   "url": "https://bms.bank.in/",
+   "needle": "Brahmadeodada",
+   "bank_id": "brahmadeodada-mane-sahakari-bank-solapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Cherpalcheri Co-operative Urban Bank",
+   "url": "https://ccub.bank.in/",
+   "needle": "Cherpalcheri",
+   "bank_id": "cherpalcheri-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Deccan Merchants Co-operative Bank",
+   "url": "https://deccan.bank.in/",
+   "needle": "Merchants",
+   "bank_id": "deccan-merchants-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "District Co-operative Bank, Sitapur",
+   "url": "https://dcbsitapur.bank.in/",
+   "needle": "District",
+   "bank_id": "district-co-operative-bank-sitapur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Gandhibag Sahakari Bank  Nagpur",
+   "url": "http://gandhibag.bank.in/",
+   "needle": null,
+   "bank_id": "gandhibag-sahakari-bank-nagpur",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hadagali Urban Co-operative Bank",
+   "url": "https://hadagaliurban.bank.in/",
+   "needle": "Hadagali",
+   "bank_id": "hadagali-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Hubli Urban Co-operative Bank",
+   "url": "https://hubliurban.bank.in/",
+   "needle": "Hubli",
+   "bank_id": "hubli-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Imphal Urban Co-operative Bank",
+   "url": "https://iuc.bank.in/",
+   "needle": "Imphal",
+   "bank_id": "imphal-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Janata Sahakari Bank Ajara",
+   "url": "https://janatabankajara.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "janata-sahakari-bank-ajara",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Jowai Co-operative Urban Bank",
+   "url": "http://jcubl.bank.in/",
+   "needle": "Jowai",
+   "bank_id": "jowai-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kangra Co-operative Bank",
+   "url": "https://kangra.bank.in/",
+   "needle": "Kangra",
+   "bank_id": "kangra-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Karnatak Central Co-operative Bank Dharwad",
+   "url": "https://kccbdharwad.bank.in/",
+   "needle": "Karnatak",
+   "bank_id": "karnatak-central-co-operative-bank-dharwad",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kasaragod Co-operative Town Bank No 970",
+   "url": "https://kasaragodtown.bank.in/",
+   "needle": "Kasaragod",
+   "bank_id": "kasaragod-co-operative-town-bank-no-970",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Kodungallur Town Co-operative Bank",
+   "url": "https://ktcb.bank.in/",
+   "needle": "Kodungallur",
+   "bank_id": "kodungallur-town-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mansing Co-operative Bank",
+   "url": "https://mansing.bank.in/",
+   "needle": "Mansing",
+   "bank_id": "mansing-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Maratha Co-operative Bank",
+   "url": "https://marathacooperative.bank.in/",
+   "needle": "Maratha",
+   "bank_id": "maratha-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Mugberia Central Co-operative Bank",
+   "url": "https://mugberiaccb.bank.in/",
+   "needle": "Mugberia",
+   "bank_id": "mugberia-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nalbari Urban Co-operative Bank",
+   "url": "https://nucbl.bank.in/",
+   "needle": "Nalbari",
+   "bank_id": "nalbari-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nandura Urban Co-operative Bank Nandura",
+   "url": "https://nandura.bank.in/",
+   "needle": "Nandura",
+   "bank_id": "nandura-urban-co-operative-bank-nandura",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "National Urban Co-operative Bank",
+   "url": "https://nucblmv.bank.in/",
+   "needle": "National",
+   "bank_id": "national-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Nehrunagar Co-operative Bank",
+   "url": "https://nehru.bank.in/",
+   "needle": "Nehrunagar",
+   "bank_id": "nehrunagar-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Osmanabad District Central Co-operative Bank",
+   "url": "http://dharashivdcc.bank.in/",
+   "needle": "Coming",
+   "bank_id": "osmanabad-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Pachora Peoples Co-operative Bank",
+   "url": "https://ppc.bank.in/",
+   "needle": "Pachora",
+   "bank_id": "pachora-peoples-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Panchsheel Mercantile Co-operative Bank",
+   "url": "https://panchsheel.bank.in/",
+   "needle": "Panchsheel",
+   "bank_id": "panchsheel-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Raipur Urban Mercantile Co-operative Bank",
+   "url": "https://rumcobank.bank.in/",
+   "needle": "Mercantile",
+   "bank_id": "raipur-urban-mercantile-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Rajajinagar Co-operative Bank",
+   "url": "http://rcbankltd.bank.in/",
+   "needle": "Rajajinagar",
+   "bank_id": "rajajinagar-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sadguru Nagrik Sahakari Bank Maryadit",
+   "url": "http://sadguru.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "sadguru-nagrik-sahakari-bank-maryadit",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sadhana Sahakari Bank Pune",
+   "url": "https://sadhanapune.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "sadhana-sahakari-bank-pune",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sankheda Nagarik Sahakari Bank",
+   "url": "https://sns.bank.in/",
+   "needle": "Sankheda",
+   "bank_id": "sankheda-nagarik-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sarakari Naukarara Sahakari Bank Niyamt Vijayapura",
+   "url": "http://snsbvjp.bank.in/",
+   "needle": null,
+   "bank_id": "sarakari-naukarara-sahakari-bank-niyamt-vijayapura",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Saraspur Nagrik Co-operative Bank",
+   "url": "https://saraspur.bank.in/",
+   "needle": "Saraspur",
+   "bank_id": "saraspur-nagrik-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shree Mahavir Sahakari Bank",
+   "url": "https://smsbankj.bank.in/",
+   "needle": "Sahakari",
+   "bank_id": "shree-mahavir-sahakari-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Shri Basaveshwar Sahakari Bank Nyt.bagalkot",
+   "url": "http://basaveshwar.bank.in/",
+   "needle": "Basaveshwar",
+   "bank_id": "shri-basaveshwar-sahakari-bank-nyt-bagalkot",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Siddheshwar Urban Co-operative Bank Maryadit Sillod",
+   "url": "https://sucbsillod.bank.in/",
+   "needle": "Siddheshwar",
+   "bank_id": "siddheshwar-urban-co-operative-bank-maryadit-sillod",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sirsa Central Co-operative Bank",
+   "url": "https://sirsadccb.bank.in/",
+   "needle": "Central",
+   "bank_id": "sirsa-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sreenidhi Souharda Sahakari Bank Niyamitha",
+   "url": "https://sreenidhi.bank.in/",
+   "needle": "Sreenidhi",
+   "bank_id": "sreenidhi-souharda-sahakari-bank-niyamitha",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Sudha Co-operative Urban Bank",
+   "url": "http://sudha.bank.in/",
+   "needle": "Sudha",
+   "bank_id": "sudha-co-operative-urban-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Thane District Central Co-operative Bank",
+   "url": "https://thanedcc.bank.in/",
+   "needle": "District",
+   "bank_id": "thane-district-central-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "The Uttarakhand State Co-operative Bank Ltd",
+   "url": "https://ukscb.bank.in/",
+   "needle": "Uttarakhand",
+   "bank_id": "the-uttarakhand-state-co-operative-bank-ltd",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Tirur Urban Co-operative Bank",
+   "url": "https://tirururban.bank.in/",
+   "needle": "Tirur",
+   "bank_id": "tirur-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Town Co-operative Bank Hoskote",
+   "url": "https://townbankhoskote.bank.in/",
+   "needle": "Hoskote",
+   "bank_id": "town-co-operative-bank-hoskote",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Umreth Urban Co-operative Bank",
+   "url": "https://umrethurban.bank.in/",
+   "needle": "Umreth",
+   "bank_id": "umreth-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Urban Co-operative Bank Bareilly",
+   "url": "https://ucblb.bank.in/",
+   "needle": "Bareilly",
+   "bank_id": "urban-co-operative-bank-bareilly",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Urban Co-operative Bank Perinthalmanna",
+   "url": "https://ucbpmna.bank.in/",
+   "needle": "Perinthalmanna",
+   "bank_id": "urban-co-operative-bank-perinthalmanna",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "Bank Website",
+   "name": "Waghodia Urban Co-operative Bank",
+   "url": "http://twucbl.bank.in/",
+   "needle": "Success",
+   "bank_id": "waghodia-urban-co-operative-bank",
+   "kind": "registry-apex"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Indore Paraspar Sahakari Bank NetBanking",
+   "url": "https://ebanking.ips.bank.in/",
+   "needle": "Paraspar",
+   "bank_id": "indore-paraspar-sahakari-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Bassein Catholic Co-operative Bank NetBanking",
+   "url": "https://netbanking.bccb.bank.in/",
+   "needle": null,
+   "bank_id": "bassein-catholic-co-operative-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Shivalik Small Finance Bank Limited NetBanking",
+   "url": "https://netbanking.shivalik.bank.in/",
+   "needle": "Shivalik",
+   "bank_id": "shivalik-small-finance-bank-limited",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "TJSB Sahakari Bank NetBanking",
+   "url": "https://netbanking.tjsb.bank.in/",
+   "needle": null,
+   "bank_id": "tjsb-sahakari-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Merchants Urban Co-operative Bank NetBanking",
+   "url": "https://netbanking.mcbltdtiptur.bank.in/",
+   "needle": "mcbltdtiptur",
+   "bank_id": "merchants-urban-co-operative-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Standard Chartered Bank NetBanking",
+   "url": "https://retail.sc.bank.in/",
+   "needle": "Engineering",
+   "bank_id": "standard-chartered-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Utkarsh Small Finance Bank Limited NetBanking",
+   "url": "https://onlinebanking.utkarsh.bank.in/",
+   "needle": "Utkarsh",
+   "bank_id": "utkarsh-small-finance-bank-limited",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Kerala Grameena Bank NetBanking",
+   "url": "https://netbanking.kgb.bank.in/",
+   "needle": null,
+   "bank_id": "kerala-grameena-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Canara Bank NetBanking",
+   "url": "https://online.canarabank.bank.in/",
+   "needle": "Canara",
+   "bank_id": "canara-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Shinhan Bank NetBanking",
+   "url": "https://ib.shinhanbankindia.bank.in/",
+   "needle": "Shinhan",
+   "bank_id": "shinhan-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Dombivli Nagari Sahakari Bank NetBanking",
+   "url": "https://online.dns.bank.in/",
+   "needle": null,
+   "bank_id": "dombivli-nagari-sahakari-bank",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Latur Urban Co-operative Bank Latur NetBanking",
+   "url": "https://netbanking.latururban.bank.in/",
+   "needle": "Latur",
+   "bank_id": "latur-urban-co-operative-bank-latur",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "MAHESH SAHAKARI BANK LTD PUNE NetBanking",
+   "url": "https://ib.maheshbankpune.bank.in/",
+   "needle": "MAHESH",
+   "bank_id": "mahesh-sahakari-bank-ltd-pune",
+   "kind": "registry-netbanking"
+  },
+  {
+   "group": "NetBanking",
+   "name": "Sarvodaya Sahakari Bank NetBanking",
+   "url": "https://netbanking.ssbl.bank.in/",
+   "needle": "Sarvodaya",
+   "bank_id": "sarvodaya-sahakari-bank",
+   "kind": "registry-netbanking"
+  }
+ ]
+}

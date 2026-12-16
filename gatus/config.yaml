@@ -13,7 +13,7 @@ storage:
   maximum-number-of-events: 50
 announcements:
 - type: information
-  timestamp: "2026-12-06T13:53:18Z"
+  timestamp: "2026-12-16T14:52:59Z"
   message: "History is now kept across restarts. Percentages cover the last seven days, and outages are timestamped — quotable, not just visible."
 endpoints:
 - group: NetBanking
@@ -466,9 +466,6789 @@ endpoints:
   - "[STATUS] == 200"
   - "[CERTIFICATE_EXPIRATION] > 336h"
   - "[BODY] == pat(*Nainital*)"
+- group: Bank Website
+  name: "Au Small Finance Bank Limited"
+  url: "https://www.au.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Finance*)"
+- group: Bank Website
+  name: "YES Bank Limited"
+  url: "https://www.yes.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*YES*)"
+- group: Bank Website
+  name: "Suryoday Small Finance Bank Limited"
+  url: "https://suryoday.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Suryoday*)"
+- group: Bank Website
+  name: "Airtel Payments Bank Limited"
+  url: "https://www.airtelpayments.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Payments*)"
+- group: Bank Website
+  name: "Unity Small Finance Bank Limited"
+  url: "https://unity.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Finance*)"
+- group: Bank Website
+  name: "Standard Chartered Bank"
+  url: "https://www.sc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chartered*)"
+- group: Bank Website
+  name: "Kerala Grameena Bank"
+  url: "http://www.kgb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Grameena*)"
+- group: Bank Website
+  name: "Fino Payments Bank Limited"
+  url: "https://fino.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Payments*)"
+- group: Bank Website
+  name: "Tripura Gramin Bank"
+  url: "http://www.tripuragramin.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Tripura*)"
+- group: Bank Website
+  name: "Meghalaya Rural Bank"
+  url: "http://www.meghalayaruralbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Meghalaya*)"
+- group: Bank Website
+  name: "Puducherry Grama Bank"
+  url: "http://www.pygb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Puducherry*)"
+- group: Bank Website
+  name: "Andhra Pradesh Grameena Bank"
+  url: "https://www.apgb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Grameena*)"
+- group: Bank Website
+  name: "Mizoram Rural Bank"
+  url: "http://www.mrb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Mizoram*)"
+- group: Bank Website
+  name: "Assam Gramin Bank"
+  url: "https://agvb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gramin*)"
+- group: Bank Website
+  name: "ESAF Small Finance Bank Limited"
+  url: "https://www.esaf.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Finance*)"
+- group: Bank Website
+  name: "slice Small Finance Bank Limited"
+  url: "https://slice.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Finance*)"
+- group: Bank Website
+  name: "Tamil Nadu Grama Bank"
+  url: "http://www.tngb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Tamil*)"
+- group: Bank Website
+  name: "India Post Payments Bank Limited"
+  url: "https://ippbonline.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Payments*)"
+- group: Bank Website
+  name: "Manipur Rural Bank"
+  url: "http://www.manipurrural.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Manipur*)"
+- group: Bank Website
+  name: "Telangana Grameena Bank"
+  url: "http://www.tgb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Telangana*)"
+- group: Bank Website
+  name: "Sumitomo Mitsui Banking Corporation"
+  url: "http://www.smbc.co.jp/global/india/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Redirect*)"
+- group: Bank Website
+  name: "Uttarakhand Gramin Bank"
+  url: "https://ukgb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Uttarakhand*)"
+- group: Bank Website
+  name: "MUFG Bank, Ltd"
+  url: "http://www.bk.mufg.jp/global/globalnetwork/asiaoceania/mumbai.html"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*MUFG*)"
+- group: Bank Website
+  name: "BNP Paribas"
+  url: "https://www.bnpparibas.bank.in/en/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Paribas*)"
+- group: Bank Website
+  name: "Utkarsh Small Finance Bank Limited"
+  url: "https://www.utkarsh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Utkarsh*)"
+- group: Bank Website
+  name: "Credit Agricole Corporate and Investment Bank"
+  url: "https://www.ca-cib.com/en"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Investment*)"
+- group: Bank Website
+  name: "Himachal Pradesh Gramin Bank"
+  url: "http://www.hpgb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Himachal*)"
+- group: Bank Website
+  name: "Emirates NBD Bank P.J.S.C"
+  url: "https://www.emiratesnbd.bank.in/en"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Emirates*)"
+- group: Bank Website
+  name: "Maharashtra Gramin Bank"
+  url: "https://www.mahagramin.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Maharashtra*)"
+- group: Bank Website
+  name: "Shivalik Small Finance Bank Limited"
+  url: "https://shivalik.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shivalik*)"
+- group: Bank Website
+  name: "Gujarat Gramin Bank"
+  url: "http://www.ggb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Gujarat*)"
+- group: Bank Website
+  name: "Sonali Bank PLC"
+  url: "http://www.sonalibank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Sonali*)"
+- group: Bank Website
+  name: "Australia and New Zealand Banking Group Ltd"
+  url: "http://www.anz.com/india/en/Corporate/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Australia*)"
+- group: Bank Website
+  name: "Rajasthan Gramin Bank"
+  url: "http://www.rgb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Rajasthan*)"
+- group: Bank Website
+  name: "Jammu and Kashmir Grameen Bank"
+  url: "https://www.jkgrameen.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kashmir*)"
+- group: Bank Website
+  name: "United Overseas Bank Limited"
+  url: "https://uob.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Overseas*)"
+- group: Bank Website
+  name: "Mizuho Bank Ltd"
+  url: "https://www.mizuhogroup.com/bank"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mizuho*)"
+- group: Bank Website
+  name: "Bank of Bahrain and Kuwait B.S.C"
+  url: "https://bbkindia.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bahrain*)"
+- group: Bank Website
+  name: "Barclays Bank Plc"
+  url: "https://www.barclays.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Barclays*)"
+- group: Bank Website
+  name: "Chhattisgarh Gramin Bank"
+  url: "http://www.cgb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Chhattisgarh*)"
+- group: Bank Website
+  name: "First Abu Dhabi Bank PJSC"
+  url: "https://www.bankfab.com/en-in"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*First*)"
+- group: Bank Website
+  name: "Industrial Bank of Korea"
+  url: "https://in.globalibk.com/iview/03/CMIBMAN0000"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Browser*)"
+- group: Bank Website
+  name: "Shinhan Bank"
+  url: "https://in.shinhanglobal.com/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shinhan*)"
+- group: Bank Website
+  name: "AB Bank PLC"
+  url: "http://abbl.com/mumbai-branch/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*PLC*)"
+- group: Bank Website
+  name: "Societe Generale"
+  url: "https://www.societegenerale.asia/en/country-details/country/india-2/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Generale*)"
+- group: Bank Website
+  name: "KEB Hana Bank"
+  url: "https://global.1qbank.com/lounge/chennai/et/main.html"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: Bank Website
+  name: "NatWest Markets Plc"
+  url: "https://www.natwestmarkets.bank.in/index.html"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*NatWest*)"
+- group: Bank Website
+  name: "NongHyup Bank"
+  url: "https://nonghyup.bank.in/index.jsp"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Global*)"
+- group: Bank Website
+  name: "PT Bank Maybank Indonesia TBK"
+  url: "https://www.maybank.co.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Indonesia*)"
+- group: Bank Website
+  name: "Industrial and Commercial Bank of China"
+  url: "http://www.icbcindia.com/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+- group: Bank Website
+  name: "Kookmin Bank"
+  url: "https://kbstar.bank.in/ind/main"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*kbglobal*)"
+- group: Bank Website
+  name: "American Express Banking Corporation"
+  url: "https://www.americanexpress.com/in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*American*)"
+- group: Bank Website
+  name: "Bank of America National Association"
+  url: "http://bofa-india.com/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*National*)"
+- group: Bank Website
+  name: "Bank of Ceylon"
+  url: "https://www.boc.lk/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ceylon*)"
+- group: Bank Website
+  name: "Bank of China Limited"
+  url: "https://www.bankofchina.com/in/en/aboutus/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*China*)"
+- group: Bank Website
+  name: "Bank of Nova Scotia"
+  url: "http://www.scotiabank.com/global/en/0,,6176,00.html"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Scotia*)"
+- group: Bank Website
+  name: "Citibank N.A"
+  url: "https://www.citigroup.com/global"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Citibank*)"
+- group: Bank Website
+  name: "FirstRand Bank Limited"
+  url: "https://www.firstrand.co.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*FirstRand*)"
+- group: Bank Website
+  name: "J.P. Morgan Chase Bank N.A"
+  url: "https://www.jpmorgan.com/IN/en/about-us"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Morgan*)"
+- group: Bank Website
+  name: "Sberbank"
+  url: "http://www.sberbank.co.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Sberbank*)"
+- group: Bank Website
+  name: "The Arunachal Pradesh State co-operative Apex Bank Ltd"
+  url: "https://arunachalapexbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Arunachal*)"
+- group: Bank Website
+  name: "TJSB Sahakari Bank"
+  url: "https://tjsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Hooghly District Central Co-operative Bank"
+  url: "https://hooghlydccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "The Karnataka State Co-operative Apex Bank Ltd"
+  url: "https://karnatakaapex.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Karnataka*)"
+- group: Bank Website
+  name: "Saraswat Co-operative Bank"
+  url: "https://saraswat.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Saraswat*)"
+- group: Bank Website
+  name: "Bijnor Urban Co-operative Bank"
+  url: "https://bucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bijnor*)"
+- group: Bank Website
+  name: "Krishna Bhima Samruddhi Local Area Bank Limited"
+  url: "https://kbsbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Samruddhi*)"
+- group: Bank Website
+  name: "Burdwan Central Co-operative Bank"
+  url: "https://burdwanccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Burdwan*)"
+- group: Bank Website
+  name: "Financial Co-operative Bank"
+  url: "https://finco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Financial*)"
+- group: Bank Website
+  name: "Himatnagar Nagarik Sahakari Bank"
+  url: "https://hnsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Himatnagar*)"
+- group: Bank Website
+  name: "Gadchiroli District Central Co-operative Bank"
+  url: "https://gdccbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gadchiroli*)"
+- group: Bank Website
+  name: "Siwan Central Co-operative Bank"
+  url: "https://dccbsiwan.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Nanded District Central Co-operative Bank"
+  url: "https://nandeddcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nanded*)"
+- group: Bank Website
+  name: "Kangra Central Co-operative Bank"
+  url: "http://kccbhp.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Poornawadi Nagrik Sahakari Bank"
+  url: "https://poornawadi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Poornawadi*)"
+- group: Bank Website
+  name: "Bilagi Pattana Sahakari Bank Niyamit"
+  url: "https://bilagiurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Darussalam Co-operative Urban Bank"
+  url: "https://darussalam.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Darussalam*)"
+- group: Bank Website
+  name: "Ilkal Co-operative Bank"
+  url: "https://ilkal.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ilkal*)"
+- group: Bank Website
+  name: "Shree Basaveshwar Urban Co-operative Bank"
+  url: "https://shreebasaveshwar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Basaveshwar*)"
+- group: Bank Website
+  name: "Shillong Co-operative Urban Bank"
+  url: "https://scub.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shillong*)"
+- group: Bank Website
+  name: "Shri Mahila Sewa Sahakari Bank"
+  url: "https://sewa.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Amreli Nagarik Sahakari Bank"
+  url: "https://ansb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "District Central Co-operative Bank, Supaul"
+  url: "https://dccbsupaul.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Jalna District Central Co-operative Bank"
+  url: "https://jalnadcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Jalna*)"
+- group: Bank Website
+  name: "Kalna Town Credit Co-operative Bank"
+  url: "https://ktccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Credit*)"
+- group: Bank Website
+  name: "Motihari Central Co-operative Bank"
+  url: "https://dccbmotihari.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Motihari*)"
+- group: Bank Website
+  name: "Nawada Central Co-operative Bank"
+  url: "https://dccbnawada.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Sasaram Bhabhua Central Co-operative Bank"
+  url: "https://dccbsasaram.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sasaram*)"
+- group: Bank Website
+  name: "Tapindu Urban Co-operative Bank"
+  url: "https://tapindu.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Tapindu*)"
+- group: Bank Website
+  name: "The Bihar State Co-operative Bank Ltd"
+  url: "https://biharscb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bihar*)"
+- group: Bank Website
+  name: "Union Co-operative Bank"
+  url: "https://unioncoop.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Union*)"
+- group: Bank Website
+  name: "Valsad District Central Co-operative Bank"
+  url: "https://vdc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Gujarat State Co-operative Bank Ltd"
+  url: "https://gsc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gujarat*)"
+- group: Bank Website
+  name: "Ottapalam Co-operative Urban Bank"
+  url: "https://ocub.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ottapalam*)"
+- group: Bank Website
+  name: "Sri Basaveshwar Pattana Sahakari Bank"
+  url: "https://basaveshwarsindgi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Index*)"
+- group: Bank Website
+  name: "Janata Sahakari Bank (Pune)"
+  url: "https://punesahakari.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "The Andhra Pradesh State Co-operative Bank Ltd"
+  url: "https://apcob.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Pradesh*)"
+- group: Bank Website
+  name: "Akola Urban Co-operative Bank"
+  url: "https://akolaurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Akola*)"
+- group: Bank Website
+  name: "Gayatri Co-operative Urban Bank"
+  url: "https://gayatri.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gayatri*)"
+- group: Bank Website
+  name: "Junagadh Jilla Sahakari Bank"
+  url: "https://thejjs.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Junagadh*)"
+- group: Bank Website
+  name: "NKGSB Co-operative Bank"
+  url: "https://nkgsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*NKGSB*)"
+- group: Bank Website
+  name: "Rajkot Nagarik Sahakari Bank"
+  url: "https://nsbmdurg.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shree Vardhaman Sahakari Bank"
+  url: "https://svsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vardhaman*)"
+- group: Bank Website
+  name: "Balasore Bhadrak Central Co-operative Bank"
+  url: "https://balasoreucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Balasore*)"
+- group: Bank Website
+  name: "Bharati Sahakari Bank"
+  url: "https://bharati.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Dindigul Central Co-operative Bank"
+  url: "https://dindigulccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dindigul*)"
+- group: Bank Website
+  name: "Jind Central Co-operative Bank"
+  url: "http://jinddccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Sindhudurg District Central Co-operative Bank"
+  url: "https://sindhudurgdcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sindhudurg*)"
+- group: Bank Website
+  name: "The Telangana State Cooperative Apex Bank Ltd"
+  url: "https://tgcab.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Telangana*)"
+- group: Bank Website
+  name: "Varachha Co-operative Bank"
+  url: "https://varachha.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Varachha*)"
+- group: Bank Website
+  name: "Ahmedabad District Co-operative Bank"
+  url: "https://theadc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ahmedabad*)"
+- group: Bank Website
+  name: "Alavi Co-operative Bank"
+  url: "https://alavi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Alavi*)"
+- group: Bank Website
+  name: "Baroda City Co-operative Bank"
+  url: "https://barodacity.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Baroda*)"
+- group: Bank Website
+  name: "Citizens Co-operative Bank"
+  url: "https://ccbrajkot.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Citizens*)"
+- group: Bank Website
+  name: "Ichalkaranji Merchants Co-operative Bank"
+  url: "https://imcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ichalkaranji*)"
+- group: Bank Website
+  name: "Kodinar Taluka Co-operative Banking Union"
+  url: "https://ktc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kodinar*)"
+- group: Bank Website
+  name: "Lokmangal Co-operative Bank Solapur"
+  url: "https://lokmangal.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Lokmangal*)"
+- group: Bank Website
+  name: "Nasik Merchants Co-operative Bank"
+  url: "https://namcobank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Namco*)"
+- group: Bank Website
+  name: "Noida Commercial Co-operative Bak"
+  url: "http://nccbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+- group: Bank Website
+  name: "Puri Urban Co-operative Bank"
+  url: "https://puriurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: Bank Website
+  name: "Rohika Central Co-operative Bank Madhubani"
+  url: "https://dccbrohika.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Madhubani*)"
+- group: Bank Website
+  name: "Sulaimani Co-operative Bank"
+  url: "https://sul.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sulaimani*)"
+- group: Bank Website
+  name: "Surendranagar District Co-operative Bank"
+  url: "https://sdc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Surendranagar*)"
+- group: Bank Website
+  name: "The Chhattisgarh Rajya Sahakari Bank Maryadit"
+  url: "https://cgapex.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chhattisgarh*)"
+- group: Bank Website
+  name: "The Himachal Pradesh State Co-operative Bank Ltd"
+  url: "https://hpscb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Himachal*)"
+- group: Bank Website
+  name: "Banaskantha Mercantile Co-operative Bank"
+  url: "https://bmcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Banaskantha*)"
+- group: Bank Website
+  name: "Cuddalore District Central Co-operative Bank"
+  url: "https://cuddaloredccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Cuddalore*)"
+- group: Bank Website
+  name: "Hyderabad District Co-operative Bank"
+  url: "https://hyderabaddccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Hyderabad*)"
+- group: Bank Website
+  name: "Kalupur Commercial Co-operative Bank"
+  url: "https://kalupur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Commercial*)"
+- group: Bank Website
+  name: "Kancheepuram Central Co-operative Bank"
+  url: "https://kpmccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kancheepuram*)"
+- group: Bank Website
+  name: "Kolhapur Urban Co-operative Bank"
+  url: "https://kucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kolhapur*)"
+- group: Bank Website
+  name: "Kukarwada Nagarik Sahakari Bank"
+  url: "https://kukarwada.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kukarwada*)"
+- group: Bank Website
+  name: "Kurukshetra Central Co-operative Bank"
+  url: "https://kkrucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kurukshetra*)"
+- group: Bank Website
+  name: "Navi Mumbai Co-operative Bank"
+  url: "https://nmcbnk.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mumbai*)"
+- group: Bank Website
+  name: "Panipat Urban Co-operative Bank"
+  url: "http://panipatdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Panipat*)"
+- group: Bank Website
+  name: "Rajarshi Shahu Sahakari Bank"
+  url: "https://shahubankpune.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajarshi*)"
+- group: Bank Website
+  name: "Ramanathapuram District Central Co-operative Bank"
+  url: "https://ramanathapuramdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ramanathapuram*)"
+- group: Bank Website
+  name: "Samata Co-operative Development Bank"
+  url: "https://samata.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Development*)"
+- group: Bank Website
+  name: "Tehri Garhwal Zila Sahakari Bank"
+  url: "https://dcbtehri.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Garhwal*)"
+- group: Bank Website
+  name: "Thanjavur Central Co-operative Bank"
+  url: "https://thanjavurccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Thanjavur*)"
+- group: Bank Website
+  name: "Villupuram District Central Co-operative Bank"
+  url: "https://vpmccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Villupuram*)"
+- group: Bank Website
+  name: "Eenadu Co-operative Urban Bank"
+  url: "https://eenadu.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Eenadu*)"
+- group: Bank Website
+  name: "Godavari Urban Co-operative Bank Nashik"
+  url: "https://godavari.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Godavari*)"
+- group: Bank Website
+  name: "Godhra Urban Co-operative Bank"
+  url: "https://tgucbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Godhra*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Jagdalpur"
+  url: "https://dccbjagdalpur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Jagdalpur*)"
+- group: Bank Website
+  name: "Nawanagar Co-operative Bank"
+  url: "https://tncbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nawanagar*)"
+- group: Bank Website
+  name: "Nayagarh District Central Co-operative Bank"
+  url: "https://nayagarhdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nayagarh*)"
+- group: Bank Website
+  name: "Pali Urban Co-operative Bank"
+  url: "https://paliurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Urban*)"
+- group: Bank Website
+  name: "Panchkula Central Co-operative Bank"
+  url: "https://panchkuladccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Panchkula*)"
+- group: Bank Website
+  name: "Pandharpur Urban Co-operative Bank"
+  url: "https://pandharpur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Pandharpur*)"
+- group: Bank Website
+  name: "Patliputra Central Co-operative Bank"
+  url: "https://patliputradccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Patliputra*)"
+- group: Bank Website
+  name: "Shri D T Patil Co-operative Bank"
+  url: "https://dtpatil.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Patil*)"
+- group: Bank Website
+  name: "Shri Mahalaxmi Co-operative Bank Kolhapur"
+  url: "https://smcbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mahalaxmi*)"
+- group: Bank Website
+  name: "Shri Veershaiv Co-operative Bank"
+  url: "https://shriveershaiv.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Veershaiv*)"
+- group: Bank Website
+  name: "Sonepat Central Co-operative Bank"
+  url: "https://sonepatdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sonepat*)"
+- group: Bank Website
+  name: "The Kerala State Co-operative Bank Ltd"
+  url: "https://kerala.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kerala*)"
+- group: Bank Website
+  name: "Vasai Janata Sahakari Bank"
+  url: "https://vjsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Baramati Sahakari Bank"
+  url: "https://bsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Baramati*)"
+- group: Bank Website
+  name: "Bhavnagar District Co-operative Bank"
+  url: "https://bhavnagar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhavnagar*)"
+- group: Bank Website
+  name: "Central Co-operative Bank Tonk"
+  url: "https://ccbtonk.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Tonk*)"
+- group: Bank Website
+  name: "Citizen Co-operative Bank"
+  url: "https://citizen.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Citizen*)"
+- group: Bank Website
+  name: "Janatha Seva Co-operative Bank"
+  url: "https://jscbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Janatha*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Raipur"
+  url: "https://jskbraipur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Sagar"
+  url: "https://dccbsagar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sagar*)"
+- group: Bank Website
+  name: "Khambhat Nagarik Sahakari Bank"
+  url: "https://knsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Khambhat*)"
+- group: Bank Website
+  name: "Nagrik Sahakari Bank Maryadit Gwalior"
+  url: "https://nsbjdp.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Rewari Central Co-operative Bank"
+  url: "https://rewaridccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Sambalpur District Co-operative Central Bank"
+  url: "https://sambalpurdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sambalpur*)"
+- group: Bank Website
+  name: "Shimoga District Co-operative Central Bank"
+  url: "https://shimogadcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Shree Samarth Sahakari Bank Nashik"
+  url: "https://samarthbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shri Ganesh Sahakari Bank"
+  url: "https://sgc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Surat Mercantile Co-operative Bank"
+  url: "https://sumco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Thane Bharat Sahakari Bank"
+  url: "https://tbsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "The Chandigarh State Co-operative Bank Ltd"
+  url: "https://cscbapex.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chandigarh*)"
+- group: Bank Website
+  name: "Vidyasagar Central Co-operative Bank"
+  url: "https://vidyasagarccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vidyasagar*)"
+- group: Bank Website
+  name: "Vijay Co-operative Bank"
+  url: "https://vijaycooperative.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vijay*)"
+- group: Bank Website
+  name: "Banda Urban Co-operative Bank"
+  url: "https://bandaurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Banda*)"
+- group: Bank Website
+  name: "Dahod Urban Co-operative Bank"
+  url: "https://dahodurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dahod*)"
+- group: Bank Website
+  name: "Dapoli Urban Co-operative Bank"
+  url: "https://dapoliurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dapoli*)"
+- group: Bank Website
+  name: "Dattatraya Maharaj Kalambe Jaoli Sahakari Bank"
+  url: "http://dmkjaoli.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Dattatraya*)"
+- group: Bank Website
+  name: "Delhi Nagrik Sehkari Bank"
+  url: "https://dnsbltd.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sehkari*)"
+- group: Bank Website
+  name: "Gujarat Ambuja Co-operative Bank"
+  url: "https://ambuja.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gujarat*)"
+- group: Bank Website
+  name: "Janakalyan Sahakari Bank"
+  url: "https://janakalyan.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Janakalyan*)"
+- group: Bank Website
+  name: "Maharana Pratap Co-operative Urban Bank"
+  url: "https://pratapbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Pratap*)"
+- group: Bank Website
+  name: "Mahila Urban Co-operative Bank"
+  url: "https://mahilacb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mahila*)"
+- group: Bank Website
+  name: "Manipur Womens Co-operative Bank"
+  url: "https://mwcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Manipur*)"
+- group: Bank Website
+  name: "Mizoram Co-operative Apex Bank Ltd"
+  url: "https://mizoapex.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mizoram*)"
+- group: Bank Website
+  name: "Nadia District Central Co-operative Bank"
+  url: "https://nadiadccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Nav Jeevan Co-operative Bank"
+  url: "https://navjeevan.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Jeevan*)"
+- group: Bank Website
+  name: "Pavana Sahakari Bank"
+  url: "https://pavanabank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Rajkot Commercial Co-operative Bank"
+  url: "https://rcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Commercial*)"
+- group: Bank Website
+  name: "Ramrajya Sahakari Bank"
+  url: "https://ramrajya.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ramrajya*)"
+- group: Bank Website
+  name: "Ratnagiri District Central Co-operative Bank"
+  url: "https://ratnagiridccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ratnagiri*)"
+- group: Bank Website
+  name: "Sharad Sahakari Bank"
+  url: "https://sharadbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "The Andaman and Nicobar State Co-operative Bank Ltd"
+  url: "https://anscb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Andaman*)"
+- group: Bank Website
+  name: "Uttrakhand Co-operative Bank"
+  url: "https://ucbrishikesh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Uttrakhand*)"
+- group: Bank Website
+  name: "Zila Sahakari Bank Lakhimpur Kheri"
+  url: "https://dcblakhimpur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Lakhimpur*)"
+- group: Bank Website
+  name: "Adarsh Co-operative Urban Bank"
+  url: "https://adarsh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Adarsh*)"
+- group: Bank Website
+  name: "Ajara Urban Co-operative Bank"
+  url: "https://aucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ajara*)"
+- group: Bank Website
+  name: "Associate Co-operative Bank"
+  url: "https://associate.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Associate*)"
+- group: Bank Website
+  name: "Balageria Central Co-operative Bank"
+  url: "https://balageriaccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Balageria*)"
+- group: Bank Website
+  name: "Bavla Nagrik Sahakari Bank"
+  url: "http://bavla.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Bhagyodaya Co-operative Bank"
+  url: "https://bhagyodaya.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhagyodaya*)"
+- group: Bank Website
+  name: "Co-operative Bank of Rajkot"
+  url: "https://tcbrl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajkot*)"
+- group: Bank Website
+  name: "Co-operative City Bank"
+  url: "https://citycooperative.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*City*)"
+- group: Bank Website
+  name: "Coimbatore District Central Co-operative Bank"
+  url: "https://cdcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Coimbatore*)"
+- group: Bank Website
+  name: "Contai Co-operative Bank"
+  url: "https://ccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Contai*)"
+- group: Bank Website
+  name: "Dombivli Nagari Sahakari Bank"
+  url: "https://dns.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dombivli*)"
+- group: Bank Website
+  name: "Farrukhabad District Co-operative Bank Fatehgarh"
+  url: "https://dcbfarrukhabad.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Farrukhabad*)"
+- group: Bank Website
+  name: "Fatehabad Central Co-operative Bank"
+  url: "https://fatehabaddccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Fatehabad*)"
+- group: Bank Website
+  name: "Gandhi Co-operative Urban Bank"
+  url: "https://gandhicub.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Design*)"
+- group: Bank Website
+  name: "Gandhinagar Urban Co-operative Bank"
+  url: "https://tgucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gandhinagar*)"
+- group: Bank Website
+  name: "Gopalganj Central Co-operative Bank"
+  url: "https://dccbgopalganj.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gopalganj*)"
+- group: Bank Website
+  name: "Guntur Co-operative Urban Bank"
+  url: "https://guntururban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Guntur*)"
+- group: Bank Website
+  name: "Hisar Central Co-operative Bank Hisar"
+  url: "https://hisardccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Indraprastha Sehkari Bank"
+  url: "https://ipsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Indraprastha*)"
+- group: Bank Website
+  name: "Jalgaon Janata Bank"
+  url: "https://jjsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Jalgaon*)"
+- group: Bank Website
+  name: "Janaseva Sahakari Bank, Pune"
+  url: "https://janasevabankpune.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Janaseva*)"
+- group: Bank Website
+  name: "Janata Co-operative Bank Sadalga"
+  url: "https://janatabanksadalga.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sadalga*)"
+- group: Bank Website
+  name: "Jhajjar Central Co-operative Bank"
+  url: "http://jhajjardccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Jhajjar*)"
+- group: Bank Website
+  name: "Jila Kendriya Bank Maryadit Khargone"
+  url: "http://dccbkhargone.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Khargone*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Balaghat"
+  url: "https://jskbbalaghat.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Balaghat*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Dhar"
+  url: "http://jskbdhar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Kendriya*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Panna"
+  url: "https://dccbpanna.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Shahdol"
+  url: "https://dccbshahdol.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jivan Commercial Co-operative Bank"
+  url: "https://jivan.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Commercial*)"
+- group: Bank Website
+  name: "Kanakamahalakshmi Co-operative Bank"
+  url: "https://kcbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kanakamahalakshmi*)"
+- group: Bank Website
+  name: "Karad Urban Co-operative Bank"
+  url: "https://inetkaradurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Karad*)"
+- group: Bank Website
+  name: "Khattri Co-operative Urban Bank"
+  url: "https://khattri.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Khattri*)"
+- group: Bank Website
+  name: "Kodagu District Co-operative Central Bank"
+  url: "https://kodagudccbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Kokan Mercantile Co-operative Bank"
+  url: "https://kokan.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Laxmi Mahila Nagrik Sahakari Bank Maryadit"
+  url: "https://mnsbm.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Mahendragarh Central Co-operative Bank"
+  url: "https://mahendragarhdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mahendragarh*)"
+- group: Bank Website
+  name: "Makarpura Industrial Estate Co-operative Bank"
+  url: "https://miecb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*construction*)"
+- group: Bank Website
+  name: "Manjeri Co-operative Urban Bank"
+  url: "https://mcu.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Manjeri*)"
+- group: Bank Website
+  name: "Mansa Nagarik Sahakari Bank"
+  url: "https://mnsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Marketyard Commercial Co-operative Bank"
+  url: "https://mccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Marketyard*)"
+- group: Bank Website
+  name: "Merchants Urban Co-operative Bank"
+  url: "https://mcbltdtiptur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Merchants*)"
+- group: Bank Website
+  name: "Model Co-operative Bank"
+  url: "https://modelbankhyd.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Model*)"
+- group: Bank Website
+  name: "Monghyr Jamui Central Co-operative Bank"
+  url: "http://dccbmunger.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Monghyr*)"
+- group: Bank Website
+  name: "Naroda Nagrik Co-operative Bank"
+  url: "https://naroda.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Naroda*)"
+- group: Bank Website
+  name: "Railway Employees Co-operative Bank"
+  url: "https://erecb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Employees*)"
+- group: Bank Website
+  name: "Salem District Central Co-operative Bank"
+  url: "https://salemdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Sant Sopankaka Sahakari Bank"
+  url: "https://santsopankaka.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sopankaka*)"
+- group: Bank Website
+  name: "Shimla Urban Co-operative Bank"
+  url: "https://sucbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shimla*)"
+- group: Bank Website
+  name: "Shree Bhavnagar Nagrik Sahakari Bank"
+  url: "https://bnsbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhavnagar*)"
+- group: Bank Website
+  name: "Shree Kadi Nagarik Sahakari Bank"
+  url: "http://kadi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shree Warana Sahakari Bank"
+  url: "https://waranabank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shri Adinath Co-operative Bank"
+  url: "https://adinath.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Adinath*)"
+- group: Bank Website
+  name: "Shri Vijay Mahantesh Co-operative Bank"
+  url: "https://shrivijaymahantesh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mahantesh*)"
+- group: Bank Website
+  name: "Sir M Visvesvaraya Co-operative Bank"
+  url: "https://smvcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Visvesvaraya*)"
+- group: Bank Website
+  name: "Solapur District Central Co-operative Bank"
+  url: "https://solapurdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Suco Souharda Sahakari Bank"
+  url: "https://suco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Suco*)"
+- group: Bank Website
+  name: "The Assam Co-operative Apex Bank Ltd"
+  url: "https://acab.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Assam*)"
+- group: Bank Website
+  name: "The Goa State Co-operative Bank Ltd"
+  url: "https://gscbgoa.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*State*)"
+- group: Bank Website
+  name: "Vaish Co-operative New Bank"
+  url: "https://vcnb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vaish*)"
+- group: Bank Website
+  name: "Vaishali District Central Co-operative Bank"
+  url: "https://vaishalidccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vaishali*)"
+- group: Bank Website
+  name: "Visakhapatnam Co-operative Bank"
+  url: "https://vcbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Visakhapatnam*)"
+- group: Bank Website
+  name: "Yamuna Nagar Central Co-operative Bank"
+  url: "https://yamunanagardccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Yavatmal Urban Co-operative Bank"
+  url: "https://yavatmalurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Yavatmal*)"
+- group: Bank Website
+  name: "Adarsh Mahila Mercantile Co-operative Bank"
+  url: "https://ammco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Adilabad District Co-operative Central Bank"
+  url: "https://adilabaddccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Adilabad*)"
+- group: Bank Website
+  name: "Ahmednagar Merchants Co-operative Bank"
+  url: "https://amc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ahmednagar*)"
+- group: Bank Website
+  name: "Ajmer Central Co-operative Bank"
+  url: "https://ajmerccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Akhand Anand Co.op Bank"
+  url: "https://akhandanand.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Akhand*)"
+- group: Bank Website
+  name: "Akola Janata Commercial Co-operative Bank"
+  url: "https://akolajanata.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Commercial*)"
+- group: Bank Website
+  name: "Ambarnath Jai-hind Co-operative Bank"
+  url: "https://ajhc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ambarnath*)"
+- group: Bank Website
+  name: "Anantapur District Co-operative Central Bank"
+  url: "https://anantapurdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Anantapur*)"
+- group: Bank Website
+  name: "Apani Sahakari Bank"
+  url: "https://apani.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Aryapuram Co-operative Urban Bank"
+  url: "https://aryapuram.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Aryapuram*)"
+- group: Bank Website
+  name: "Baroda Central Co-operative Bank"
+  url: "https://barodaccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Bassein Catholic Co-operative Bank"
+  url: "https://bccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Catholic*)"
+- group: Bank Website
+  name: "Boudh Co-operative Central Bank"
+  url: "https://boudhccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Bundi Central Co-operative Bank"
+  url: "https://bccbbundi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Citizens' Co-operative Bank Jammu"
+  url: "https://ccbljammu.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Citizens*)"
+- group: Bank Website
+  name: "Deendayal Nagari Sahakari Bank"
+  url: "https://deendayal.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Deendayal*)"
+- group: Bank Website
+  name: "Erode District Central Co-operative Bank"
+  url: "https://erodedccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Erode*)"
+- group: Bank Website
+  name: "Jamia Co-operative Bank"
+  url: "http://jamiacoop.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Jamia*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Sidhi"
+  url: "https://jskbsidhi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jodhpur Central Co-operative Bank"
+  url: "https://ccbjodhpur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Jodhpur*)"
+- group: Bank Website
+  name: "Kachchh District Central Co-operative Bank"
+  url: "https://thekachchhdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Karimnagar District Co-operative Central Bank"
+  url: "https://karimnagardccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Karimnagar*)"
+- group: Bank Website
+  name: "Keonjhar Central Co-operative Bank"
+  url: "https://keonjharccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Keonjhar*)"
+- group: Bank Website
+  name: "Koylanchal Urban Co-operative Bank"
+  url: "https://tkucbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Koylanchal*)"
+- group: Bank Website
+  name: "Krishna District Co-operative Bank"
+  url: "https://krishnadccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Madurai District Central Co-operative Bank"
+  url: "https://maduraidccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Maharaja Co-operative Urban Bank"
+  url: "https://maharaja.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Maharaja*)"
+- group: Bank Website
+  name: "MAHESH SAHAKARI BANK LTD PUNE"
+  url: "https://maheshbankpune.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*SAHAKARI*)"
+- group: Bank Website
+  name: "Malda District Central Co-operative Bank"
+  url: "https://maldadccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Mandya District Co-operative Central Bank"
+  url: "https://mandyadcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Meghraj Nagarik Sahakari Bank"
+  url: "https://meghrajnagarik.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Mizoram Urban Co-operative Development Bank"
+  url: "https://muco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Development*)"
+- group: Bank Website
+  name: "Muslim Co-operative Bank"
+  url: "https://muslimcooperative.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Muslim*)"
+- group: Bank Website
+  name: "Mysore Chamarajanagar District Co-operative Bank"
+  url: "https://mcdcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chamarajanagar*)"
+- group: Bank Website
+  name: "Nagar Sahakari Bank"
+  url: "https://nsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Nagaur Central Co-operative Bank"
+  url: "https://nagaurccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Nandani Sahakari Bank"
+  url: "https://nandani.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "National Central Co-operative Bank Bettiah"
+  url: "https://tncc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*National*)"
+- group: Bank Website
+  name: "Palus Sahakari Bank"
+  url: "https://palusbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Parbhani District Central Co-operative Bank"
+  url: "https://parbhanidccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Parbhani*)"
+- group: Bank Website
+  name: "Parshwanath Co-operative Bank"
+  url: "https://parshwanath.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Parshwanath*)"
+- group: Bank Website
+  name: "Priyadarshani Nagari Sahakari Bank Jalna."
+  url: "https://priyadarshani.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Priyadarshani*)"
+- group: Bank Website
+  name: "Purnea District Central Co-operative Bank"
+  url: "https://dccbpurnea.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Rajapur Urban Co-operative Bank"
+  url: "https://rajapururban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajapur*)"
+- group: Bank Website
+  name: "Rajarambapu Sahakari Bank Peth"
+  url: "https://rajarambapu.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajarambapu*)"
+- group: Bank Website
+  name: "Rajkot Peoples Co-operative Bank"
+  url: "https://rpc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Peoples*)"
+- group: Bank Website
+  name: "Rajpipla Nagarik Sahakari Bank"
+  url: "https://rnsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajpipla*)"
+- group: Bank Website
+  name: "Rani Channamma Mahila Sahakari Bank"
+  url: "https://rcms.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Channamma*)"
+- group: Bank Website
+  name: "Samata Sahakari Bank"
+  url: "http://samatabank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Sampada Sahakari Bank"
+  url: "https://sampada.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sampada*)"
+- group: Bank Website
+  name: "Sangamner Merchants Co-operative Bank"
+  url: "https://smbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sangamner*)"
+- group: Bank Website
+  name: "Sangli Urban Co-operative Bank"
+  url: "https://sangliurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sangli*)"
+- group: Bank Website
+  name: "Sanmati Sahakari Bank"
+  url: "https://sanmati.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shankar Nagari Sahakari Bank"
+  url: "https://snsbnanded.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shree Dharati Co-operative Bank"
+  url: "https://dharati.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dharati*)"
+- group: Bank Website
+  name: "Shree Panchganga Nagari Sahakari Bank"
+  url: "https://panchganga.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Panchganga*)"
+- group: Bank Website
+  name: "Sihor Nagarik Sahakari Bank"
+  url: "https://snsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Solapur Siddheshwar Sahakari Bank"
+  url: "https://sssbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Siddheshwar*)"
+- group: Bank Website
+  name: "Surat National Co-operative Bank"
+  url: "https://suratnational.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*National*)"
+- group: Bank Website
+  name: "The Haryana State Co-operative Apex Bank Ltd"
+  url: "https://harco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Haryana*)"
+- group: Bank Website
+  name: "The Maharashtra State Co-operative Bank Ltd"
+  url: "https://msc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Maharashtra*)"
+- group: Bank Website
+  name: "The Manipur State Co-operative Bank Ltd"
+  url: "https://mscbmanipur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Manipur*)"
+- group: Bank Website
+  name: "The Odisha State Co-operative Bank Ltd"
+  url: "https://odishascb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Odisha*)"
+- group: Bank Website
+  name: "Uma Co-operative Bank"
+  url: "https://uma.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Uma*)"
+- group: Bank Website
+  name: "United Co-operative Bank"
+  url: "https://theucbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*United*)"
+- group: Bank Website
+  name: "Unjha Nagarik Sahakari Bank"
+  url: "https://unsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Vallabh Vidyanagar Commercial Bank"
+  url: "https://vvcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vidyanagar*)"
+- group: Bank Website
+  name: "Veraval Mercantile Co-operative Bank"
+  url: "https://vmcbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Veraval Peoples Co-operative Bank"
+  url: "https://vpc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Veraval*)"
+- group: Bank Website
+  name: "Virudhunagar District Central Co-operative Bank"
+  url: "https://vrdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vrdcc*)"
+- group: Bank Website
+  name: "Warangal District Co-operative Central Bank"
+  url: "https://warangaldccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Warangal*)"
+- group: Bank Website
+  name: "Wardhaman Urban Co-operative Bank Nagpur"
+  url: "https://wardhamanbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Wardhaman*)"
+- group: Bank Website
+  name: "Zoroastrian Co-operative Bank"
+  url: "https://zoroastrianbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Zoroastrian*)"
+- group: Bank Website
+  name: "510 Army Base W/s Credit Co-operative Primary Bank"
+  url: "https://bank510.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Primary*)"
+- group: Bank Website
+  name: "Allahabad District Co-operative Bank"
+  url: "https://dcballahabad.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Allahabad*)"
+- group: Bank Website
+  name: "Ambala Central Co-operative Bank"
+  url: "http://ambaladccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Anand Mercantile Co-operative Bank"
+  url: "https://amcblanand.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Angul United Central Co-operative Bank"
+  url: "https://auccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Aska Co-operative Central Bank"
+  url: "https://askaccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Aurangabad District Central Co-operative Bank"
+  url: "https://aurangabaddccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Aurangabad*)"
+- group: Bank Website
+  name: "Baghat Urban Co-operative Bank"
+  url: "https://baghat.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Baghat*)"
+- group: Bank Website
+  name: "Balangir District Central Co-operative Bank"
+  url: "https://balangirdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Balangir*)"
+- group: Bank Website
+  name: "Balotra Urban Co-operative Bank"
+  url: "https://balotraurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Balotra*)"
+- group: Bank Website
+  name: "Bangalore City Co-operative Bank"
+  url: "https://tbccbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bangalore*)"
+- group: Bank Website
+  name: "Banki Central Co-operative Bank"
+  url: "https://bankiccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Banswara Central Co-operative Bank"
+  url: "https://banswaraccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Banswara*)"
+- group: Bank Website
+  name: "Bapuji Co-operative Bank"
+  url: "https://bcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bapuji*)"
+- group: Bank Website
+  name: "Bharatpur Central Co-operative Bank"
+  url: "https://bharatpurccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bharatpur*)"
+- group: Bank Website
+  name: "Bhawanipatna Central Co-operative Bank"
+  url: "https://bhawanipatnadccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhawanipatna*)"
+- group: Bank Website
+  name: "Bhingar Urban Co-operative Bank"
+  url: "https://bhingar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhingar*)"
+- group: Bank Website
+  name: "Bhopal Co-operative Central Bank"
+  url: "https://bccbbhopal.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Bicholim Urban Co-operative Bank"
+  url: "https://bicholimurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bicholim*)"
+- group: Bank Website
+  name: "Business Co-operative Bank"
+  url: "https://businessbanknashik.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Business*)"
+- group: Bank Website
+  name: "Calicut Co-operative Urban Bank"
+  url: "https://calicuturban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Calicut*)"
+- group: Bank Website
+  name: "Chitradurga District Co-operative Central Bank"
+  url: "https://chitradurgadcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chitradurga*)"
+- group: Bank Website
+  name: "Chittorgarh Kendriya Sahakari Bank"
+  url: "https://ccbchittor.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chittorgarh*)"
+- group: Bank Website
+  name: "Churu Central Co-operative Bank"
+  url: "https://churuccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Citizens Urban Co-operative Bank"
+  url: "http://citizenbanksikkim.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Citizen*)"
+- group: Bank Website
+  name: "Col Rd Nikam Sainik Sahakari Bank"
+  url: "https://sainik.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Cuttack Central Co-operative Bank"
+  url: "http://cuttackccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Cuttack*)"
+- group: Bank Website
+  name: "Davanagere District Central Co-operative Bank"
+  url: "https://davanageredcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Davanagere*)"
+- group: Bank Website
+  name: "Deccan Co-operative Urban Bank"
+  url: "https://deccancoop.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Deccan*)"
+- group: Bank Website
+  name: "Deoria Kasia District Co-operative Bank"
+  url: "https://dcbdeoria.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Devika Urban Co-operative Bank"
+  url: "http://ducobank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Devika*)"
+- group: Bank Website
+  name: "Dharmapuri District Central Co-operative Bank"
+  url: "https://dharmapuridccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dharmapuri*)"
+- group: Bank Website
+  name: "Dilip Urban Co-operative Bank"
+  url: "https://dilipbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dilip*)"
+- group: Bank Website
+  name: "District Central Co-operative Bank Khammam"
+  url: "https://khammamdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "District Co-operative Bank Barabanki"
+  url: "https://barabankidcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Barabanki*)"
+- group: Bank Website
+  name: "District Co-operative Bank Saharanpur"
+  url: "https://dcbsaharanpur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Saharanpur*)"
+- group: Bank Website
+  name: "District Co-operative Central Bank Vizianagaram"
+  url: "https://vizianagaramdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vizianagaram*)"
+- group: Bank Website
+  name: "Etawah District Co-operative Bank Etwah"
+  url: "https://etawahdcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Etawah Urban Co-operative Bank Etawah"
+  url: "https://etawahucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Etawah*)"
+- group: Bank Website
+  name: "Fazilka Central Co-operative. Bank"
+  url: "https://fazilkaccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Fazilka*)"
+- group: Bank Website
+  name: "Firozabad Zila d Bank"
+  url: "https://dccbfirozabad.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Firozabad*)"
+- group: Bank Website
+  name: "Gandhidham Co-operative Bank"
+  url: "https://gcbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gandhidham*)"
+- group: Bank Website
+  name: "Ghatal Peoples' Co-operative Bank"
+  url: "https://gpcbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Peoples*)"
+- group: Bank Website
+  name: "Gokak Urban Co-operative Credit Bank"
+  url: "https://gokakurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gokak*)"
+- group: Bank Website
+  name: "Gurgaon Central Co-operative Bank"
+  url: "https://gurgaondccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Gurgaon*)"
+- group: Bank Website
+  name: "Hanamasagar Urban Co-operative Bank"
+  url: "http://huco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Coming*)"
+- group: Bank Website
+  name: "Hanumangarh Kendriya Sahakari Bank"
+  url: "https://dccbhanumangarh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Hanumangarh*)"
+- group: Bank Website
+  name: "Hardoi District Co-operative Bank"
+  url: "https://hdcbhardoi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Hassan District Co-operative Central Bank"
+  url: "https://hassandccbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Howrah District Central Co-operative Bank"
+  url: "https://howrahdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Income Tax Dept Co-operative Bank"
+  url: "https://incometax.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Income*)"
+- group: Bank Website
+  name: "Indapur Urban Co-operative Bank"
+  url: "http://iucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Indapur*)"
+- group: Bank Website
+  name: "Indore Paraspar Sahakari Bank"
+  url: "https://ips.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Paraspar*)"
+- group: Bank Website
+  name: "Indore Premier Co-operative Bank"
+  url: "https://ipc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Indore*)"
+- group: Bank Website
+  name: "Integral Urban Co-operative Bank"
+  url: "http://integral.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Integral*)"
+- group: Bank Website
+  name: "Jain Co-operative Bank"
+  url: "https://jainbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Jain*)"
+- group: Bank Website
+  name: "Jain Sahakari Bank"
+  url: "https://jainsahakari.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jaipur Central Co-operative Bank"
+  url: "https://ccbjaipur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Jalgaon District Central Co-operative Bank Jalgaon"
+  url: "https://jdcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: Bank Website
+  name: "Jalgaon Peoples Co-operative Bank"
+  url: "https://jpc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Home*)"
+- group: Bank Website
+  name: "Jalore Central Co-operative Bank Jalore"
+  url: "https://jaloreccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Janata Co-operative Bank"
+  url: "https://janatadelhi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Janata*)"
+- group: Bank Website
+  name: "Jila d Kendriya Bank Maryadit Bilaspur"
+  url: "https://jskbmbilaspur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kendriya*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Bhind"
+  url: "https://jskbbhind.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhind*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Chhindwara"
+  url: "https://jskbchhindwara.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chhindwara*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Rajgarh"
+  url: "https://dccbrajgarh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajgarh*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Maryadit Rajnandgaon"
+  url: "https://jskbrjn.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajnandgaon*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Mandla"
+  url: "https://jskbmandla.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mandla*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Narsinghpur"
+  url: "https://dccbnarsinghpur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Narsinghpur*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Ratlam"
+  url: "https://jskbratlam.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ratlam*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Rewa"
+  url: "https://dccbrewa.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rewa*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydtt Dewas"
+  url: "https://dccbdewas.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dewas*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Myt Seoni"
+  url: "https://jskbseoni.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Kalyan Janata Sahakari Bank"
+  url: "https://kalyanjanata.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Kanyakumari District Central Co-operative Bank"
+  url: "https://kumaridccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kanyakumari*)"
+- group: Bank Website
+  name: "Karamana Co-operative Urban Bank"
+  url: "https://karamanaurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Karamana*)"
+- group: Bank Website
+  name: "Karnal Central Co-operative Bank"
+  url: "https://karnaldccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Katihar District Central Co-operative Bank"
+  url: "https://dccbkatihar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Khagaria District Central Co-operative Bank"
+  url: "https://dccbkhagaria.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Khagaria*)"
+- group: Bank Website
+  name: "Kisan Nagari Sahakari Bank Maryadit Parbhani"
+  url: "https://kisannagri.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Kodinar Nagrik Sahakari Bank"
+  url: "https://kodinarns.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Koraput Central Co-operative Bank"
+  url: "https://koraputccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Koraput*)"
+- group: Bank Website
+  name: "Kottayam District Co-operative Bank"
+  url: "https://kottayamurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kottayam*)"
+- group: Bank Website
+  name: "Latur Urban Co-operative Bank Latur"
+  url: "https://latururban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Latur*)"
+- group: Bank Website
+  name: "Lunawada Peoples Co-operative Bank"
+  url: "https://lpcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Lunawada*)"
+- group: Bank Website
+  name: "Magadh Central Co-operative Bank"
+  url: "https://dccbmagadh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Malappuram District Co-operative Bank"
+  url: "http://mdcbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Malappuram*)"
+- group: Bank Website
+  name: "Mangalore Catholic Co-operative Bank"
+  url: "https://catholic.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Catholic*)"
+- group: Bank Website
+  name: "Mangalore Co-operative Town Bank"
+  url: "https://mangaloretown.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mangalore*)"
+- group: Bank Website
+  name: "Mayurbhanj Central Co-operative Bank"
+  url: "https://mayurbhanjccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mayurbhanj*)"
+- group: Bank Website
+  name: "Meenachil East Urban Co-operative Bank"
+  url: "https://meucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Meenachil*)"
+- group: Bank Website
+  name: "Mehmadabad Urban Peoples Co-operative Bank"
+  url: "https://peoples.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Peoples*)"
+- group: Bank Website
+  name: "Nainital District Co-operative Bank"
+  url: "https://ndcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nainital*)"
+- group: Bank Website
+  name: "Nalanda Central Co-operative Bank Nalanda"
+  url: "https://dccbnalanda.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nalanda*)"
+- group: Bank Website
+  name: "Nalgonda Dist. Co-operative Central Bank"
+  url: "https://nalgondadccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nalgonda*)"
+- group: Bank Website
+  name: "Nasik District Central Co-operative Bank"
+  url: "https://nasikdcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Naval Dockyard Co-operative Bank"
+  url: "https://ndc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dockyard*)"
+- group: Bank Website
+  name: "Nileshwar Co-operative Urban Bank"
+  url: "https://nileshwarurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nileshwar*)"
+- group: Bank Website
+  name: "Noble Co-operative Bank"
+  url: "https://noble.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Noble*)"
+- group: Bank Website
+  name: "Parwanoo Urban Co-operative Bank"
+  url: "https://parwanoourban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Parwanoo*)"
+- group: Bank Website
+  name: "Payangadi Urban Co-operative Bank"
+  url: "https://payangadiurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Payangadi*)"
+- group: Bank Website
+  name: "Peoples' Co-operative Bank"
+  url: "https://peoplescub.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Peoples*)"
+- group: Bank Website
+  name: "Pimpri Chinchwad Sahakari Bank Maryadit,pimpri"
+  url: "https://pcs.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chinchwad*)"
+- group: Bank Website
+  name: "Pochampally Co-operative Urban Bank"
+  url: "https://pochampally.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Pochampally*)"
+- group: Bank Website
+  name: "Prathamik Shikshak Sahakari Bank"
+  url: "http://pssbk.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+- group: Bank Website
+  name: "Pune Cantonment Sahakari Bank"
+  url: "https://pcsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Cantonment*)"
+- group: Bank Website
+  name: "Pune Urban Co-operative Bank"
+  url: "https://puneurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Urban*)"
+- group: Bank Website
+  name: "Purulia Central Co-operative Bank"
+  url: "https://puruliaccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Purulia*)"
+- group: Bank Website
+  name: "Raj Laxmi Mahila Urban Co-operative Bank Jaipur"
+  url: "https://therajlaxmi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mahila*)"
+- group: Bank Website
+  name: "Rajarshi Shahu Govt Servants Co-operative Bank Kolh"
+  url: "https://rsgs.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajarshi*)"
+- group: Bank Website
+  name: "Rajputana Mahila Urban Co-operative Bak"
+  url: "http://rajputana.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Rajputana*)"
+- group: Bank Website
+  name: "Rohtak Central Co-operative Bank"
+  url: "http://rohtakdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Sarangpur Co-operative Bank"
+  url: "https://sarangpurbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sarangpur*)"
+- group: Bank Website
+  name: "Sardarganj Mercantile Co-operative Bank"
+  url: "https://smcbanand.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sardarganj*)"
+- group: Bank Website
+  name: "Satara District Central Co-operative Bank"
+  url: "https://satara.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Satara*)"
+- group: Bank Website
+  name: "Shihori Nagarik Sahakari Bank"
+  url: "http://snsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Success*)"
+- group: Bank Website
+  name: "Shree Botad Mercantile Co-operative Bank"
+  url: "https://sbmbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Shri Arihant Co-operative Bank"
+  url: "https://arihant.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Arihant*)"
+- group: Bank Website
+  name: "Shriram Urban Co-operative Bank"
+  url: "https://shriram.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shriram*)"
+- group: Bank Website
+  name: "Sirohi Central Co-operative Bank"
+  url: "https://ccbsirohi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Sitamarhi Central Co-operative Bank"
+  url: "https://dccbsitamarhi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sitamarhi*)"
+- group: Bank Website
+  name: "Sivagangai District Central Co-operative Bank"
+  url: "https://sivagangaidccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sivagangai*)"
+- group: Bank Website
+  name: "Sundargarh District Central Co-operative Bank"
+  url: "https://sdccbsng.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sundargarh*)"
+- group: Bank Website
+  name: "Suvarnayug Sahakari Bank"
+  url: "https://suvarnayug.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Suvarnayug*)"
+- group: Bank Website
+  name: "Tamluk-ghatal Central Co-operative Bank"
+  url: "https://tgccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Textile Co-operative Bank of Surat"
+  url: "http://tcbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Textile*)"
+- group: Bank Website
+  name: "The Malad Sahakari Bank"
+  url: "https://maladbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "The Sikkim State Co-operative Bank Ltd"
+  url: "https://sisco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sikkim*)"
+- group: Bank Website
+  name: "The West Bengal State Co-operative Bank Ltd"
+  url: "https://wbstcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bengal*)"
+- group: Bank Website
+  name: "Thoothukudi District Central Co-operative Bank"
+  url: "https://thoothukudidccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Thoothukudi*)"
+- group: Bank Website
+  name: "Tiruchirapalli Dist. Cent Co-operative Bank"
+  url: "https://trichydccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dist*)"
+- group: Bank Website
+  name: "Tirupati Urban Co-operative Bank"
+  url: "https://tirupaticoop.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Tirupati*)"
+- group: Bank Website
+  name: "Udaipur Central Co-operative Bank"
+  url: "https://uccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Udaipur*)"
+- group: Bank Website
+  name: "Udaipur Mahila Samridhi Urban Co-operative Bank"
+  url: "https://samridhi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Samridhi*)"
+- group: Bank Website
+  name: "Udham Singh Nagar District Co-operative Bank"
+  url: "https://usndcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Urban Co-operative Bank Dehradun"
+  url: "https://ucbd.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dehradun*)"
+- group: Bank Website
+  name: "Urban Co-operative Bank Rourkela"
+  url: "https://ucblrourkela.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rourkela*)"
+- group: Bank Website
+  name: "Urban Co-operative Bank Saharanpur"
+  url: "https://ucbsre.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*ProTrackerFrontend*)"
+- group: Bank Website
+  name: "Vaish Co-operative Adarsh Bank"
+  url: "https://vcabdelhi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Suspended*)"
+- group: Bank Website
+  name: "Vardhaman (mahila) Co-operative Urban Bank"
+  url: "https://vardhaman.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vardhaman*)"
+- group: Bank Website
+  name: "Vellore District Central Co-operative Bank"
+  url: "https://velloredccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Vijay Commercial Co-operative Bank"
+  url: "https://vcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Commercial*)"
+- group: Bank Website
+  name: "Vikas Sahakari Bank Solapur"
+  url: "https://vikasbanksolapur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Ace Co-operative Bank"
+  url: "http://acebank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Ace*)"
+- group: Bank Website
+  name: "Adv. Shamraoji Shinde Satyashodhak Bank"
+  url: "https://satyashodhak.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Satyashodhak*)"
+- group: Bank Website
+  name: "Agrasen Co-operative Urban Bank"
+  url: "https://agrasenbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Agrasen*)"
+- group: Bank Website
+  name: "Almora Urban Co-operative Bank"
+  url: "https://almoraurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Almora*)"
+- group: Bank Website
+  name: "Alwaye Urban Co-operative Bank"
+  url: "https://auc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Alwaye*)"
+- group: Bank Website
+  name: "Ambika Mahila Sahakari Bank"
+  url: "https://ambikamahila.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Amritsar Central Co-operative Bank"
+  url: "https://amritsarccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Amritsar*)"
+- group: Bank Website
+  name: "Annasaheb Magar Sahakari Bank"
+  url: "https://ams.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Annasaheb*)"
+- group: Bank Website
+  name: "Badagara Co-operative Urban Bank"
+  url: "http://vadakaraurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Badagara*)"
+- group: Bank Website
+  name: "Balitikuri Co-operative Bank"
+  url: "https://btc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Balitikuri*)"
+- group: Bank Website
+  name: "Barmer Central Co-operative Bank"
+  url: "https://ccbbarmer.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Bathinda Central Co-operative Bank"
+  url: "https://bathindaccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bathinda*)"
+- group: Bank Website
+  name: "Bellary District Co-operative Central Bank"
+  url: "https://bellarydcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Bhagalpur Central Co-operative Bank"
+  url: "https://bccblbhagalpur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhagalpur*)"
+- group: Bank Website
+  name: "Bhandara Urban Co-operative Bank"
+  url: "https://bhucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhandara*)"
+- group: Bank Website
+  name: "Bhilai Nagarik Sahakari Bank Maryadit"
+  url: "https://bnsbm.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Bhilwara Urban Co-operative Bank"
+  url: "https://bucbbhilwara.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhilwara*)"
+- group: Bank Website
+  name: "Boral Union Co-operative Bank"
+  url: "https://boral.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Boral*)"
+- group: Bank Website
+  name: "Bramhapuri Urban Co-operative Bank"
+  url: "http://bucbb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Construction*)"
+- group: Bank Website
+  name: "Central Co-operative Bank  Bhilwara"
+  url: "https://bhilwaraccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhilwara*)"
+- group: Bank Website
+  name: "Chanasma Commercial Co-operative Bank"
+  url: "https://chanasmaccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Commercial*)"
+- group: Bank Website
+  name: "Chembur Nagarik Sahakari Bank"
+  url: "https://cns.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Chikhli Urban Co-operative Bank"
+  url: "https://cuc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chikhli*)"
+- group: Bank Website
+  name: "Chitnavispura Sahakari Bank"
+  url: "https://tcsbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chitnavispura*)"
+- group: Bank Website
+  name: "Chittoor District Co-operative Central Bank"
+  url: "https://chittoordccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Chittoor*)"
+- group: Bank Website
+  name: "Daivadnya Sahakara Bank Niyamit"
+  url: "https://daivadnya.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Daivadnya*)"
+- group: Bank Website
+  name: "Dakshin Dinajpur District Central Co-operative Bank"
+  url: "https://dddccbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dinajpur*)"
+- group: Bank Website
+  name: "Dehradun District Co-operative Bank"
+  url: "https://dcbdehradun.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dehradun*)"
+- group: Bank Website
+  name: "District Co-operative Central Bank Kakinada"
+  url: "https://kakinadadccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "District Co-operative Central Bank Kurnool"
+  url: "https://kurnooldccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kurnool*)"
+- group: Bank Website
+  name: "District Co-operative Central Bank Visakhapatnam"
+  url: "https://visakhapatnamdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Visakhapatnam*)"
+- group: Bank Website
+  name: "Dungarpur Central Co-operative Bank"
+  url: "https://dungarpurccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Dungarpur*)"
+- group: Bank Website
+  name: "Feroke Co-operative Bank"
+  url: "https://feroke.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Feroke*)"
+- group: Bank Website
+  name: "Fingrowth Co-operative Bank"
+  url: "https://fingrowthbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Fingrowth*)"
+- group: Bank Website
+  name: "Goa Urban Co-operative Bank"
+  url: "https://goaurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Urban*)"
+- group: Bank Website
+  name: "Greater Bombay Co-operative Bank"
+  url: "https://greaterbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Greater*)"
+- group: Bank Website
+  name: "Gulshan Mercantile Urban Co-operative Bank"
+  url: "https://gulshanindia.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Guntur District Co-operative Central Bank"
+  url: "https://gunturdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Haveli Sahakari Bank"
+  url: "https://haveli.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Indore Cloth Market Co-operative Bank"
+  url: "https://icmbankltd.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Indore*)"
+- group: Bank Website
+  name: "Jagruti Co-operative Urban Bank"
+  url: "https://jagruticoop.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Jagruti*)"
+- group: Bank Website
+  name: "Jalna Peoples Co-operative Bank Jalna"
+  url: "https://jpcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Peoples*)"
+- group: Bank Website
+  name: "Jalore Nagrik Sahakari Bank"
+  url: "https://jalore.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jamnagar District Co-operative Bank"
+  url: "https://jamnagardccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Jamnagar*)"
+- group: Bank Website
+  name: "Janata Sahakari Bank Amravati"
+  url: "https://janata.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Ambikapur"
+  url: "https://jskbambikapur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ambikapur*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Durg"
+  url: "https://jskbdurg.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Mandsaur"
+  url: "https://dccbmandsaur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mandsaur*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Morena"
+  url: "https://jskbmorena.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jila Sahakari Kendriya Bank Mydt Vidisha"
+  url: "https://jskbvidisha.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jivaji Sahakari Bank  Ichalkaranji"
+  url: "https://jivaji.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ichalkaranji*)"
+- group: Bank Website
+  name: "Jodhpur Nagrik Sahakari Bank"
+  url: "https://jnsbju.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Junagadh Commercial Co-operative Bank"
+  url: "https://jcom.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Commercial*)"
+- group: Bank Website
+  name: "Kakatiya Co-operative Urban Bank"
+  url: "https://kakatiya.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kakatiya*)"
+- group: Bank Website
+  name: "Kalaburagi and Yadgir District Co-operative Central Bank"
+  url: "https://dccbkalburgi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kalaburagi*)"
+- group: Bank Website
+  name: "Kamala Co-operative Bank Solapur"
+  url: "https://kamalabank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Solapur*)"
+- group: Bank Website
+  name: "Kannur Co-operative Urban Bank"
+  url: "https://kannururban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kannur*)"
+- group: Bank Website
+  name: "Karan Urban Co-operative Bank"
+  url: "http://karanucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*server*)"
+- group: Bank Website
+  name: "Karnavati Co-operative Bank"
+  url: "https://karnavati.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Karnavati*)"
+- group: Bank Website
+  name: "Kashmir Mercantile Co-operative Bank"
+  url: "https://kamco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Khamgaon Urban Co-operative Bank"
+  url: "https://khamgaonurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Khamgaon*)"
+- group: Bank Website
+  name: "Khardah Co-operative Bank"
+  url: "https://kcbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Khardah*)"
+- group: Bank Website
+  name: "Kolhapur District Central Co-operative Bank"
+  url: "https://kolhapurdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kolhapur*)"
+- group: Bank Website
+  name: "Kolhapur Mahila Sahakari Bank"
+  url: "https://kopmahila.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kolhapur*)"
+- group: Bank Website
+  name: "Kota Central Co-operative Bank Kota"
+  url: "https://ccbkota.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Kota Mahila Nagrik Sahakari Bank"
+  url: "https://kotanagrik.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nagrik*)"
+- group: Bank Website
+  name: "Krishna Mercantile Co-operative Bank"
+  url: "https://krishnabank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Kumbakonam Central Co-operative Bank"
+  url: "https://kumbakonamccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kumbakonam*)"
+- group: Bank Website
+  name: "Kumbhi Kasari Bank Kuditre"
+  url: "https://kumbhikasari.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kuditre*)"
+- group: Bank Website
+  name: "Kurla Nagarik Sahakari Bank"
+  url: "https://kns.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Latur District Central Co-operative Bank"
+  url: "https://laturdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "LIC Employees Co-operative Bank"
+  url: "https://lico.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Employees*)"
+- group: Bank Website
+  name: "Loknete Dattaji Patil Sahakari Bank"
+  url: "https://ldpbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Loknete*)"
+- group: Bank Website
+  name: "M.s.Co-operative Bank"
+  url: "https://msco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: Bank Website
+  name: "Madanapalle Co-operative Town Bank"
+  url: "https://mctbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Madanapalle*)"
+- group: Bank Website
+  name: "Mahanagar Co-operative Urban Bank"
+  url: "https://mahanagar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mahanagar*)"
+- group: Bank Website
+  name: "Mahanagar Nagrik Sahakari Bank Maryadit"
+  url: "https://mnsbankbhopal.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mahanagar*)"
+- group: Bank Website
+  name: "Mahatma Fule Urban Co-operative Bank,amravati"
+  url: "https://mahatmafule.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*amravati*)"
+- group: Bank Website
+  name: "Mahaveer Co-operative Bank"
+  url: "https://mahaveerbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mahaveer*)"
+- group: Bank Website
+  name: "Mahesh Urban Co-operative Bank Solapur"
+  url: "https://maheshbanksolapur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Solapur*)"
+- group: Bank Website
+  name: "Mahudha Nagarik Sahakari Bank"
+  url: "https://mahudhanagrik.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Malviya Urban Co-operative Bank"
+  url: "https://malviya.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Malviya*)"
+- group: Bank Website
+  name: "Manvi Pattana Souharda Sahakari Bank Ni"
+  url: "https://mpss.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Souharda*)"
+- group: Bank Website
+  name: "Merchants Liberal Co-operative Bank"
+  url: "https://merchantsliberalbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Merchants*)"
+- group: Bank Website
+  name: "Mogaveera Co-operative Bank"
+  url: "https://mogaveera.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mogaveera*)"
+- group: Bank Website
+  name: "Murshidabad District Central Co-operative Bank"
+  url: "http://murshidabaddccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Murshidabad*)"
+- group: Bank Website
+  name: "Muzaffarnagar District Co-operative Bank"
+  url: "https://dcbmzn.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Muzaffarnagar*)"
+- group: Bank Website
+  name: "Muzaffarpur Central Co-operative Bank"
+  url: "https://dccbmuzaffarpur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Muzaffarpur*)"
+- group: Bank Website
+  name: "Nagrik Sahakari Bank, Vidisha"
+  url: "https://nsbvidisha.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Nashik Zilha Sarkari & Parishad Karmachari Sb Nmt"
+  url: "https://nzspks.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Karmachari*)"
+- group: Bank Website
+  name: "Nasik Road Deolali Vyapari Sahakari Bank"
+  url: "https://ndvs.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*NDVS*)"
+- group: Bank Website
+  name: "Navanagara Urban Co-operative Bank"
+  url: "https://navanagara.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Navanagara*)"
+- group: Bank Website
+  name: "Nawanshahr Central Co-operative Bank"
+  url: "https://coopbanknsr.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nawanshahr*)"
+- group: Bank Website
+  name: "Paraspar Sahayak Co-operative Bank"
+  url: "https://pscbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Paraspar*)"
+- group: Bank Website
+  name: "Pragati Mahila Nagrik Sahakari Bank Bhilai"
+  url: "https://pragatimahilabhilai.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Pragati*)"
+- group: Bank Website
+  name: "Prerana Co-operative Bank"
+  url: "https://prerana.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Prerana*)"
+- group: Bank Website
+  name: "Raiganj Central Co-operative Bank"
+  url: "https://rccbltd.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Raiganj*)"
+- group: Bank Website
+  name: "Railway Employees Co-operative Banking Society"
+  url: "https://recbs.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Employees*)"
+- group: Bank Website
+  name: "Rajlaxmi Urban Co-operative Bank"
+  url: "https://rajlaxmi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Rajlaxmi*)"
+- group: Bank Website
+  name: "Rander Peoples Co-operative Bank"
+  url: "https://rpcobl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Peoples*)"
+- group: Bank Website
+  name: "Ravi Commercial Urban Co-operative Bank"
+  url: "https://ravicommercial.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Commercial*)"
+- group: Bank Website
+  name: "Reserve Bank Employees Co-operative Bank"
+  url: "https://becb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Employees*)"
+- group: Bank Website
+  name: "Sabarkantha District Central Co-operative Bank"
+  url: "https://skdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sabarkantha*)"
+- group: Bank Website
+  name: "Sahyadri Sahakari Bank"
+  url: "https://sahyadri.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahyadri*)"
+- group: Bank Website
+  name: "Sarvodaya Sahakari Bank"
+  url: "https://ssbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sarvodaya*)"
+- group: Bank Website
+  name: "Sawai Madhopur Urban Co-operative Bank"
+  url: "https://urbanbankswm.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Madhopur*)"
+- group: Bank Website
+  name: "Secunderabad Mercantile Co-operative Urban Bank"
+  url: "https://mercantileucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Secunderabad*)"
+- group: Bank Website
+  name: "Shivdaulat Sahakari Bank"
+  url: "https://shivdaulat.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shivdaulat*)"
+- group: Bank Website
+  name: "Shoranur Co-operative Urban Bank"
+  url: "https://shoranururban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shoranur*)"
+- group: Bank Website
+  name: "Shree Bharat Co-operative Bank"
+  url: "https://shreebharat.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bharat*)"
+- group: Bank Website
+  name: "Shree Co-operative Bank"
+  url: "https://shreebankltd.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shree*)"
+- group: Bank Website
+  name: "Shree Mahesh Co-operative Bank Nashik"
+  url: "http://mahesh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Mahesh*)"
+- group: Bank Website
+  name: "Shri Kanyaka Nagari Sahakari Bank"
+  url: "https://kanyakabank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shri Rajkot District Co-operative Bank"
+  url: "https://rajkotdccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Shri Vinayak Sahakari Bank"
+  url: "https://svs.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shripatraodada Sahakari Bank"
+  url: "https://shripatraodada.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shripatraodada*)"
+- group: Bank Website
+  name: "Sihor Mercantile Co-operative Bank"
+  url: "https://smcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Sind Co-operative Urban Bank"
+  url: "https://sind.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Urban*)"
+- group: Bank Website
+  name: "Sircilla Co-operative Urban Bank"
+  url: "https://sircilla.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sircilla*)"
+- group: Bank Website
+  name: "Social Co-operative Bank"
+  url: "https://soco.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Social*)"
+- group: Bank Website
+  name: "Sree Charan Souhardha Co-operative Bank"
+  url: "https://sreecharan.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Souhardha*)"
+- group: Bank Website
+  name: "Sree Narayana Guru Co-operative Bank"
+  url: "https://sngc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Narayana*)"
+- group: Bank Website
+  name: "Sri Sudha Co-operative Bank"
+  url: "https://srisudha.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sudha*)"
+- group: Bank Website
+  name: "Surat District Co-operative Bank"
+  url: "https://sudico.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Verification*)"
+- group: Bank Website
+  name: "Tarn Taran Central Co-operative Bank"
+  url: "https://tarntaranccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Tasgaon Urban Co-operative Banktasgaon"
+  url: "https://tasgaon.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Tasgaon*)"
+- group: Bank Website
+  name: "The Nagaland State Co-operative Bank Ltd"
+  url: "http://nscb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Nagaland*)"
+- group: Bank Website
+  name: "Tirunelveli District Central Co-operative Bank"
+  url: "https://tirunelveliccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Tirunelveli*)"
+- group: Bank Website
+  name: "Transport Co-operative Bank"
+  url: "https://transport.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Transport*)"
+- group: Bank Website
+  name: "Trichur Urban Co-operative Bank"
+  url: "https://tucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Trichur*)"
+- group: Bank Website
+  name: "Tripura State Co-operative Bank Ltd"
+  url: "https://tscb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Tripura*)"
+- group: Bank Website
+  name: "Tumkur Grain Merchant's Co-operative Bank"
+  url: "https://tgmc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Merchant*)"
+- group: Bank Website
+  name: "Udaipur Mahila Urban Co-operative Bank"
+  url: "https://umucb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Udaipur*)"
+- group: Bank Website
+  name: "Unava Nagrik Sahakari Bank"
+  url: "https://unava.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "United Puri Nimapara Central Bank"
+  url: "https://upnccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nimapara*)"
+- group: Bank Website
+  name: "Urban Co-operative Bank Siddharthnagar"
+  url: "https://urbanbanksdn.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Siddharthnagar*)"
+- group: Bank Website
+  name: "Vaishya Nagari Sahakari Bank"
+  url: "https://vaishya.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Vikramaditya Nagrik Sahakari Bank"
+  url: "https://vdns.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vikramaditya*)"
+- group: Bank Website
+  name: "Vishwas Co-operative Bank"
+  url: "https://vishwas.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Vishwas*)"
+- group: Bank Website
+  name: "Vita Merchants Co-operative Bank"
+  url: "https://vitamerchants.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Merchants*)"
+- group: Bank Website
+  name: "Vita Urban Co-operative Bank"
+  url: "https://vucbank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Urban*)"
+- group: Bank Website
+  name: "Vyapari Sahakari Bank Maryadit Solapur"
+  url: "http://vsbmsolapur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Vyaparik Audhyogik Sahakari Bank"
+  url: "https://vyaparik.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Audhyogik*)"
+- group: Bank Website
+  name: "Wai Urban Co-operative Bank"
+  url: "https://wai.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Urban*)"
+- group: Bank Website
+  name: "Zila Sahakari Bank Garhwal Kotdwar"
+  url: "https://zsbkotdwar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Garhwal*)"
+- group: Bank Website
+  name: "Agartala Co-operative Urban Bank"
+  url: "http://acubagt.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Coming*)"
+- group: Bank Website
+  name: "Ankola Urban Co-operative Bank"
+  url: "https://ankolaurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Ankola*)"
+- group: Bank Website
+  name: "Ap Janata Co-operative Urban Bank"
+  url: "https://jucbwai.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Janata*)"
+- group: Bank Website
+  name: "Bahraich District Co-operative Bank"
+  url: "http://dcbbahraich.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Bahraich*)"
+- group: Bank Website
+  name: "Bhagyalakshmi Mahila Sahakari Bank"
+  url: "http://bhagyalakshmi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Bhagyalakshmi*)"
+- group: Bank Website
+  name: "Bhandara District Central Co-operative Bank"
+  url: "https://bhandaradcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bhandara*)"
+- group: Bank Website
+  name: "Brahmadeodada Mane Sahakari Bank Solapur"
+  url: "https://bms.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Brahmadeodada*)"
+- group: Bank Website
+  name: "Cherpalcheri Co-operative Urban Bank"
+  url: "https://ccub.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Cherpalcheri*)"
+- group: Bank Website
+  name: "Deccan Merchants Co-operative Bank"
+  url: "https://deccan.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Merchants*)"
+- group: Bank Website
+  name: "District Co-operative Bank, Sitapur"
+  url: "https://dcbsitapur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "Gandhibag Sahakari Bank  Nagpur"
+  url: "http://gandhibag.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+- group: Bank Website
+  name: "Hadagali Urban Co-operative Bank"
+  url: "https://hadagaliurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Hadagali*)"
+- group: Bank Website
+  name: "Hubli Urban Co-operative Bank"
+  url: "https://hubliurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Hubli*)"
+- group: Bank Website
+  name: "Imphal Urban Co-operative Bank"
+  url: "https://iuc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Imphal*)"
+- group: Bank Website
+  name: "Janata Sahakari Bank Ajara"
+  url: "https://janatabankajara.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Jowai Co-operative Urban Bank"
+  url: "http://jcubl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Jowai*)"
+- group: Bank Website
+  name: "Kangra Co-operative Bank"
+  url: "https://kangra.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kangra*)"
+- group: Bank Website
+  name: "Karnatak Central Co-operative Bank Dharwad"
+  url: "https://kccbdharwad.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Karnatak*)"
+- group: Bank Website
+  name: "Kasaragod Co-operative Town Bank No 970"
+  url: "https://kasaragodtown.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kasaragod*)"
+- group: Bank Website
+  name: "Kodungallur Town Co-operative Bank"
+  url: "https://ktcb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Kodungallur*)"
+- group: Bank Website
+  name: "Mansing Co-operative Bank"
+  url: "https://mansing.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mansing*)"
+- group: Bank Website
+  name: "Maratha Co-operative Bank"
+  url: "https://marathacooperative.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Maratha*)"
+- group: Bank Website
+  name: "Mugberia Central Co-operative Bank"
+  url: "https://mugberiaccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mugberia*)"
+- group: Bank Website
+  name: "Nalbari Urban Co-operative Bank"
+  url: "https://nucbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nalbari*)"
+- group: Bank Website
+  name: "Nandura Urban Co-operative Bank Nandura"
+  url: "https://nandura.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nandura*)"
+- group: Bank Website
+  name: "National Urban Co-operative Bank"
+  url: "https://nucblmv.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*National*)"
+- group: Bank Website
+  name: "Nehrunagar Co-operative Bank"
+  url: "https://nehru.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Nehrunagar*)"
+- group: Bank Website
+  name: "Osmanabad District Central Co-operative Bank"
+  url: "http://dharashivdcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Coming*)"
+- group: Bank Website
+  name: "Pachora Peoples Co-operative Bank"
+  url: "https://ppc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Pachora*)"
+- group: Bank Website
+  name: "Panchsheel Mercantile Co-operative Bank"
+  url: "https://panchsheel.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Panchsheel*)"
+- group: Bank Website
+  name: "Raipur Urban Mercantile Co-operative Bank"
+  url: "https://rumcobank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Mercantile*)"
+- group: Bank Website
+  name: "Rajajinagar Co-operative Bank"
+  url: "http://rcbankltd.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Rajajinagar*)"
+- group: Bank Website
+  name: "Sadguru Nagrik Sahakari Bank Maryadit"
+  url: "http://sadguru.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Sadhana Sahakari Bank Pune"
+  url: "https://sadhanapune.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Sankheda Nagarik Sahakari Bank"
+  url: "https://sns.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sankheda*)"
+- group: Bank Website
+  name: "Sarakari Naukarara Sahakari Bank Niyamt Vijayapura"
+  url: "http://snsbvjp.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+- group: Bank Website
+  name: "Saraspur Nagrik Co-operative Bank"
+  url: "https://saraspur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Saraspur*)"
+- group: Bank Website
+  name: "Shree Mahavir Sahakari Bank"
+  url: "https://smsbankj.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sahakari*)"
+- group: Bank Website
+  name: "Shri Basaveshwar Sahakari Bank Nyt.bagalkot"
+  url: "http://basaveshwar.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Basaveshwar*)"
+- group: Bank Website
+  name: "Siddheshwar Urban Co-operative Bank Maryadit Sillod"
+  url: "https://sucbsillod.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Siddheshwar*)"
+- group: Bank Website
+  name: "Sirsa Central Co-operative Bank"
+  url: "https://sirsadccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Central*)"
+- group: Bank Website
+  name: "Sreenidhi Souharda Sahakari Bank Niyamitha"
+  url: "https://sreenidhi.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sreenidhi*)"
+- group: Bank Website
+  name: "Sudha Co-operative Urban Bank"
+  url: "http://sudha.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Sudha*)"
+- group: Bank Website
+  name: "Thane District Central Co-operative Bank"
+  url: "https://thanedcc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*District*)"
+- group: Bank Website
+  name: "The Uttarakhand State Co-operative Bank Ltd"
+  url: "https://ukscb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Uttarakhand*)"
+- group: Bank Website
+  name: "Tirur Urban Co-operative Bank"
+  url: "https://tirururban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Tirur*)"
+- group: Bank Website
+  name: "Town Co-operative Bank Hoskote"
+  url: "https://townbankhoskote.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Hoskote*)"
+- group: Bank Website
+  name: "Umreth Urban Co-operative Bank"
+  url: "https://umrethurban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Umreth*)"
+- group: Bank Website
+  name: "Urban Co-operative Bank Bareilly"
+  url: "https://ucblb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Bareilly*)"
+- group: Bank Website
+  name: "Urban Co-operative Bank Perinthalmanna"
+  url: "https://ucbpmna.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Perinthalmanna*)"
+- group: Bank Website
+  name: "Waghodia Urban Co-operative Bank"
+  url: "http://twucbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[BODY] == pat(*Success*)"
+- group: NetBanking
+  name: "Indore Paraspar Sahakari Bank NetBanking"
+  url: "https://ebanking.ips.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Paraspar*)"
+- group: NetBanking
+  name: "Bassein Catholic Co-operative Bank NetBanking"
+  url: "https://netbanking.bccb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "Shivalik Small Finance Bank Limited NetBanking"
+  url: "https://netbanking.shivalik.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shivalik*)"
+- group: NetBanking
+  name: "TJSB Sahakari Bank NetBanking"
+  url: "https://netbanking.tjsb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "Merchants Urban Co-operative Bank NetBanking"
+  url: "https://netbanking.mcbltdtiptur.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*mcbltdtiptur*)"
+- group: NetBanking
+  name: "Standard Chartered Bank NetBanking"
+  url: "https://retail.sc.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Engineering*)"
+- group: NetBanking
+  name: "Utkarsh Small Finance Bank Limited NetBanking"
+  url: "https://onlinebanking.utkarsh.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Utkarsh*)"
+- group: NetBanking
+  name: "Kerala Grameena Bank NetBanking"
+  url: "https://netbanking.kgb.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "Canara Bank NetBanking"
+  url: "https://online.canarabank.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Canara*)"
+- group: NetBanking
+  name: "Shinhan Bank NetBanking"
+  url: "https://ib.shinhanbankindia.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Shinhan*)"
+- group: NetBanking
+  name: "Dombivli Nagari Sahakari Bank NetBanking"
+  url: "https://online.dns.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+- group: NetBanking
+  name: "Latur Urban Co-operative Bank Latur NetBanking"
+  url: "https://netbanking.latururban.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Latur*)"
+- group: NetBanking
+  name: "MAHESH SAHAKARI BANK LTD PUNE NetBanking"
+  url: "https://ib.maheshbankpune.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*MAHESH*)"
+- group: NetBanking
+  name: "Sarvodaya Sahakari Bank NetBanking"
+  url: "https://netbanking.ssbl.bank.in/"
+  interval: 5m
+  client:
+    timeout: 15s
+  conditions:
+  - "[STATUS] == 200"
+  - "[CERTIFICATE_EXPIRATION] > 336h"
+  - "[BODY] == pat(*Sarvodaya*)"
 ui:
   dashboard-heading: "Indian Bank Uptime Watch"
-  dashboard-subheading: "46 public entry points across 38 banks, checked every five minutes. A row is green only when the page answers 200, still contains the content we expect, and its TLS certificate has more than 14 days left. It says nothing about UPI, IMPS, cards or ATMs, and banks that block overseas probes are not listed — see Method & caveats."
+  dashboard-subheading: "732 public entry points across 710 banks, checked every five minutes. A row is green only when the page answers 200, still contains the content we expect, and its TLS certificate has more than 14 days left (HTTPS only). It says nothing about UPI, IMPS, cards or ATMs, and banks that block overseas probes are not listed — see Method & caveats."
   default-sort-by: group
   default-filter-by: none
   header: "© Cashlessconsumer — Indian Bank Uptime Watch"

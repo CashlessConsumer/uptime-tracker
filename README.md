@@ -6,8 +6,13 @@ from an ordinary consumer's browser. Live dashboard:
 read of the same data: https://cashlessconsumer.zo.space/uptime — method and
 exclusions: https://cashlessconsumer.zo.space/uptime-method.
 
-Coverage: **46 endpoints across 38 banks** — 24 net-banking login front doors and
-22 bank websites. Checks run every 5 minutes from a Fly.io machine in Singapore.
+Coverage: **732 endpoints across 710 banks** — 38 net-banking login front doors and
+694 bank websites/portals. The expansion above the original 38 banks is generated
+from `Projects/bank-registry/master/active-banks.json` and validated from the Fly
+Singapore vantage with Gatus/1.0 before adding; candidate data is in
+`gatus/registry_endpoints.json`. Checks run every 5 minutes from a Fly.io machine
+in Singapore. The remaining active banks in the registry have no public portal
+answering this probe.
 
 ## What "green" means
 
@@ -79,6 +84,7 @@ FROM endpoint_results WHERE success = 0 ORDER BY timestamp DESC LIMIT 20;
 
 ```
 gatus/build_config.py   generator — endpoint table + UI text, writes config.yaml
+gatus/registry_endpoints.json  generated registry-derived endpoints (686 entries)
 gatus/config.yaml       generated; do not hand-edit
 Dockerfile              gatus binary + cron for retention
 fly.toml                app bank-uptime-tracker, sin region, 512 MB, volume uptime_data

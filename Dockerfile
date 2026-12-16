@@ -16,6 +16,6 @@ RUN printf '*/30 * * * * /maintain.sh\n17 * * * * /archive.sh\n' > /var/spool/cr
 EXPOSE 8080
 
 HEALTHCHECK --interval=60s --timeout=5s --start-period=30s \
-  CMD curl -fsS -o /dev/null http://127.0.0.1:8080/api/v1/endpoints/statuses || exit 1
+  CMD curl -fsS -o /dev/null http://127.0.0.1:8080/health || exit 1
 
 CMD crond -b && /gatus

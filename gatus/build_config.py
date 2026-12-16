@@ -17,10 +17,13 @@ permanent red.
 Columns: (group, name, url, body keyword or None)
 """
 import datetime
+import json
+import os
 
 INTERVAL = "5m"
 CERT_MIN = "336h"          # flag certificates with less than 14 days left
 SHOW_RESULTS = 2016        # 7 days of 5-minute checks rendered in the dashboard
+REGISTRY_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "registry_endpoints.json")
 
 # (group, name, url, needle)
 ENDPOINTS = [
@@ -80,10 +83,22 @@ ENDPOINTS = [
 # Equitas (netbanking + website), Emirates NBD, Canara NetBanking (serves a stub).
 # Fixing this properly means checking from an Indian IP, not moving the URL.
 
+REGISTRY_ROWS = []
+REGISTRY_BANKS = 38
+if os.path.isfile(REGISTRY_FILE):
+    _registry = json.load(open(REGISTRY_FILE))
+    REGISTRY_ROWS = [
+        (e["group"], e["name"], e["url"], e.get("needle"))
+        for e in _registry.get("endpoints", [])
+    ]
+    REGISTRY_BANKS = int(_registry.get("banks_covered") or REGISTRY_BANKS)
+
+ALL_ENDPOINTS = ENDPOINTS + REGISTRY_ROWS
+
 SUBHEADING = (
-    "46 public entry points across 38 banks, checked every five minutes. "
+    f"{len(ALL_ENDPOINTS)} public entry points across {REGISTRY_BANKS} banks, checked every five minutes. "
     "A row is green only when the page answers 200, still contains the content we expect, "
-    "and its TLS certificate has more than 14 days left. It says nothing about UPI, IMPS, "
+    "and its TLS certificate has more than 14 days left (HTTPS only). It says nothing about UPI, IMPS, "
     "cards or ATMs, and banks that block overseas probes are not listed — see Method & caveats."
 )
 
@@ -121,7 +136,7 @@ def main():
         "and outages are timestamped — quotable, not just visible.\"\n"
     )
     out.append("endpoints:\n")
-    for group, name, url, needle in ENDPOINTS:
+    for group, name, url, needle in ALL_ENDPOINTS:
         out.append(f"- group: {group}\n")
         out.append(f"  name: {q(name)}\n")
         out.append(f"  url: {q(url)}\n")
@@ -129,7 +144,8 @@ def main():
         out.append("  client:\n    timeout: 15s\n")
         out.append("  conditions:\n")
         out.append('  - "[STATUS] == 200"\n')
-        out.append(f'  - "[CERTIFICATE_EXPIRATION] > {CERT_MIN}"\n')
+        if url.startswith("https://"):
+            out.append(f'  - "[CERTIFICATE_EXPIRATION] > {CERT_MIN}"\n')
         if needle:
             out.append(f'  - "[BODY] == pat(*{needle}*)"\n')
     out.append(f"""ui:
@@ -150,8 +166,8 @@ def main():
 """)
     with open("gatus/config.yaml", "w") as fh:
         fh.writelines(out)
-    nb = sum(1 for e in ENDPOINTS if e[0] == "NetBanking")
-    print(f"wrote gatus/config.yaml — {len(ENDPOINTS)} endpoints ({nb} net-banking, {len(ENDPOINTS)-nb} websites)")
+    nb = sum(1 for e in ALL_ENDPOINTS if e[0] == "NetBanking")
+    print(f"wrote gatus/config.yaml — {len(ALL_ENDPOINTS)} endpoints ({nb} net-banking, {len(ALL_ENDPOINTS)-nb} websites)")
 
 
 if __name__ == "__main__":
