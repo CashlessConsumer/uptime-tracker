@@ -8,13 +8,13 @@
 storage:
   type: sqlite
   path: /data/gatus.db
-  caching: false
+  caching: true
   maximum-number-of-results: 2016
   maximum-number-of-events: 50
 announcements:
 - type: information
-  timestamp: "2026-12-16T15:06:06Z"
-  message: "History is now kept across restarts. Percentages cover the last seven days, and outages are timestamped — quotable, not just visible."
+  timestamp: "2026-12-16T20:58:58Z"
+  message: "Expanded to 732 public entry points across 710 banks. Failing checks sort first; choose Group under Sort by to browse categories. Percentages cover the last seven days."
 endpoints:
 - group: NetBanking
   name: "SBI NetBanking"
@@ -7247,9 +7247,11 @@ endpoints:
   - "[CERTIFICATE_EXPIRATION] > 336h"
   - "[BODY] == pat(*Sarvodaya*)"
 ui:
+  title: "Indian Bank Uptime Watch — Cashlessconsumer"
+  description: "Live uptime and TLS checks for Indian banks' public websites and net-banking entry points, probed every five minutes from Singapore."
   dashboard-heading: "Indian Bank Uptime Watch"
-  dashboard-subheading: "732 public entry points across 710 banks, checked every five minutes. A row is green only when the page answers 200, still contains the content we expect, and its TLS certificate has more than 14 days left (HTTPS only). It says nothing about UPI, IMPS, cards or ATMs, and banks that block overseas probes are not listed — see Method & caveats."
-  default-sort-by: group
+  dashboard-subheading: "732 public entry points across 710 banks, checked every five minutes. A row is green only when the page answers 200, still contains the content we expect, and its TLS certificate has more than 14 days left (HTTPS only). It says nothing about UPI, IMPS, cards or ATMs. Some pages that block overseas probes will show red even when they work in India — see Method & caveats."
+  default-sort-by: health
   default-filter-by: none
   header: "© Cashlessconsumer — Indian Bank Uptime Watch"
   buttons:

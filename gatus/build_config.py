@@ -99,7 +99,7 @@ SUBHEADING = (
     f"{len(ALL_ENDPOINTS)} public entry points across {REGISTRY_BANKS} banks, checked every five minutes. "
     "A row is green only when the page answers 200, still contains the content we expect, "
     "and its TLS certificate has more than 14 days left (HTTPS only). It says nothing about UPI, IMPS, "
-    "cards or ATMs, and banks that block overseas probes are not listed — see Method & caveats."
+    "cards or ATMs. Some pages that block overseas probes will show red even when they work in India — see Method & caveats."
 )
 
 HEADER = """\
@@ -124,7 +124,7 @@ def main():
         "storage:\n"
         "  type: sqlite\n"
         "  path: /data/gatus.db\n"
-        "  caching: false\n"
+        "  caching: true\n"
         f"  maximum-number-of-results: {SHOW_RESULTS}\n"
         "  maximum-number-of-events: 50\n"
     )
@@ -132,8 +132,9 @@ def main():
         "announcements:\n"
         "- type: information\n"
         f"  timestamp: {q(now)}\n"
-        "  message: \"History is now kept across restarts. Percentages cover the last seven days, "
-        "and outages are timestamped — quotable, not just visible.\"\n"
+        f"  message: \"Expanded to {len(ALL_ENDPOINTS)} public entry points across {REGISTRY_BANKS} banks. "
+        "Failing checks sort first; choose Group under Sort by to browse categories. "
+        "Percentages cover the last seven days.\"\n"
     )
     out.append("endpoints:\n")
     for group, name, url, needle in ALL_ENDPOINTS:
@@ -149,9 +150,11 @@ def main():
         if needle:
             out.append(f'  - "[BODY] == pat(*{needle}*)"\n')
     out.append(f"""ui:
+  title: "Indian Bank Uptime Watch — Cashlessconsumer"
+  description: "Live uptime and TLS checks for Indian banks' public websites and net-banking entry points, probed every five minutes from Singapore."
   dashboard-heading: "Indian Bank Uptime Watch"
   dashboard-subheading: {q(SUBHEADING)}
-  default-sort-by: group
+  default-sort-by: health
   default-filter-by: none
   header: "© Cashlessconsumer — Indian Bank Uptime Watch"
   buttons:
