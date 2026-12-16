@@ -11,7 +11,7 @@ Environment:
   ARCHIVE_STATE        cursor file (default /data/archive_state.json)
   TURSO_DATABASE_URL   libsql://... or https://... database URL
   TURSO_AUTH_TOKEN     database token
-  ARCHIVE_BATCH_ROWS   result rows per HTTP request (default 300)
+  ARCHIVE_BATCH_ROWS   result rows per HTTP request (default 500)
 
 Current state (after the first full sync):
   endpoint_results and endpoint_result_conditions new rows (by row id)
@@ -34,7 +34,7 @@ DB = os.environ.get("GATUS_DB", "/data/gatus.db")
 STATE_PATH = os.environ.get("ARCHIVE_STATE", "/data/archive_state.json")
 URL = os.environ.get("TURSO_DATABASE_URL", "").strip()
 TOKEN = os.environ.get("TURSO_AUTH_TOKEN", "").strip()
-BATCH_ROWS = int(os.environ.get("ARCHIVE_BATCH_ROWS", "300"))
+BATCH_ROWS = int(os.environ.get("ARCHIVE_BATCH_ROWS", "500"))
 
 SCHEMA = [
     """CREATE TABLE IF NOT EXISTS endpoints (
@@ -238,6 +238,19 @@ def chunks(items, size):
         yield items[i:i + size]
 
 
+def multi_stmt(sql, rows):
+    """Expand a single-row INSERT ... VALUES (?, ...) into a multi-row statement."""
+    if not rows:
+        return None
+    head, tail = sql.split("VALUES ", 1)
+    values_part, sep, conflict = tail.partition(" ON CONFLICT")
+    ncols = values_part.count("?")
+    tuple_sql = "(" + ",".join("?" * ncols) + ")"
+    new_sql = head + "VALUES " + ", ".join(tuple_sql for _ in rows) + sep + conflict
+    args = tuple(a for row in rows for a in row)
+    return new_sql, args
+
+
 def sync_endpoints(conn, state, now_iso, dry_run=False):
     rows = conn.execute(
         "SELECT endpoint_key, endpoint_name, endpoint_group FROM endpoints"
@@ -245,10 +258,9 @@ def sync_endpoints(conn, state, now_iso, dry_run=False):
     if not rows:
         return 0
     # Keep a small, stable set: endpoint metadata can change without affecting keys.
-    stmts = [(ENDPOINT_SQL, (key, name, group, now_iso)) for key, name, group in rows]
+    values = [(key, name, group, now_iso) for key, name, group in rows]
     if not dry_run:
-        for batch in chunks(stmts, 100):
-            execute_pipeline(batch)
+        execute_pipeline([multi_stmt(ENDPOINT_SQL, values)])
     state["endpoints_count"] = len(rows)
     return len(rows)
 
@@ -288,16 +300,19 @@ def sync_results(conn, state, dry_run=False):
         for rid, cond, success in cond_rows:
             cond_by_result.setdefault(rid, []).append((cond, success))
 
-        stmts = []
+        result_values = []
+        cond_values = []
         for r in rows:
             rid, key, ts = r[0], r[1], normalize_ts(r[2])
-            stmts.append((RESULT_SQL, (key, ts) + tuple(r[3:10]) + (r[10], r[11], r[12], r[13])))
+            result_values.append((key, ts) + tuple(r[3:10]) + (r[10], r[11], r[12], r[13]))
             for cond, success in cond_by_result.get(rid, []):
-                stmts.append((CONDITION_SQL, (key, ts, cond, success)))
+                cond_values.append((key, ts, cond, success))
 
         if not dry_run:
-            for batch in chunks(stmts, max(BATCH_ROWS, 1)):
-                execute_pipeline(batch)
+            stmts = [multi_stmt(RESULT_SQL, result_values)]
+            if cond_values:
+                stmts.extend(multi_stmt(CONDITION_SQL, batch) for batch in chunks(cond_values, max(BATCH_ROWS, 1)))
+            execute_pipeline(stmts)
         cursor = ids[-1]
         processed += len(rows)
         # Save progress after every batch so an interrupted backfill resumes.
@@ -329,13 +344,12 @@ def sync_events(conn, state, dry_run=False):
         ).fetchall()
         if not rows:
             break
-        stmts = [
-            (EVENT_SQL, (key, event_type, normalize_ts(ts)))
+        values = [
+            (key, event_type, normalize_ts(ts))
             for _, key, event_type, ts in rows
         ]
         if not dry_run:
-            for batch in chunks(stmts, max(BATCH_ROWS, 1)):
-                execute_pipeline(batch)
+            execute_pipeline([multi_stmt(EVENT_SQL, batch) for batch in chunks(values, max(BATCH_ROWS, 1))])
             cursor = rows[-1][0]
             state["event_cursor"] = cursor
             save_state(STATE_PATH, state)
@@ -366,10 +380,9 @@ def sync_uptimes(conn, state, dry_run=False):
     ).fetchall()
     if not rows:
         return 0
-    stmts = [(UPTIME_SQL, tuple(r)) for r in rows]
+    values = [tuple(r) for r in rows]
     if not dry_run:
-        for batch in chunks(stmts, max(BATCH_ROWS, 1)):
-            execute_pipeline(batch)
+        execute_pipeline([multi_stmt(UPTIME_SQL, batch) for batch in chunks(values, max(BATCH_ROWS, 1))])
         state["uptime_cursor"] = max(int(r[1]) for r in rows)
     return len(rows)
 
