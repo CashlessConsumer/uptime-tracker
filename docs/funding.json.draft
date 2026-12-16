@@ -1,0 +1,109 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.0.0",
+  "entity": {
+    "type": "group",
+    "role": "maintainer",
+    "name": "CashlessConsumer",
+    "email": "cashlessconsumerin@gmail.com",
+    "phone": "",
+    "description": "Indian consumer collective working on digital payments, fintech and digital public infrastructure. Maintains independent public monitoring and open data about Indian banking websites and the .bank.in namespace.",
+    "webpageUrl": {
+      "url": "https://cashlessconsumer.in",
+      "wellKnown": ""
+    }
+  },
+  "projects": [
+    {
+      "guid": "uptime-tracker",
+      "name": "Indian Bank Uptime Watch",
+      "description": "Public 5-minute availability monitoring for 732 net-banking and website entry points across 710 Indian banks, with public seven-day history and a SQLite/Turso archive.",
+      "webpageUrl": {
+        "url": "https://uptime.cashlessconsumer.in"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/CCAgentOrg/uptime-tracker"
+      },
+      "licenses": [
+        "spdx:AGPL-3.0-only",
+        "spdx:CC0-1.0"
+      ],
+      "tags": [
+        "banking",
+        "uptime",
+        "monitoring",
+        "open-data",
+        "consumer-rights",
+        "india"
+      ]
+    },
+    {
+      "guid": "bank-registry",
+      "name": "Bank Registry — .bank.in census",
+      "description": "Public census and consumer trust registry for India's .bank.in namespace: 18,090 hosts across 1,609 apex banks, daily DNS/HTTPS/WHOIS/DNSSEC/email-trust checks, per-bank pages, reports and CSV/JSON exports.",
+      "webpageUrl": {
+        "url": "https://bankregistry.cashlessconsumer.in"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/CCAgentOrg/bank-registry"
+      },
+      "licenses": [
+        "spdx:CC0-1.0"
+      ],
+      "tags": [
+        "banking",
+        "dns",
+        "open-data",
+        "consumer-rights",
+        "security",
+        "india"
+      ]
+    },
+    {
+      "guid": "bank-in-domains",
+      "name": "Bank in Domains — daily probe ledger",
+      "description": "Daily DNS/HTTP probe ledger for Indian financial namespace TLDs (.bank.in, .fin.in, .insurance.in, .nbfc.in, .npci.in and .bank); CC0 data layer for Bank Registry and upstream research.",
+      "webpageUrl": {
+        "url": "https://zo.pub/cashlessconsumer/bank-domains-status"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/CCAgentOrg/bank-in-domains"
+      },
+      "licenses": [
+        "spdx:CC0-1.0"
+      ],
+      "tags": [
+        "banking",
+        "dns",
+        "open-data",
+        "probe-ledger",
+        "india"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "foss-united",
+        "type": "other",
+        "address": "https://fossunited.org/grants/projects/apply",
+        "description": "FOSS United infrastructure grant application; bank transfer details shared with the foundation on approval."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "infra-24-months",
+        "status": "active",
+        "name": "24 months of E2E Networks India VPS for Bank Uptime Watch + Bank Registry",
+        "description": "Preferred: in-kind compute grant of one E2E Networks VPS (E1LC-2.6GB or nearest 2 vCPU / 6 GB plan, Delhi NCR or Chennai) for 24 months, list value INR 25,319 incl. 18% GST (INR 894.02/month + GST). Fallback: one-time INR 26,000 cash grant to pay E2E Networks directly for 24 months (INR 25,319 + INR 681 buffer). Gatus + SQLite history run on the Indian-vantage VPS; Turso/libSQL archive remains Free after write optimisation; Bank Registry stays on free GitHub Pages/Actions; Oracle Always Free used as secondary vantage. Maintenance time is volunteered.",
+        "amount": 26000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "foss-united"
+        ]
+      }
+    ],
+    "history": []
+  }
+}
